@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Harzheen Hawzheen | CEO of Vayno &middot; Software &amp; Application Developer</title>
-  <meta name="description" content="Harzheen Hawzheen — CEO &amp; Founder of Vayno Agency, Developer at Aice.tech, Main Developer of Planorwise &amp; SyncroByt, Application Creator, Server Host, Graphic Designer and AI Professional.">
+  <meta name="description" content="Harzheen Hawzheen — CEO &amp; Founder of Vayno Agency, Main Developer of Planorwise &amp; SyncroByt, Application Creator, Server Host, Graphic Designer and AI Professional.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,13 +14,19 @@
 
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
+  <!-- Living 3D Star Wars starfield + dynamic project skin ambient backdrop -->
   <div class="backdrop" aria-hidden="true">
+    <div class="skin-bg-layer" id="skin-bg-layer">
+      <div class="skin-bg-img is-active" id="skin-bg-a"></div>
+      <div class="skin-bg-img" id="skin-bg-b"></div>
+    </div>
     <canvas id="starfield"></canvas>
     <div class="ambient-light"></div>
+    <div class="scanlines"></div>
     <div class="grain"></div>
   </div>
 
-  <!-- Minimal Executive Header -->
+  <!-- Classic Digital Executive Header -->
   <header class="site-header" id="site-header">
     <div class="header-inner">
       <a class="brand-mark" href="#home">
@@ -40,7 +46,7 @@
           <span class="flag" id="lang-flag"></span>
           <span class="mono" id="lang-code">KU</span>
         </button>
-        <a class="header-cta" href="https://vayno.dev" target="_blank" rel="noopener">Vayno &#8599;</a>
+        <a class="header-cta" href="https://vayno.dev" target="_blank" rel="noopener">VAYNO &#8599;</a>
       </div>
     </div>
   </header>
@@ -50,10 +56,10 @@
     <div class="container">
       <div class="hero-grid">
         <div class="hero-copy">
-          <span class="hero-status hero-stagger hs-1">
+          <p class="hero-status hero-stagger hs-1">
             <span class="status-dot" aria-hidden="true"></span>
-            <span data-i18n="badge">CEO &amp; Founder of Vayno &middot; Available for Select Work</span>
-          </span>
+            <span data-i18n="badge">CEO &amp; Founder of Vayno // Available for Select Work</span>
+          </p>
 
           <h1 class="hero-name hero-stagger hs-2">
             <span data-i18n="heroName">Harzheen Hawzheen</span>
@@ -62,11 +68,15 @@
 
           <p class="hero-bio hero-stagger hs-3" data-i18n="bio">CEO &amp; Founder of Vayno Agency and Main Developer behind Planorwise and SyncroByt. I build complete desktop, web, and mobile applications, configure and host live servers, create graphic design and visual identities, and develop practical AI workflows and automation &mdash; leading every project from the first idea to a finished, running product.</p>
 
-          <div class="hero-disciplines pop-group hero-stagger hs-3">
+          <div class="hero-spec-line pop-group hero-stagger hs-3">
             <span data-i18n="discApps">Application Creator</span>
+            <i aria-hidden="true">/</i>
             <span data-i18n="discHosting">Server Hosting</span>
+            <i aria-hidden="true">/</i>
             <span data-i18n="discAI">AI Professional</span>
+            <i aria-hidden="true">/</i>
             <span data-i18n="discDesign">Graphic Design</span>
+            <i aria-hidden="true">/</i>
             <span data-i18n="discWeb">Full-Stack Web</span>
           </div>
 
@@ -103,6 +113,10 @@
 
         <div class="portrait-col hero-pop hs-6">
           <figure class="portrait-frame">
+            <span class="hud-corner c-tl" aria-hidden="true"></span>
+            <span class="hud-corner c-tr" aria-hidden="true"></span>
+            <span class="hud-corner c-bl" aria-hidden="true"></span>
+            <span class="hud-corner c-br" aria-hidden="true"></span>
             <div class="portrait-media">
               <img id="avatar" src="harzheen-portrait.png" alt="Harzheen Hawzheen">
               <figcaption class="portrait-caption">
@@ -110,6 +124,7 @@
                   <strong data-i18n="portraitName">Harzheen Hawzheen</strong>
                   <span data-i18n="portraitSub">CEO, Vayno &middot; Erbil</span>
                 </div>
+                <span class="portrait-code mono">001</span>
               </figcaption>
             </div>
           </figure>
@@ -120,17 +135,17 @@
 
   <div class="section-divider"><span class="draw-rule" aria-hidden="true"></span></div>
 
-  <!-- ============ SELECTED WORK / STACK / CREDENTIALS ============ -->
+  <!-- ============ SELECTED WORK — IN-GAME SKIN SELECTOR ============ -->
   <section id="work" class="section">
     <div class="container">
       <div class="section-header reveal">
         <div class="section-header-copy">
-          <span class="eyebrow" data-i18n="showcaseEyebrow">01 / Selected Work</span>
+          <span class="eyebrow" data-i18n="showcaseEyebrow">01 // Project Armory</span>
           <h2 class="section-title">
             <span data-i18n="showcaseTitleA">Flagship</span>
             <span class="serif-accent" data-i18n="showcaseTitleB">Products &amp; Craft</span>
           </h2>
-          <p class="section-lead" data-i18n="showcaseSub">Led as Main Developer on Planorwise and SyncroByt, alongside live digital products built and shipped through Vayno Agency.</p>
+          <p class="section-lead" data-i18n="showcaseSub">Select any project below to preview it live and shift the stage atmosphere — featuring Planorwise and SyncroByt as flagship builds.</p>
         </div>
 
         <div class="tabs" role="tablist" aria-label="Portfolio sections">
@@ -140,35 +155,99 @@
         </div>
       </div>
 
+      <!-- Classic Digital In-Game Skin Changer Stage -->
       <div id="panel-projects" class="tab-panel active" role="tabpanel">
-        <div id="project-cards" class="pop-stagger"><!-- auto-generated by script.js from PROJECTS --></div>
+        <div class="skin-bay reveal" id="skin-bay">
+          <!-- Top telemetry status bar -->
+          <div class="skin-topbar mono">
+            <span class="skin-sys">
+              <span class="skin-accent-dot" aria-hidden="true"></span>
+              <span id="skin-code">LOADOUT // 01 OF 05</span>
+            </span>
+            <span class="skin-status" id="skin-badge">MAIN DEVELOPER &middot; FLAGSHIP</span>
+            <div class="skin-nav-arrows">
+              <button type="button" id="skin-prev" aria-label="Previous project">&#8592;</button>
+              <button type="button" id="skin-next" aria-label="Next project">&#8594;</button>
+            </div>
+          </div>
+
+          <!-- Main Split Stage: Viewport Left + Specs Right -->
+          <div class="skin-stage">
+            <div class="skin-viewport">
+              <span class="hud-corner c-tl" aria-hidden="true"></span>
+              <span class="hud-corner c-tr" aria-hidden="true"></span>
+              <span class="hud-corner c-bl" aria-hidden="true"></span>
+              <span class="hud-corner c-br" aria-hidden="true"></span>
+              <div class="skin-media">
+                <img id="skin-img" src="" alt="">
+              </div>
+              <!-- Quick sub-preview shot dots inside the skin viewer -->
+              <div class="skin-shots" id="skin-shots" aria-label="Project screenshots"></div>
+            </div>
+
+            <div class="skin-info" id="skin-info">
+              <span class="skin-cat mono" id="skin-cat"></span>
+              <h3 class="skin-title" id="skin-title"></h3>
+              <p class="skin-role mono" id="skin-role"></p>
+              <p class="skin-desc" id="skin-desc"></p>
+
+              <div class="skin-specs">
+                <span class="skin-specs-lbl mono" data-i18n="stackLabel">STACK // MODULES</span>
+                <div class="skin-tags mono" id="skin-tags"></div>
+              </div>
+
+              <div class="skin-actions">
+                <a class="btn-primary" id="skin-case-btn" href="#">
+                  <span data-i18n="inspectProject">Inspect Full Project</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+                <a class="btn-ghost" id="skin-live-btn" href="#" target="_blank" rel="noopener">
+                  <span id="skin-live-lbl">Live Site</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom In-Game Skin Selector Rail -->
+          <div class="skin-rail-head mono">
+            <span data-i18n="selectLoadout">SELECT PROJECT // EQUIP VIEW</span>
+            <span class="skin-hint" data-i18n="keyHint">&#8592; &#8594; KEYS OR CLICK</span>
+          </div>
+          <div class="skin-rail pop-stagger" id="skin-rail" role="listbox" aria-label="Select project"><!-- auto-generated by script.js --></div>
+        </div>
       </div>
 
+      <!-- De-slopped Tech Stack Spec Sheet -->
       <div id="panel-stack" class="tab-panel" role="tabpanel">
-        <div class="skills-wrap">
-          <div id="skills-bars" class="skill-chips pop-stagger">
-            <!-- Equal precision chips — no levels, no ranking -->
-            <span class="chip" data-i18n="chipAppCreator">Application Creator</span>
-            <span class="chip" data-i18n="chipHosting">Server Hosting &amp; Deployment</span>
-            <span class="chip" data-i18n="chipAIPro">AI Professional</span>
-            <span class="chip" data-i18n="chipGraphicDesign">Graphic Design</span>
-            <span class="chip" data-i18n="chipFullstack">Full-Stack Web Development</span>
-            <span class="chip" data-i18n="chipPrompt">Prompt Engineering</span>
-            <span class="chip" data-i18n="chipBots">AI Automation &amp; Bots</span>
-            <span class="chip">JavaScript &amp; Node.js</span>
-            <span class="chip">Electron &amp; Desktop Apps</span>
-            <span class="chip" data-i18n="chipVps">Linux, VPS &amp; Cloud Servers</span>
-            <span class="chip">HTML &amp; CSS</span>
-            <span class="chip">MySQL &amp; SQLite</span>
-            <span class="chip">Java</span>
-            <span class="chip">Git &amp; GitHub</span>
-            <span class="chip">Mobile Software Development</span>
-            <span class="chip">Blender</span>
-            <span class="chip" data-i18n="chipKurdish">Kurdish</span>
+        <div class="spec-sheet">
+          <div class="spec-col">
+            <h3 class="spec-heading mono" data-i18n="coreSkillsTitle">CORE DISCIPLINES &amp; LANGUAGES</h3>
+            <div id="skills-bars" class="spec-matrix pop-stagger">
+              <!-- Equal classic-digital keys — no levels, no health bars -->
+              <span class="spec-key" data-i18n="chipAppCreator">Application Creator</span>
+              <span class="spec-key" data-i18n="chipHosting">Server Hosting &amp; Deployment</span>
+              <span class="spec-key" data-i18n="chipAIPro">AI Professional</span>
+              <span class="spec-key" data-i18n="chipGraphicDesign">Graphic Design</span>
+              <span class="spec-key" data-i18n="chipFullstack">Full-Stack Web Development</span>
+              <span class="spec-key" data-i18n="chipPrompt">Prompt Engineering</span>
+              <span class="spec-key" data-i18n="chipBots">AI Automation &amp; Bots</span>
+              <span class="spec-key">JavaScript &amp; Node.js</span>
+              <span class="spec-key">Electron &amp; Desktop Apps</span>
+              <span class="spec-key" data-i18n="chipVps">Linux, VPS &amp; Cloud Servers</span>
+              <span class="spec-key">HTML &amp; CSS</span>
+              <span class="spec-key">MySQL &amp; SQLite</span>
+              <span class="spec-key">Java</span>
+              <span class="spec-key">Git &amp; GitHub</span>
+              <span class="spec-key">Mobile Software Development</span>
+              <span class="spec-key">Blender</span>
+              <span class="spec-key" data-i18n="chipKurdish">Kurdish</span>
+            </div>
           </div>
-          <aside class="tools-side reveal-slide-end">
-            <h3 class="tools-title" data-i18n="toolsTitle">Tools &amp; Infrastructure</h3>
-            <div class="pill-row pop-stagger">
+
+          <aside class="spec-col spec-side reveal-slide-end">
+            <h3 class="spec-heading mono" data-i18n="toolsTitle">TOOLS &amp; INFRASTRUCTURE</h3>
+            <div class="spec-list pop-stagger">
               <span>VS Code</span>
               <span>GitHub</span>
               <span data-i18n="toolAI">AI Systems &amp; LLMs</span>
@@ -186,51 +265,64 @@
         </div>
       </div>
 
+      <!-- De-slopped Credentials Ledger -->
       <div id="panel-certs" class="tab-panel" role="tabpanel">
-        <div class="cert-grid pop-stagger">
-          <div class="cert-card">
-            <span class="cert-tag" data-i18n="certTag">Certificate</span>
-            <h3 data-i18n="certEnglishName">English Language Certificate</h3>
-            <p data-i18n="certEnglishDesc">Certified English language proficiency.</p>
+        <div class="cert-ledger pop-stagger">
+          <div class="cert-row">
+            <div class="cert-main">
+              <h3 data-i18n="certEnglishName">English Language Certificate</h3>
+              <p data-i18n="certEnglishDesc">Certified English language proficiency.</p>
+            </div>
+            <span class="cert-status mono" data-i18n="certTag">Certificate</span>
           </div>
-          <div class="cert-card">
-            <span class="cert-tag" data-i18n="certTag">Certificate</span>
-            <h3 data-i18n="certHtmlName">HTML Certification</h3>
-            <p data-i18n="certHtmlDesc">Certified in HTML fundamentals.</p>
+          <div class="cert-row">
+            <div class="cert-main">
+              <h3 data-i18n="certHtmlName">HTML Certification</h3>
+              <p data-i18n="certHtmlDesc">Certified in HTML fundamentals.</p>
+            </div>
+            <span class="cert-status mono" data-i18n="certTag">Certificate</span>
           </div>
-          <div class="cert-card">
-            <span class="cert-tag" data-i18n="certTag">Certificate</span>
-            <h3 data-i18n="certCssName">CSS Certification</h3>
-            <p data-i18n="certCssDesc">Certified in CSS fundamentals.</p>
+          <div class="cert-row">
+            <div class="cert-main">
+              <h3 data-i18n="certCssName">CSS Certification</h3>
+              <p data-i18n="certCssDesc">Certified in CSS fundamentals.</p>
+            </div>
+            <span class="cert-status mono" data-i18n="certTag">Certificate</span>
           </div>
-          <div class="cert-card">
-            <span class="cert-tag" data-i18n="langTag">Language</span>
-            <h3 data-i18n="langKurdishName">Kurdish — Native Speaker</h3>
-            <p data-i18n="langKurdishDesc">Mother tongue — fully fluent.</p>
+          <div class="cert-row">
+            <div class="cert-main">
+              <h3 data-i18n="langKurdishName">Kurdish — Native Speaker</h3>
+              <p data-i18n="langKurdishDesc">Mother tongue — fully fluent.</p>
+            </div>
+            <span class="cert-status mono" data-i18n="langTag">Language</span>
           </div>
-          <div class="cert-card">
-            <span class="cert-tag" data-i18n="certTag">Certificate</span>
-            <h3 data-i18n="certJavaName">Java</h3>
-            <p data-i18n="certJavaDesc">Advancing in core Java — OOP, architecture and real applications.</p>
-            <span class="cert-progress"><span class="status-dot"></span><span data-i18n="certProgress">In Progress</span></span>
+          <div class="cert-row">
+            <div class="cert-main">
+              <h3 data-i18n="certJavaName">Java</h3>
+              <p data-i18n="certJavaDesc">Advancing in core Java — OOP, architecture and real applications.</p>
+            </div>
+            <span class="cert-status is-active mono"><span class="status-dot"></span><span data-i18n="certProgress">In Progress</span></span>
           </div>
-          <div class="cert-card">
-            <span class="cert-tag" data-i18n="certTag">Certificate</span>
-            <h3 data-i18n="certJsName">JavaScript</h3>
-            <p data-i18n="certJsDesc">Deepening modern JavaScript — DOM, ES6+ and interactive web apps.</p>
-            <span class="cert-progress"><span class="status-dot"></span><span data-i18n="certProgress">In Progress</span></span>
+          <div class="cert-row">
+            <div class="cert-main">
+              <h3 data-i18n="certJsName">JavaScript</h3>
+              <p data-i18n="certJsDesc">Deepening modern JavaScript — DOM, ES6+ and interactive web apps.</p>
+            </div>
+            <span class="cert-status is-active mono"><span class="status-dot"></span><span data-i18n="certProgress">In Progress</span></span>
           </div>
-          <div class="cert-card">
-            <span class="cert-tag" data-i18n="certTag">Certificate</span>
-            <h3 data-i18n="certPremiereName">Adobe Premiere Pro</h3>
-            <p data-i18n="certPremiereDesc">Professional video editing — cutting, color and sound.</p>
-            <span class="cert-progress"><span class="status-dot"></span><span data-i18n="certProgress">In Progress</span></span>
+          <div class="cert-row">
+            <div class="cert-main">
+              <h3 data-i18n="certPremiereName">Adobe Premiere Pro</h3>
+              <p data-i18n="certPremiereDesc">Professional video editing — cutting, color and sound.</p>
+            </div>
+            <span class="cert-status is-active mono"><span class="status-dot"></span><span data-i18n="certProgress">In Progress</span></span>
           </div>
-          <div class="cert-card">
-            <span class="cert-tag" data-i18n="certTag">Certificate</span>
-            <h3 data-i18n="certAeName">After Effects</h3>
-            <p data-i18n="certAeDesc">Motion graphics and visual effects.</p>
-            <span class="cert-progress"><span class="status-dot"></span><span data-i18n="certProgress">In Progress</span></span>
+          <div class="cert-row">
+            <div class="cert-main">
+              <h3 data-i18n="certAeName">After Effects</h3>
+              <p data-i18n="certAeDesc">Motion graphics and visual effects.</p>
+            </div>
+            <span class="cert-status is-active mono"><span class="status-dot"></span><span data-i18n="certProgress">In Progress</span></span>
           </div>
         </div>
       </div>
@@ -239,12 +331,12 @@
 
   <div class="section-divider"><span class="draw-rule" aria-hidden="true"></span></div>
 
-  <!-- ============ EXPERTISE ============ -->
+  <!-- ============ CAPABILITIES — OPEN DIGITAL SPEC INDEX (NO AI BOXES) ============ -->
   <section id="about" class="section">
     <div class="container">
       <div class="section-header reveal">
         <div class="section-header-copy">
-          <span class="eyebrow" data-i18n="aboutEyebrow">02 / Capabilities</span>
+          <span class="eyebrow" data-i18n="aboutEyebrow">02 // Capabilities</span>
           <h2 class="section-title">
             <span data-i18n="aboutTitleA">Engineering, Infrastructure</span>
             <span class="serif-accent" data-i18n="aboutTitleB">&amp; Visual Direction</span>
@@ -252,18 +344,18 @@
           <p class="section-lead" data-i18n="aboutSub">From agency leadership at Vayno to software engineering at Aice.tech, every layer is built with precision and intent.</p>
         </div>
       </div>
-      <div id="role-grid" class="role-grid pop-stagger"><!-- auto-generated by script.js from ROLES --></div>
+      <div id="role-grid" class="cap-ledger pop-stagger"><!-- auto-generated by script.js from ROLES --></div>
     </div>
   </section>
 
   <div class="section-divider"><span class="draw-rule" aria-hidden="true"></span></div>
 
-  <!-- ============ EXECUTION PROCESS ============ -->
+  <!-- ============ EXECUTION METHODOLOGY — OPEN HORIZONTAL SEQUENCE ============ -->
   <section id="process" class="section">
     <div class="container">
       <div class="section-header reveal">
         <div class="section-header-copy">
-          <span class="eyebrow" data-i18n="processEyebrow">03 / Methodology</span>
+          <span class="eyebrow" data-i18n="processEyebrow">03 // Methodology</span>
           <h2 class="section-title">
             <span data-i18n="processTitleA">How Products</span>
             <span class="serif-accent" data-i18n="processTitleB">Come to Life</span>
@@ -282,14 +374,14 @@
     <div class="container">
       <div class="section-header reveal">
         <div class="section-header-copy">
-          <span class="eyebrow" data-i18n="expEyebrow">04 / Experience</span>
+          <span class="eyebrow" data-i18n="expEyebrow">04 // Experience</span>
           <h2 class="section-title">
             <span data-i18n="expTitleA">Leadership &amp;</span>
             <span class="serif-accent" data-i18n="expTitleB">Career Ledger</span>
           </h2>
           <p class="section-lead" data-i18n="expSub">Leading Vayno Agency, developing at Aice.tech, and architecting flagship desktop and web products.</p>
         </div>
-        <span class="exp-pill"><span class="status-dot"></span><strong>2+</strong><span data-i18n="expYears">Years of Experience</span></span>
+        <span class="exp-readout mono"><span class="status-dot"></span><strong>2+</strong><span data-i18n="expYears">Years of Experience</span></span>
       </div>
       <div id="timeline" class="timeline slide-ledger"><!-- auto-generated by script.js from EXPERIENCE --></div>
     </div>
@@ -297,73 +389,73 @@
 
   <div class="section-divider"><span class="draw-rule" aria-hidden="true"></span></div>
 
-  <!-- ============ CONTACT ============ -->
+  <!-- ============ CONTACT — OPEN DIRECTORY ROWS (NO ROUNDED BOXES) ============ -->
   <section id="contact" class="section">
     <div class="container">
       <div class="contact-grid">
         <div class="reveal-slide-start">
-          <span class="eyebrow" data-i18n="contactEyebrow">05 / Inquiries</span>
+          <span class="eyebrow" data-i18n="contactEyebrow">05 // Inquiries</span>
           <h2 class="contact-heading">
             <span data-i18n="contactTitleA">Let's build something</span>
             <span class="serif-accent" data-i18n="contactTitleB">worth remembering.</span>
           </h2>
           <p class="contact-copy" data-i18n="contactSub">Have a desktop application, web platform, server infrastructure, or AI system to build? Reach out directly or through Vayno Agency.</p>
-
-          <a class="agency-callout lux-surface" href="https://vayno.dev" target="_blank" rel="noopener">
-            <span class="agency-monogram" aria-hidden="true">V</span>
-            <span class="agency-info">
-              <strong data-i18n="vaynoBannerTitle">Vayno Agency &mdash; vayno.dev</strong>
-              <small data-i18n="vaynoBannerSub">CEO &amp; Founder &middot; Websites, software, apps &amp; brands</small>
-            </span>
-            <span class="channel-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
-          </a>
         </div>
 
-        <div class="contact-list pop-stagger reveal-slide-end">
-          <a class="contact-row lux-surface" href="useful.html">
-            <svg viewBox="0 0 24 24" class="stroke-icon" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-            <div class="row-text">
-              <h3 data-i18n="ulTitle">Useful Links &amp; Tools</h3>
-              <p data-i18n="ulSub">My tools, resources and link store</p>
+        <div class="contact-directory pop-stagger reveal-slide-end">
+          <a class="dir-row is-primary" href="https://vayno.dev" target="_blank" rel="noopener">
+            <span class="dir-idx mono">01</span>
+            <div class="dir-text">
+              <strong data-i18n="vaynoBannerTitle">Vayno Agency &mdash; vayno.dev</strong>
+              <small data-i18n="vaynoBannerSub">CEO &amp; Founder &middot; Websites, software, apps &amp; brands</small>
             </div>
-            <span class="channel-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+            <span class="dir-arrow mono">&#8599;</span>
           </a>
 
-          <a class="contact-row lux-surface" href="https://instagram.com/harzhe3n" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" class="stroke-icon" aria-hidden="true"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5.2"/><circle cx="12" cy="12" r="4.4"/><circle class="fill-dot" cx="17.4" cy="6.6" r="1.25"/></svg>
-            <div class="row-text">
-              <h3>Instagram</h3>
-              <p>@harzhe3n</p>
+          <a class="dir-row" href="useful.html">
+            <span class="dir-idx mono">02</span>
+            <div class="dir-text">
+              <strong data-i18n="ulTitle">Useful Links &amp; Tools</strong>
+              <small data-i18n="ulSub">My tools, resources and link store</small>
             </div>
-            <span class="channel-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+            <span class="dir-arrow mono">&#8599;</span>
           </a>
 
-          <a class="contact-row lux-surface" href="https://facebook.com/harzheen.hst" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.13h-3.1V7.87c0-.9.25-1.52 1.55-1.52h1.65V3.53c-.29-.04-1.27-.13-2.42-.13-2.4 0-4.03 1.46-4.03 4.15v2.32H7.5V13h2.75v8h3.25z"/></svg>
-            <div class="row-text">
-              <h3>Facebook</h3>
-              <p>harzheen.hst</p>
+          <a class="dir-row" href="https://instagram.com/harzhe3n" target="_blank" rel="noopener">
+            <span class="dir-idx mono">03</span>
+            <div class="dir-text">
+              <strong>Instagram</strong>
+              <small>@harzhe3n</small>
             </div>
-            <span class="channel-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+            <span class="dir-arrow mono">&#8599;</span>
           </a>
 
-          <a class="contact-row lux-surface" href="https://www.tiktok.com/@MS4wLjABAAAAn2TRtSPtenYt-KDXlqpluuR-xSvElCZuD7b7C6IhDWDO-TsxZQxgJLIBU05cZWd6?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.78.12V9.77a5.76 5.76 0 0 0-.78-.05 5.66 5.66 0 1 0 5.66 5.66V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.28 4.28 0 0 1-3.22-1.48z"/></svg>
-            <div class="row-text">
-              <h3>TikTok</h3>
-              <p data-i18n="tiktokProfile">TikTok Profile</p>
+          <a class="dir-row" href="https://facebook.com/harzheen.hst" target="_blank" rel="noopener">
+            <span class="dir-idx mono">04</span>
+            <div class="dir-text">
+              <strong>Facebook</strong>
+              <small>harzheen.hst</small>
             </div>
-            <span class="channel-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+            <span class="dir-arrow mono">&#8599;</span>
+          </a>
+
+          <a class="dir-row" href="https://www.tiktok.com/@MS4wLjABAAAAn2TRtSPtenYt-KDXlqpluuR-xSvElCZuD7b7C6IhDWDO-TsxZQxgJLIBU05cZWd6?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener">
+            <span class="dir-idx mono">05</span>
+            <div class="dir-text">
+              <strong>TikTok</strong>
+              <small data-i18n="tiktokProfile">TikTok Profile</small>
+            </div>
+            <span class="dir-arrow mono">&#8599;</span>
           </a>
 
           <!-- TODO: put your real email address in the href below -->
-          <a class="contact-row lux-surface" href="mailto:you@example.com">
-            <svg viewBox="0 0 24 24" class="stroke-icon" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.99 5.73a2 2 0 0 1-2.01 0L2 7"/></svg>
-            <div class="row-text">
-              <h3>Email</h3>
-              <p data-i18n="sayHello">Say hello</p>
+          <a class="dir-row" href="mailto:you@example.com">
+            <span class="dir-idx mono">06</span>
+            <div class="dir-text">
+              <strong>Email</strong>
+              <small data-i18n="sayHello">Say hello</small>
             </div>
-            <span class="channel-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+            <span class="dir-arrow mono">&#8599;</span>
           </a>
         </div>
       </div>

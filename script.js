@@ -6,6 +6,8 @@ const PROJECTS = {
     title: "Planorwise",
     type: "linked",
     featured: true,
+    accent: "#a78bfa",
+    rgb: "139, 92, 246",
     badge: "Main Developer · Flagship",
     role: "Creator & Main Developer",
     category: "Desktop App · Windows",
@@ -57,6 +59,8 @@ const PROJECTS = {
     title: "SyncroByt",
     type: "linked",
     featured: true,
+    accent: "#fb7185",
+    rgb: "225, 29, 72",
     badge: "Main Developer · Flagship",
     role: "Main Developer",
     category: "Desktop App · Windows & macOS",
@@ -105,6 +109,8 @@ const PROJECTS = {
   "shax-store": {
     title: "Shax Store",
     type: "linked",
+    accent: "#e2e8f0",
+    rgb: "203, 213, 225",
     badge: "Founder · Vayno",
     role: "Founder & Lead Developer",
     category: "E-commerce · Full-Stack",
@@ -156,6 +162,8 @@ const PROJECTS = {
   "xbarber": {
     title: "X Barber",
     type: "linked",
+    accent: "#34d399",
+    rgb: "16, 185, 129",
     badge: "Founder · Vayno",
     role: "Founder & Lead Developer",
     category: "Booking System · Web & Desktop",
@@ -205,6 +213,8 @@ const PROJECTS = {
   "marya-design": {
     title: "Marya Design",
     type: "linked",
+    accent: "#818cf8",
+    rgb: "99, 102, 241",
     badge: "Vayno Agency",
     role: "Lead Developer · Vayno",
     category: "Online Store · Catalogue",
@@ -281,87 +291,228 @@ function initImageFallbacks() {
   });
 }
 
-function renderProjectCards() {
-  const container = document.getElementById("project-cards");
-  if (!container) return;
+/* Dynamic skin backdrop switcher (shared by index.html skin changer + project.html) */
+let activeBgSlot = "a";
+let starfieldSkinPulse = null;
+
+function applyProjectTheme(data, imageOverride, triggerWarp = false) {
+  if (!data) return;
+  const accent = data.accent || "#a78bfa";
+  const rgb = data.rgb || "139, 92, 246";
+  document.documentElement.style.setProperty("--skin-accent", accent);
+  document.documentElement.style.setProperty("--skin-rgb", rgb);
+
+  const bgA = document.getElementById("skin-bg-a");
+  const bgB = document.getElementById("skin-bg-b");
+  const bgUrl = imageOverride || data.image;
+  if (bgA && bgB && bgUrl) {
+    const incoming = activeBgSlot === "a" ? bgB : bgA;
+    const outgoing = activeBgSlot === "a" ? bgA : bgB;
+    activeBgSlot = activeBgSlot === "a" ? "b" : "a";
+    incoming.style.backgroundImage = `url("${encodeURI(bgUrl)}")`;
+    incoming.classList.add("is-active");
+    outgoing.classList.remove("is-active");
+  }
+
+  if (typeof starfieldSkinPulse === "function") {
+    const nums = rgb.split(",").map((n) => parseInt(n.trim(), 10));
+    starfieldSkinPulse(nums.length === 3 ? nums : null, triggerWarp);
+  }
+}
+
+/* In-Game Skin Changer / Project Armory Selector (index.html) */
+function initSkinSelector() {
+  const rail = document.getElementById("skin-rail");
+  if (!rail) return;
 
   const keys = Object.keys(PROJECTS);
   const total = String(keys.length).padStart(2, "0");
+  let currentIndex = 0;
+  let switchTimer = null;
 
-  keys.forEach((id, index) => {
-    const data = PROJECTS[id];
+  const codeEl = document.getElementById("skin-code");
+  const badgeEl = document.getElementById("skin-badge");
+  const imgEl = document.getElementById("skin-img");
+  const mediaWrap = imgEl ? imgEl.closest(".skin-media") : null;
+  const shotsWrap = document.getElementById("skin-shots");
+  const infoWrap = document.getElementById("skin-info");
+  const catEl = document.getElementById("skin-cat");
+  const titleEl = document.getElementById("skin-title");
+  const roleEl = document.getElementById("skin-role");
+  const descEl = document.getElementById("skin-desc");
+  const tagsEl = document.getElementById("skin-tags");
+  const caseBtn = document.getElementById("skin-case-btn");
+  const liveBtn = document.getElementById("skin-live-btn");
+  const liveLbl = document.getElementById("skin-live-lbl");
 
-    const card = document.createElement("a");
-    card.className = `project lux-surface${data.featured ? " featured-project" : ""}`;
-    card.href = `project.html?id=${id}`;
+  const slots = [];
+
+  keys.forEach((id, idx) => {
+    const p = PROJECTS[id];
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "skin-slot";
+    btn.setAttribute("role", "option");
+    btn.style.setProperty("--slot-accent", p.accent || "#d4d8e2");
+    btn.style.setProperty("--slot-rgb", p.rgb || "212, 216, 226");
 
     const thumb = document.createElement("div");
-    thumb.className = "thumb";
+    thumb.className = "slot-thumb";
     const img = document.createElement("img");
-    img.src = data.image;
-    img.alt = `${data.title} preview`;
+    img.src = p.image;
+    img.alt = p.title;
     thumb.appendChild(img);
 
-    if (data.badge) {
-      const badge = document.createElement("span");
-      badge.className = `project-badge${data.featured ? " is-featured" : ""}`;
-      badge.textContent = data.badge;
-      thumb.appendChild(badge);
-    }
-
+    const meta = document.createElement("div");
+    meta.className = "slot-meta";
     const num = document.createElement("span");
-    num.className = "project-num";
-    num.textContent = `${String(index + 1).padStart(2, "0")} / ${total}`;
-    thumb.appendChild(num);
-
-    const body = document.createElement("div");
-    body.className = "project-body";
-
-    const headRow = document.createElement("div");
-    headRow.className = "project-head-row";
-    const h3 = document.createElement("h3");
-    h3.textContent = data.title;
-    headRow.appendChild(h3);
-    if (data.category) {
-      const cat = document.createElement("span");
-      cat.className = "project-cat";
-      cat.textContent = data.category;
-      headRow.appendChild(cat);
+    num.textContent = String(idx + 1).padStart(2, "0");
+    meta.appendChild(num);
+    if (p.featured) {
+      const fl = document.createElement("span");
+      fl.className = "slot-flag";
+      fl.textContent = "FLAGSHIP";
+      meta.appendChild(fl);
     }
 
-    const p = document.createElement("p");
-    p.textContent = data.tagline || "";
+    const name = document.createElement("strong");
+    name.className = "slot-name";
+    name.textContent = p.title;
 
-    body.appendChild(headRow);
-    body.appendChild(p);
+    const sub = document.createElement("span");
+    sub.className = "slot-sub";
+    sub.textContent = p.domain || p.category || "";
 
-    if (Array.isArray(data.languages) && data.languages.length) {
-      const chips = document.createElement("div");
-      chips.className = "card-tags";
-      data.languages.slice(0, data.featured ? 4 : 3).forEach((t) => {
-        const span = document.createElement("span");
-        span.textContent = t;
-        chips.appendChild(span);
-      });
-      body.appendChild(chips);
-    }
-
-    const foot = document.createElement("div");
-    foot.className = "project-foot";
-    const dom = document.createElement("span");
-    dom.textContent = data.domain || "View case study";
-    const arrow = document.createElement("span");
-    arrow.className = "foot-arrow";
-    arrow.setAttribute("aria-hidden", "true");
-    arrow.innerHTML = "&#8599;";
-    foot.appendChild(dom);
-    foot.appendChild(arrow);
-    body.appendChild(foot);
-
-    card.appendChild(thumb);
-    card.appendChild(body);
-    container.appendChild(card);
+    btn.appendChild(thumb);
+    btn.appendChild(meta);
+    btn.appendChild(name);
+    btn.appendChild(sub);
+    btn.addEventListener("click", () => select(idx, true));
+    rail.appendChild(btn);
+    slots.push(btn);
   });
+
+  function collectShots(p) {
+    const out = [];
+    const seen = new Set();
+    const push = (src, label) => {
+      if (!src || seen.has(src)) return;
+      seen.add(src);
+      out.push({ image: src, desc: label || p.title });
+    };
+    push(p.image, p.title);
+    (p.previewGroups || []).forEach((g) => {
+      (g.items || []).forEach((it) => push(it.image, it.desc));
+    });
+    return out.slice(0, 6);
+  }
+
+  function select(idx, animate = true) {
+    currentIndex = (idx + keys.length) % keys.length;
+    const id = keys[currentIndex];
+    const data = PROJECTS[id];
+
+    slots.forEach((s, i) => {
+      const active = i === currentIndex;
+      s.classList.toggle("is-selected", active);
+      s.setAttribute("aria-selected", String(active));
+    });
+
+    // Shift the full dynamic background & Star Wars cosmic tint immediately
+    applyProjectTheme(data, data.image, animate);
+
+    const paintDetails = () => {
+      if (codeEl) codeEl.textContent = `LOADOUT // ${String(currentIndex + 1).padStart(2, "0")} OF ${total}`;
+      if (badgeEl) badgeEl.textContent = data.badge || data.role || "";
+      if (catEl) catEl.textContent = data.category || "";
+      if (titleEl) titleEl.textContent = data.title;
+      if (roleEl) roleEl.textContent = data.role || "";
+      if (descEl) descEl.textContent = data.tagline || "";
+
+      if (imgEl) {
+        imgEl.src = data.image;
+        imgEl.alt = `${data.title} preview`;
+      }
+
+      if (tagsEl) {
+        tagsEl.innerHTML = "";
+        (data.languages || []).forEach((lang) => {
+          const span = document.createElement("span");
+          span.textContent = lang;
+          tagsEl.appendChild(span);
+        });
+      }
+
+      if (caseBtn) caseBtn.href = `project.html?id=${id}`;
+      if (liveBtn) {
+        if (data.type === "linked" && data.link) {
+          liveBtn.href = data.link;
+          liveBtn.style.display = "";
+          if (liveLbl) liveLbl.textContent = data.domain || "Live Site";
+        } else {
+          liveBtn.style.display = "none";
+        }
+      }
+
+      // Render quick sub-shots inside the skin viewer
+      if (shotsWrap) {
+        shotsWrap.innerHTML = "";
+        const shots = collectShots(data);
+        shots.forEach((shot, si) => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = `skin-shot-btn${si === 0 ? " is-active" : ""}`;
+          b.title = shot.desc;
+          const im = document.createElement("img");
+          im.src = shot.image;
+          im.alt = shot.desc;
+          b.appendChild(im);
+          b.addEventListener("click", () => {
+            shotsWrap.querySelectorAll(".skin-shot-btn").forEach((x) => x.classList.remove("is-active"));
+            b.classList.add("is-active");
+            if (imgEl) {
+              imgEl.src = shot.image;
+              imgEl.alt = shot.desc;
+            }
+            applyProjectTheme(data, shot.image, false);
+          });
+          shotsWrap.appendChild(b);
+        });
+      }
+    };
+
+    if (!animate) {
+      paintDetails();
+      return;
+    }
+
+    clearTimeout(switchTimer);
+    if (mediaWrap) mediaWrap.classList.add("is-switching");
+    if (infoWrap) infoWrap.classList.add("is-switching");
+    switchTimer = setTimeout(() => {
+      paintDetails();
+      requestAnimationFrame(() => {
+        if (mediaWrap) mediaWrap.classList.remove("is-switching");
+        if (infoWrap) infoWrap.classList.remove("is-switching");
+      });
+    }, 170);
+  }
+
+  const prevBtn = document.getElementById("skin-prev");
+  const nextBtn = document.getElementById("skin-next");
+  if (prevBtn) prevBtn.addEventListener("click", () => select(currentIndex - 1, true));
+  if (nextBtn) nextBtn.addEventListener("click", () => select(currentIndex + 1, true));
+
+  document.addEventListener("keydown", (e) => {
+    const panel = document.getElementById("panel-projects");
+    if (!panel || !panel.classList.contains("active")) return;
+    if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+    const isRtl = document.documentElement.dir === "rtl";
+    if (e.key === "ArrowRight") select(currentIndex + (isRtl ? -1 : 1), true);
+    else if (e.key === "ArrowLeft") select(currentIndex + (isRtl ? 1 : -1), true);
+  });
+
+  select(0, false);
 }
 
 function renderProject() {
@@ -373,6 +524,7 @@ function renderProject() {
   const curIdx = allKeys.indexOf(resolvedId);
 
   document.title = `${data.title} | Harzheen Hawzheen`;
+  applyProjectTheme(data, data.image, false);
 
   const idxEl = document.getElementById("project-index");
   if (idxEl) {
@@ -959,7 +1111,7 @@ const I18N = {
     navExpertise: "Expertise",
     navExperience: "Experience",
     navContact: "Contact",
-    badge: "CEO & Founder of Vayno · Available for Select Work",
+    badge: "CEO & Founder of Vayno // Available for Select Work",
     heroName: "Harzheen Hawzheen",
     heroRole: "Software Developer, Creator & Founder.",
     bio: "CEO & Founder of Vayno Agency and Main Developer behind Planorwise and SyncroByt. I build complete desktop, web, and mobile applications, configure and host live servers, create graphic design and visual identities, and develop practical AI workflows and automation — leading every project from the first idea to a finished, running product.",
@@ -978,31 +1130,36 @@ const I18N = {
     statYears: "Years Experience",
     portraitName: "Harzheen Hawzheen",
     portraitSub: "CEO, Vayno · Erbil",
-    showcaseEyebrow: "01 / Selected Work",
+    showcaseEyebrow: "01 // Project Armory",
     showcaseTitleA: "Flagship",
     showcaseTitleB: "Products & Craft",
-    showcaseSub: "Led as Main Developer on Planorwise and SyncroByt, alongside live digital products built and shipped through Vayno Agency.",
+    showcaseSub: "Select any project below to preview it live and shift the stage atmosphere — featuring Planorwise and SyncroByt as flagship builds.",
+    stackLabel: "STACK // MODULES",
+    inspectProject: "Inspect Full Project",
+    selectLoadout: "SELECT PROJECT // EQUIP VIEW",
+    keyHint: "← → KEYS OR CLICK",
+    coreSkillsTitle: "CORE DISCIPLINES & LANGUAGES",
     tabProjects: "Projects",
     tabStack: "Tech Stack",
     tabCerts: "Credentials",
     previewsTitle: "Project Previews",
     openProject: "Open Project",
     viewCode: "View Code",
-    aboutEyebrow: "02 / Capabilities",
+    aboutEyebrow: "02 // Capabilities",
     aboutTitleA: "Engineering, Infrastructure",
     aboutTitleB: "& Visual Direction",
     aboutSub: "From agency leadership at Vayno to software engineering at Aice.tech, every layer is built with precision and intent.",
-    processEyebrow: "03 / Methodology",
+    processEyebrow: "03 // Methodology",
     processTitleA: "How Products",
     processTitleB: "Come to Life",
     processSub: "A disciplined approach from architecture to live deployment — turning ideas into reliable production software.",
     stepLbl: "Phase",
-    expEyebrow: "04 / Experience",
+    expEyebrow: "04 // Experience",
     expTitleA: "Leadership &",
     expTitleB: "Career Ledger",
     expSub: "Leading Vayno Agency, developing at Aice.tech, and architecting flagship desktop and web products.",
     expYears: "Years of Experience",
-    contactEyebrow: "05 / Inquiries",
+    contactEyebrow: "05 // Inquiries",
     contactTitleA: "Let's build something",
     contactTitleB: "worth remembering.",
     contactSub: "Have a desktop application, web platform, server infrastructure, or AI system to build? Reach out directly or through Vayno Agency.",
@@ -1078,10 +1235,15 @@ const I18N = {
     statYears: "ساڵ ئەزموون",
     portraitName: "هەرژین هاوژین",
     portraitSub: "بەڕێوەبەری Vayno · هەولێر",
-    showcaseEyebrow: "٠١ / پرۆژە هەڵبژێردراوەکان",
+    showcaseEyebrow: "٠١ // پێشانگای پرۆژەکان",
     showcaseTitleA: "پرۆژە سەرەکییەکان",
     showcaseTitleB: "و کارەکانی Vayno",
-    showcaseSub: "گەشەپێدەری سەرەکی لە Planorwise و SyncroByt، لەگەڵ ئەو ماڵپەڕ و بەرنامانەی لە ڕێگەی ئاژانسی Vayno دروستمان کردوون و ئێستا کار دەکەن.",
+    showcaseSub: "هەر پرۆژەیەک لە خوارەوە هەڵبژێرە تا ڕووکار و پاشبنەما بە زیندوویی لەگەڵیدا بگۆڕێت — بە تایبەت Planorwise و SyncroByt.",
+    stackLabel: "تەکنەلۆژیا و بەشەکان",
+    inspectProject: "بینینی وردەکاری پرۆژە",
+    selectLoadout: "پرۆژەیەک هەڵبژێرە بۆ پێشاندان",
+    keyHint: "کرتە بکە یان کلیلی ← →",
+    coreSkillsTitle: "بوارە سەرەکییەکان و زمانەکان",
     tabProjects: "پرۆژەکان",
     tabStack: "تەکنەلۆژیا",
     tabCerts: "بڕوانامەکان",
@@ -1201,38 +1363,34 @@ function renderRoles() {
 
   ROLES.forEach((entry, i) => {
     const role = langState.lang === "ku" && entry.ku ? entry.ku : entry;
-    const card = document.createElement("article");
-    card.className = "role-card lux-surface";
+    const row = document.createElement("article");
+    row.className = "cap-row";
 
-    const top = document.createElement("div");
-    top.className = "role-top";
-    const icon = document.createElement("span");
-    icon.className = "role-icon";
-    icon.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${ROLE_ICONS[entry.icon] || ""}</svg>`;
     const num = document.createElement("span");
-    num.className = "role-num";
+    num.className = "cap-num";
     num.textContent = String(i + 1).padStart(2, "0");
-    top.appendChild(icon);
-    top.appendChild(num);
 
     const h3 = document.createElement("h3");
+    h3.className = "cap-title";
     h3.textContent = role.title;
+
     const p = document.createElement("p");
+    p.className = "cap-desc";
     p.textContent = role.desc;
 
     const ul = document.createElement("ul");
-    ul.className = "role-points";
+    ul.className = "cap-points";
     (role.points || []).forEach((pt) => {
       const li = document.createElement("li");
       li.textContent = pt;
       ul.appendChild(li);
     });
 
-    card.appendChild(top);
-    card.appendChild(h3);
-    card.appendChild(p);
-    card.appendChild(ul);
-    grid.appendChild(card);
+    row.appendChild(num);
+    row.appendChild(h3);
+    row.appendChild(p);
+    row.appendChild(ul);
+    grid.appendChild(row);
   });
 }
 
@@ -1748,6 +1906,27 @@ function initStarfield() {
     else start();
   });
 
+  // Dynamic theme tint injected when switching project skins
+  let skinTint = [186, 212, 255];
+  starfieldSkinPulse = (rgbArr, triggerWarp) => {
+    if (Array.isArray(rgbArr) && rgbArr.length === 3) {
+      // Blend toward diamond-white so stars stay crisp & radiant
+      skinTint = [
+        Math.round(rgbArr[0] * 0.55 + 255 * 0.45),
+        Math.round(rgbArr[1] * 0.55 + 255 * 0.45),
+        Math.round(rgbArr[2] * 0.55 + 255 * 0.45)
+      ];
+      // Retint hero & foreground stars dynamically
+      stars.forEach((st) => {
+        if (st.tier >= 2 && Math.random() > 0.35) st.tint = skinTint;
+      });
+    }
+    if (triggerWarp && !reduced) {
+      warpBoost = Math.min(0.032, warpBoost + 0.015);
+      pulses.push({ x: cx, y: cy, r: 14, alpha: 0.28 });
+    }
+  };
+
   resize();
   start();
 }
@@ -1878,7 +2057,8 @@ function initFontLoader() {
 
 // --- boot (kept at the bottom so all data consts above are initialized first) ---
 initLangToggle();
-renderProjectCards();
+initStarfield();
+initSkinSelector();
 renderExperience();
 renderRoles();
 renderProcess();
@@ -1893,7 +2073,6 @@ if (document.getElementById("links-list")) {
 
 initImageFallbacks();
 initFontLoader();
-initStarfield();
 initReveal();
 initScrollUI();
 initSurfaceLight();
