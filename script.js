@@ -1344,7 +1344,7 @@ function initReveal() {
   });
 }
 
-/* 1b. Star Wars 3D Deep-Space Starfield + Scroll Hyperspace Warp Streaks */
+/* 1b. Dynamic Multi-Size Star Wars 3D Starfield + Hyperspace Warp + Shooting Stars + Cursor Gravity */
 function initStarfield() {
   const canvas = document.getElementById("starfield");
   if (!canvas) return;
@@ -1358,42 +1358,92 @@ function initStarfield() {
   let height = 0;
   let cx = 0;
   let cy = 0;
-  let fov = 420;
+  let fov = 460;
   let stars = [];
+  let meteors = [];
+  let pulses = [];
   let running = false;
   let rafId = null;
+  let nextMeteorAt = performance.now() + 1400;
 
-  // Smooth vanishing-point offset from mouse & hyperspace warp boost from scroll
-  let mx = 0;
-  let my = 0;
-  let tmx = 0;
-  let tmy = 0;
+  // Responsive camera steering + live cursor coordinates + scroll hyperspace warp
+  let camX = 0;
+  let camY = 0;
+  let targetCamX = 0;
+  let targetCamY = 0;
+  const pointer = { x: -9999, y: -9999, active: false };
   let lastScrollY = window.scrollY;
-  // Subtle opening hyperspace deceleration into deep-space cruise
-  let warpBoost = reduced ? 0 : 0.013;
+  // Opening hyperspace arrival glide into deep-space flight
+  let warpBoost = reduced ? 0 : 0.018;
 
-  // Refined monochrome & faint cosmic starlight palette (obsidian-luxury cohesive)
+  // Natural cosmic starlight color temperatures (crisp silver, ice-blue, diamond white, pale ivory)
   const TINTS = [
     [255, 255, 255],
-    [226, 232, 244],
-    [198, 212, 238],
-    [240, 238, 232]
+    [224, 234, 255],
+    [186, 212, 255],
+    [244, 240, 230],
+    [206, 220, 246]
   ];
 
+  // 4 distinct size tiers for dramatic multi-size starfield depth:
+  // tier 0: tiny distant dust | tier 1: medium cruisers | tier 2: bright foreground | tier 3: giant radiant hero stars w/ 4-point flare
   function spawnStar(initial = false) {
-    const spread = Math.max(width, height) * 1.15;
-    const z = initial ? (0.08 + Math.random() * 0.92) : (0.86 + Math.random() * 0.14);
+    const spread = Math.max(width, height) * 1.3;
+    const z = initial ? (0.06 + Math.random() * 0.94) : (0.85 + Math.random() * 0.15);
+    const roll = Math.random();
+    let tier = 0;
+    let baseSize = 0.65;
+    let speedMul = 0.72;
+
+    if (roll > 0.93) {
+      tier = 3; // Giant hero stars with 4-point optical diffraction spikes
+      baseSize = 3.2 + Math.random() * 1.9;
+      speedMul = 1.45;
+    } else if (roll > 0.76) {
+      tier = 2; // Large luminous foreground stars with corona halo
+      baseSize = 2.0 + Math.random() * 1.25;
+      speedMul = 1.18;
+    } else if (roll > 0.44) {
+      tier = 1; // Medium cruising stars
+      baseSize = 1.1 + Math.random() * 0.85;
+      speedMul = 0.95;
+    } else {
+      tier = 0; // Fine distant galaxy dust
+      baseSize = 0.45 + Math.random() * 0.5;
+      speedMul = 0.62;
+    }
+
     const tint = TINTS[Math.floor(Math.random() * TINTS.length)];
     return {
       x: (Math.random() - 0.5) * spread,
       y: (Math.random() - 0.5) * spread,
       z,
       pz: z,
-      size: 0.7 + Math.random() * 1.35,
+      tier,
+      baseSize,
+      speedMul,
       twinklePhase: Math.random() * Math.PI * 2,
-      twinkleSpeed: 0.015 + Math.random() * 0.03,
+      twinkleSpeed: 0.02 + Math.random() * 0.045,
       tint
     };
+  }
+
+  function spawnMeteor() {
+    const fromLeft = Math.random() > 0.5;
+    const startX = fromLeft ? Math.random() * width * 0.65 : width * (0.35 + Math.random() * 0.65);
+    const startY = Math.random() * height * 0.42;
+    const angle = fromLeft ? (0.35 + Math.random() * 0.4) : (Math.PI - 0.35 - Math.random() * 0.4);
+    const speed = 13 + Math.random() * 11;
+    meteors.push({
+      x: startX,
+      y: startY,
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed,
+      len: 75 + Math.random() * 95,
+      life: 0,
+      maxLife: 34 + Math.random() * 24,
+      width: 1.2 + Math.random() * 1.1
+    });
   }
 
   function resize() {
@@ -1401,91 +1451,167 @@ function initStarfield() {
     height = window.innerHeight;
     cx = width * 0.5;
     cy = height * 0.5;
-    fov = Math.min(width, height) * 0.58;
+    fov = Math.min(width, height) * 0.62;
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
     canvas.style.width = `${width}px`;
     canvas.style.height = `${height}px`;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    const count = width < 768 ? 160 : 320;
+    // Responsive star count scaled by viewport area (silky 60fps on mobile through 4K)
+    const count = Math.max(170, Math.min(420, Math.floor((width * height) / 3600)));
     stars = Array.from({ length: count }, () => spawnStar(true));
     if (reduced) drawStatic();
   }
 
+  function drawFlare(x, y, radius, alpha, tint) {
+    const [cr, cg, cb] = tint;
+    // Soft radial corona
+    const corona = ctx.createRadialGradient(x, y, 0, x, y, radius * 4.2);
+    corona.addColorStop(0, `rgba(${cr}, ${cg}, ${cb}, ${(alpha * 0.55).toFixed(3)})`);
+    corona.addColorStop(0.35, `rgba(${cr}, ${cg}, ${cb}, ${(alpha * 0.16).toFixed(3)})`);
+    corona.addColorStop(1, `rgba(${cr}, ${cg}, ${cb}, 0)`);
+    ctx.fillStyle = corona;
+    ctx.beginPath();
+    ctx.arc(x, y, radius * 4.2, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Crisp 4-point optical diffraction cross spikes
+    const arm = radius * 5.2;
+    const drawSpike = (x1, y1, x2, y2) => {
+      const g = ctx.createLinearGradient(x1, y1, x2, y2);
+      g.addColorStop(0, `rgba(${cr}, ${cg}, ${cb}, 0)`);
+      g.addColorStop(0.5, `rgba(255, 255, 255, ${(alpha * 0.72).toFixed(3)})`);
+      g.addColorStop(1, `rgba(${cr}, ${cg}, ${cb}, 0)`);
+      ctx.strokeStyle = g;
+      ctx.lineWidth = Math.max(0.75, radius * 0.34);
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x2, y2);
+      ctx.stroke();
+    };
+    drawSpike(x - arm, y, x + arm, y);
+    drawSpike(x, y - arm, x, y + arm);
+  }
+
   function drawStatic() {
     ctx.clearRect(0, 0, width, height);
+    const scale = fov / 420;
     for (const s of stars) {
-      const sx = cx + (s.x / s.z) * (fov / 420);
-      const sy = cy + (s.y / s.z) * (fov / 420);
+      const sx = cx + (s.x / s.z) * scale;
+      const sy = cy + (s.y / s.z) * scale;
       if (sx < 0 || sx > width || sy < 0 || sy > height) continue;
       const depth = 1 - s.z;
-      const r = Math.max(0.45, depth * s.size * 1.4);
+      const r = Math.max(0.45, (0.35 + depth * 1.15) * s.baseSize);
+      const alpha = Math.min(0.95, 0.22 + depth * 0.72);
+      if (s.tier === 3 && depth > 0.35) drawFlare(sx, sy, r, alpha, s.tint);
       const [cr, cg, cb] = s.tint;
-      ctx.fillStyle = `rgba(${cr}, ${cg}, ${cb}, ${(0.18 + depth * 0.62).toFixed(3)})`;
+      ctx.fillStyle = `rgba(${cr}, ${cg}, ${cb}, ${alpha.toFixed(3)})`;
       ctx.beginPath();
       ctx.arc(sx, sy, r, 0, Math.PI * 2);
       ctx.fill();
     }
   }
 
-  function frame() {
+  function frame(now) {
     if (!running) return;
     ctx.clearRect(0, 0, width, height);
 
-    // Smooth camera drift & hyperspace boost decay
-    mx += (tmx - mx) * 0.045;
-    my += (tmy - my) * 0.045;
-    warpBoost *= 0.91;
+    // Smooth responsive cockpit camera steering & hyperspace velocity decay
+    camX += (targetCamX - camX) * 0.055;
+    camY += (targetCamY - camY) * 0.055;
+    warpBoost *= 0.925;
     if (warpBoost < 0.0002) warpBoost = 0;
 
-    const baseSpeed = 0.00145;
-    const speed = baseSpeed + warpBoost;
-    const vcx = cx + mx;
-    const vcy = cy + my;
+    const baseSpeed = 0.0022;
+    const vcx = cx + camX;
+    const vcy = cy + camY;
     const scale = fov / 420;
+
+    // Update & render click hyperspace pulse waves
+    for (let p = pulses.length - 1; p >= 0; p--) {
+      const wave = pulses[p];
+      wave.r += 16;
+      wave.alpha *= 0.92;
+      if (wave.alpha < 0.015 || wave.r > Math.max(width, height)) {
+        pulses.splice(p, 1);
+        continue;
+      }
+      ctx.strokeStyle = `rgba(218, 228, 250, ${wave.alpha.toFixed(3)})`;
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.arc(wave.x, wave.y, wave.r, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+
+    // Collect bright stars near cursor for subtle responsive constellation glints
+    const nearCursor = [];
 
     for (let i = 0; i < stars.length; i++) {
       const s = stars[i];
       s.pz = s.z;
-      s.z -= speed * (0.65 + (1 - s.z) * 1.35);
+      const stepSpeed = (baseSpeed * s.speedMul) + warpBoost * (0.75 + s.speedMul * 0.45);
+      s.z -= stepSpeed * (0.55 + (1 - s.z) * 1.45);
       s.twinklePhase += s.twinkleSpeed;
 
-      if (s.z <= 0.03) {
+      if (s.z <= 0.025) {
         stars[i] = spawnStar(false);
         continue;
       }
 
-      const sx = vcx + (s.x / s.z) * scale;
-      const sy = vcy + (s.y / s.z) * scale;
+      let sx = vcx + (s.x / s.z) * scale;
+      let sy = vcy + (s.y / s.z) * scale;
 
-      if (sx < -40 || sx > width + 40 || sy < -40 || sy > height + 40) {
+      if (sx < -60 || sx > width + 60 || sy < -60 || sy > height + 60) {
         stars[i] = spawnStar(false);
         continue;
       }
 
-      // Previous position stretched slightly further back when warpBoost surges (hyperspace streaks!)
-      const trailZ = Math.min(1, s.pz + warpBoost * 3.4);
+      // Responsive gravitational interaction near pointer
+      let proximity = 0;
+      if (pointer.active) {
+        const mdx = sx - pointer.x;
+        const mdy = sy - pointer.y;
+        const mdist = Math.hypot(mdx, mdy);
+        if (mdist < 185 && mdist > 0.1) {
+          proximity = 1 - mdist / 185;
+          const push = proximity * proximity * (8 + s.tier * 5);
+          sx += (mdx / mdist) * push;
+          sy += (mdy / mdist) * push;
+        }
+      }
+
+      // Check click shockwave glint boost
+      let waveBoost = 0;
+      for (const wave of pulses) {
+        const wd = Math.abs(Math.hypot(sx - wave.x, sy - wave.y) - wave.r);
+        if (wd < 42) waveBoost = Math.max(waveBoost, (1 - wd / 42) * wave.alpha * 3.5);
+      }
+
+      // Hyperspace trail tail length scales dynamically with depth + scroll warp
+      const trailZ = Math.min(1, s.pz + warpBoost * (2.8 + s.tier * 0.65) + 0.0025 * s.speedMul);
       const px = vcx + (s.x / trailZ) * scale;
       const py = vcy + (s.y / trailZ) * scale;
 
       const depth = Math.max(0, Math.min(1, 1 - s.z));
-      const twinkle = 0.8 + 0.2 * Math.sin(s.twinklePhase);
-      const alpha = Math.min(0.96, (0.24 + depth * 0.74) * twinkle);
-      const radius = Math.max(0.5, depth * s.size * 1.5);
+      const twinkle = 0.72 + 0.28 * Math.sin(s.twinklePhase);
+      const alpha = Math.min(1, (0.24 + depth * 0.76) * twinkle + proximity * 0.35 + waveBoost * 0.5);
+      const radius = Math.max(0.45, (0.32 + depth * 1.28) * s.baseSize * (1 + proximity * 0.45 + waveBoost * 0.5));
       const [cr, cg, cb] = s.tint;
 
-      const dx = sx - px;
-      const dy = sy - py;
-      const dist = Math.hypot(dx, dy);
+      if (proximity > 0.22 && s.tier >= 1 && nearCursor.length < 18) {
+        nearCursor.push({ x: sx, y: sy, p: proximity });
+      }
 
-      // Draw Star Wars streak line when gliding / warping
-      if (dist > 0.9) {
+      // Draw Star Wars radial streak tail
+      const dist = Math.hypot(sx - px, sy - py);
+      if (dist > 0.8) {
         const grad = ctx.createLinearGradient(px, py, sx, sy);
         grad.addColorStop(0, `rgba(${cr}, ${cg}, ${cb}, 0)`);
-        grad.addColorStop(1, `rgba(${cr}, ${cg}, ${cb}, ${(alpha * 0.88).toFixed(3)})`);
+        grad.addColorStop(0.65, `rgba(${cr}, ${cg}, ${cb}, ${(alpha * 0.42).toFixed(3)})`);
+        grad.addColorStop(1, `rgba(255, 255, 255, ${(alpha * 0.92).toFixed(3)})`);
         ctx.strokeStyle = grad;
-        ctx.lineWidth = Math.max(0.65, radius * 1.0);
+        ctx.lineWidth = Math.max(0.6, radius * (warpBoost > 0.004 ? 0.92 : 0.72));
         ctx.lineCap = "round";
         ctx.beginPath();
         ctx.moveTo(px, py);
@@ -1493,18 +1619,80 @@ function initStarfield() {
         ctx.stroke();
       }
 
-      // Soft starlight glow on bright foreground stars
-      if (depth > 0.72) {
-        ctx.fillStyle = `rgba(${cr}, ${cg}, ${cb}, ${(alpha * 0.16).toFixed(3)})`;
+      // Radiant flare / halo on large foreground & giant hero stars
+      if (s.tier === 3 && depth > 0.22) {
+        drawFlare(sx, sy, radius, alpha, s.tint);
+      } else if ((s.tier === 2 && depth > 0.35) || proximity > 0.4) {
+        const halo = ctx.createRadialGradient(sx, sy, 0, sx, sy, radius * 3.2);
+        halo.addColorStop(0, `rgba(${cr}, ${cg}, ${cb}, ${(alpha * 0.35).toFixed(3)})`);
+        halo.addColorStop(1, `rgba(${cr}, ${cg}, ${cb}, 0)`);
+        ctx.fillStyle = halo;
         ctx.beginPath();
-        ctx.arc(sx, sy, radius * 3.1, 0, Math.PI * 2);
+        ctx.arc(sx, sy, radius * 3.2, 0, Math.PI * 2);
         ctx.fill();
       }
 
-      // Crisp starlight core
+      // Crisp luminous star core
       ctx.fillStyle = `rgba(${cr}, ${cg}, ${cb}, ${alpha.toFixed(3)})`;
       ctx.beginPath();
       ctx.arc(sx, sy, radius, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // Subtle responsive starlight filaments right around the active pointer
+    if (nearCursor.length > 1) {
+      for (let i = 0; i < nearCursor.length; i++) {
+        for (let j = i + 1; j < nearCursor.length; j++) {
+          const a = nearCursor[i];
+          const b = nearCursor[j];
+          const d = Math.hypot(a.x - b.x, a.y - b.y);
+          if (d < 135) {
+            const lineAlpha = (1 - d / 135) * Math.min(a.p, b.p) * 0.34;
+            ctx.strokeStyle = `rgba(216, 228, 250, ${lineAlpha.toFixed(3)})`;
+            ctx.lineWidth = 0.85;
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.lineTo(b.x, b.y);
+            ctx.stroke();
+          }
+        }
+      }
+    }
+
+    // Periodic sleek shooting stars / comets across deep space
+    if (now >= nextMeteorAt) {
+      spawnMeteor();
+      nextMeteorAt = now + 2400 + Math.random() * 3200;
+    }
+    for (let m = meteors.length - 1; m >= 0; m--) {
+      const met = meteors[m];
+      met.x += met.vx;
+      met.y += met.vy;
+      met.life += 1;
+      const p = met.life / met.maxLife;
+      if (p >= 1) {
+        meteors.splice(m, 1);
+        continue;
+      }
+      const fade = Math.sin(p * Math.PI);
+      const speedMag = Math.hypot(met.vx, met.vy) || 1;
+      const tx = met.x - (met.vx / speedMag) * met.len;
+      const ty = met.y - (met.vy / speedMag) * met.len;
+      const mg = ctx.createLinearGradient(tx, ty, met.x, met.y);
+      mg.addColorStop(0, "rgba(210, 226, 255, 0)");
+      mg.addColorStop(0.75, `rgba(220, 232, 255, ${(fade * 0.45).toFixed(3)})`);
+      mg.addColorStop(1, `rgba(255, 255, 255, ${(fade * 0.95).toFixed(3)})`);
+      ctx.strokeStyle = mg;
+      ctx.lineWidth = met.width;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(tx, ty);
+      ctx.lineTo(met.x, met.y);
+      ctx.stroke();
+
+      ctx.fillStyle = `rgba(255, 255, 255, ${(fade * 0.95).toFixed(3)})`;
+      ctx.beginPath();
+      ctx.arc(met.x, met.y, met.width * 1.15, 0, Math.PI * 2);
       ctx.fill();
     }
 
@@ -1524,10 +1712,26 @@ function initStarfield() {
   }
 
   window.addEventListener("resize", resize, { passive: true });
+
   window.addEventListener("pointermove", (e) => {
     if (reduced) return;
-    tmx = ((e.clientX / Math.max(1, width)) - 0.5) * -42;
-    tmy = ((e.clientY / Math.max(1, height)) - 0.5) * -28;
+    pointer.x = e.clientX;
+    pointer.y = e.clientY;
+    pointer.active = true;
+    targetCamX = ((e.clientX / Math.max(1, width)) - 0.5) * -125;
+    targetCamY = ((e.clientY / Math.max(1, height)) - 0.5) * -80;
+  }, { passive: true });
+
+  window.addEventListener("pointerleave", () => {
+    pointer.active = false;
+    targetCamX = 0;
+    targetCamY = 0;
+  });
+
+  window.addEventListener("pointerdown", (e) => {
+    if (reduced) return;
+    pulses.push({ x: e.clientX, y: e.clientY, r: 8, alpha: 0.34 });
+    warpBoost = Math.min(0.032, warpBoost + 0.009);
   }, { passive: true });
 
   window.addEventListener("scroll", () => {
@@ -1535,8 +1739,8 @@ function initStarfield() {
     const nowY = window.scrollY;
     const delta = Math.abs(nowY - lastScrollY);
     lastScrollY = nowY;
-    // Scroll triggers smooth Star Wars hyperspace streak boost
-    warpBoost = Math.min(0.022, warpBoost + delta * 0.00014);
+    // Scroll launches dramatic Star Wars hyperspace streak surge
+    warpBoost = Math.min(0.034, warpBoost + delta * 0.00022);
   }, { passive: true });
 
   document.addEventListener("visibilitychange", () => {

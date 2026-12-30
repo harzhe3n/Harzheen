@@ -13,10 +13,10 @@
   --font-mono: "DM Mono", monospace;
   --font-code: "JetBrains Mono", monospace;
 
-  --bg: #030305;
-  --bg-elevated: rgba(9, 10, 14, 0.84);
-  --bg-card: rgba(11, 12, 17, 0.78);
-  --bg-card-hover: rgba(18, 20, 27, 0.88);
+  --bg: #020306;
+  --bg-elevated: rgba(8, 10, 16, 0.72);
+  --bg-card: rgba(10, 12, 19, 0.68);
+  --bg-card-hover: rgba(17, 20, 30, 0.82);
 
   --surface: rgba(255, 255, 255, 0.024);
   --surface-hover: rgba(255, 255, 255, 0.048);
@@ -137,7 +137,7 @@ h1, h2, h3, h4 {
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
-  background: radial-gradient(ellipse 90% 70% at 50% 45%, #07080d 0%, #030305 68%, #010102 100%);
+  background: radial-gradient(ellipse 100% 80% at 50% 45%, #070a14 0%, #030408 62%, #010204 100%);
 }
 
 #starfield {
@@ -150,11 +150,19 @@ h1, h2, h3, h4 {
 
 .ambient-light {
   position: absolute;
-  inset: 0;
+  inset: -12%;
   background:
-    radial-gradient(ellipse 68% 42% at 50% -8%, rgba(210, 222, 248, 0.055), transparent 70%),
-    radial-gradient(ellipse 46% 38% at 86% 24%, rgba(180, 198, 232, 0.032), transparent 68%),
-    radial-gradient(ellipse 42% 36% at 14% 78%, rgba(170, 186, 220, 0.025), transparent 70%);
+    radial-gradient(ellipse 46% 36% at 22% 24%, rgba(124, 158, 232, 0.095), transparent 68%),
+    radial-gradient(ellipse 44% 38% at 80% 72%, rgba(168, 190, 238, 0.075), transparent 70%),
+    radial-gradient(ellipse 52% 32% at 54% 10%, rgba(215, 226, 250, 0.055), transparent 68%);
+  animation: nebulaDrift 26s ease-in-out infinite alternate;
+  will-change: transform, opacity;
+}
+
+@keyframes nebulaDrift {
+  0%   { transform: translate3d(-2%, -1.5%, 0) scale(1); opacity: 0.85; }
+  50%  { transform: translate3d(2%, 1.5%, 0) scale(1.06); opacity: 1; }
+  100% { transform: translate3d(-1%, 2.5%, 0) scale(1.02); opacity: 0.9; }
 }
 
 .grain {
