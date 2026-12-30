@@ -1184,7 +1184,10 @@ function applyLang(lang) {
 function restartDynamic() {
   ["timeline", "role-grid", "steps"].forEach((id) => {
     const el = document.getElementById(id);
-    if (el) el.innerHTML = "";
+    if (el) {
+      el.innerHTML = "";
+      el.classList.remove("in");
+    }
   });
   renderExperience();
   renderRoles();
@@ -1317,9 +1320,10 @@ function initLangToggle() {
    CALM, REFINED INTERACTIONS
    ============================================================ */
 
-/* 1. Gentle reveal on scroll */
+/* 1. Slide & Pop-Up reveal choreographer on scroll */
 function initReveal() {
-  const els = document.querySelectorAll(".reveal, .reveal-stagger, .draw-rule");
+  const SELECTOR = ".reveal, .reveal-stagger, .pop-stagger, .slide-stagger, .slide-ledger, .reveal-slide-start, .reveal-slide-end, .draw-rule";
+  const els = document.querySelectorAll(SELECTOR);
   if (!els.length) return;
 
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
@@ -1338,6 +1342,210 @@ function initReveal() {
   els.forEach((el) => {
     if (!el.classList.contains("in")) observer.observe(el);
   });
+}
+
+/* 1b. Star Wars 3D Deep-Space Starfield + Scroll Hyperspace Warp Streaks */
+function initStarfield() {
+  const canvas = document.getElementById("starfield");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+  let width = 0;
+  let height = 0;
+  let cx = 0;
+  let cy = 0;
+  let fov = 420;
+  let stars = [];
+  let running = false;
+  let rafId = null;
+
+  // Smooth vanishing-point offset from mouse & hyperspace warp boost from scroll
+  let mx = 0;
+  let my = 0;
+  let tmx = 0;
+  let tmy = 0;
+  let lastScrollY = window.scrollY;
+  // Subtle opening hyperspace deceleration into deep-space cruise
+  let warpBoost = reduced ? 0 : 0.013;
+
+  // Refined monochrome & faint cosmic starlight palette (obsidian-luxury cohesive)
+  const TINTS = [
+    [255, 255, 255],
+    [226, 232, 244],
+    [198, 212, 238],
+    [240, 238, 232]
+  ];
+
+  function spawnStar(initial = false) {
+    const spread = Math.max(width, height) * 1.15;
+    const z = initial ? (0.08 + Math.random() * 0.92) : (0.86 + Math.random() * 0.14);
+    const tint = TINTS[Math.floor(Math.random() * TINTS.length)];
+    return {
+      x: (Math.random() - 0.5) * spread,
+      y: (Math.random() - 0.5) * spread,
+      z,
+      pz: z,
+      size: 0.7 + Math.random() * 1.35,
+      twinklePhase: Math.random() * Math.PI * 2,
+      twinkleSpeed: 0.015 + Math.random() * 0.03,
+      tint
+    };
+  }
+
+  function resize() {
+    width = window.innerWidth;
+    height = window.innerHeight;
+    cx = width * 0.5;
+    cy = height * 0.5;
+    fov = Math.min(width, height) * 0.58;
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(height * dpr);
+    canvas.style.width = `${width}px`;
+    canvas.style.height = `${height}px`;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const count = width < 768 ? 160 : 320;
+    stars = Array.from({ length: count }, () => spawnStar(true));
+    if (reduced) drawStatic();
+  }
+
+  function drawStatic() {
+    ctx.clearRect(0, 0, width, height);
+    for (const s of stars) {
+      const sx = cx + (s.x / s.z) * (fov / 420);
+      const sy = cy + (s.y / s.z) * (fov / 420);
+      if (sx < 0 || sx > width || sy < 0 || sy > height) continue;
+      const depth = 1 - s.z;
+      const r = Math.max(0.45, depth * s.size * 1.4);
+      const [cr, cg, cb] = s.tint;
+      ctx.fillStyle = `rgba(${cr}, ${cg}, ${cb}, ${(0.18 + depth * 0.62).toFixed(3)})`;
+      ctx.beginPath();
+      ctx.arc(sx, sy, r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  function frame() {
+    if (!running) return;
+    ctx.clearRect(0, 0, width, height);
+
+    // Smooth camera drift & hyperspace boost decay
+    mx += (tmx - mx) * 0.045;
+    my += (tmy - my) * 0.045;
+    warpBoost *= 0.91;
+    if (warpBoost < 0.0002) warpBoost = 0;
+
+    const baseSpeed = 0.00145;
+    const speed = baseSpeed + warpBoost;
+    const vcx = cx + mx;
+    const vcy = cy + my;
+    const scale = fov / 420;
+
+    for (let i = 0; i < stars.length; i++) {
+      const s = stars[i];
+      s.pz = s.z;
+      s.z -= speed * (0.65 + (1 - s.z) * 1.35);
+      s.twinklePhase += s.twinkleSpeed;
+
+      if (s.z <= 0.03) {
+        stars[i] = spawnStar(false);
+        continue;
+      }
+
+      const sx = vcx + (s.x / s.z) * scale;
+      const sy = vcy + (s.y / s.z) * scale;
+
+      if (sx < -40 || sx > width + 40 || sy < -40 || sy > height + 40) {
+        stars[i] = spawnStar(false);
+        continue;
+      }
+
+      // Previous position stretched slightly further back when warpBoost surges (hyperspace streaks!)
+      const trailZ = Math.min(1, s.pz + warpBoost * 3.4);
+      const px = vcx + (s.x / trailZ) * scale;
+      const py = vcy + (s.y / trailZ) * scale;
+
+      const depth = Math.max(0, Math.min(1, 1 - s.z));
+      const twinkle = 0.8 + 0.2 * Math.sin(s.twinklePhase);
+      const alpha = Math.min(0.96, (0.24 + depth * 0.74) * twinkle);
+      const radius = Math.max(0.5, depth * s.size * 1.5);
+      const [cr, cg, cb] = s.tint;
+
+      const dx = sx - px;
+      const dy = sy - py;
+      const dist = Math.hypot(dx, dy);
+
+      // Draw Star Wars streak line when gliding / warping
+      if (dist > 0.9) {
+        const grad = ctx.createLinearGradient(px, py, sx, sy);
+        grad.addColorStop(0, `rgba(${cr}, ${cg}, ${cb}, 0)`);
+        grad.addColorStop(1, `rgba(${cr}, ${cg}, ${cb}, ${(alpha * 0.88).toFixed(3)})`);
+        ctx.strokeStyle = grad;
+        ctx.lineWidth = Math.max(0.65, radius * 1.0);
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(px, py);
+        ctx.lineTo(sx, sy);
+        ctx.stroke();
+      }
+
+      // Soft starlight glow on bright foreground stars
+      if (depth > 0.72) {
+        ctx.fillStyle = `rgba(${cr}, ${cg}, ${cb}, ${(alpha * 0.16).toFixed(3)})`;
+        ctx.beginPath();
+        ctx.arc(sx, sy, radius * 3.1, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Crisp starlight core
+      ctx.fillStyle = `rgba(${cr}, ${cg}, ${cb}, ${alpha.toFixed(3)})`;
+      ctx.beginPath();
+      ctx.arc(sx, sy, radius, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    rafId = requestAnimationFrame(frame);
+  }
+
+  function start() {
+    if (reduced || running) return;
+    running = true;
+    rafId = requestAnimationFrame(frame);
+  }
+
+  function stop() {
+    running = false;
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = null;
+  }
+
+  window.addEventListener("resize", resize, { passive: true });
+  window.addEventListener("pointermove", (e) => {
+    if (reduced) return;
+    tmx = ((e.clientX / Math.max(1, width)) - 0.5) * -42;
+    tmy = ((e.clientY / Math.max(1, height)) - 0.5) * -28;
+  }, { passive: true });
+
+  window.addEventListener("scroll", () => {
+    if (reduced) return;
+    const nowY = window.scrollY;
+    const delta = Math.abs(nowY - lastScrollY);
+    lastScrollY = nowY;
+    // Scroll triggers smooth Star Wars hyperspace streak boost
+    warpBoost = Math.min(0.022, warpBoost + delta * 0.00014);
+  }, { passive: true });
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) stop();
+    else start();
+  });
+
+  resize();
+  start();
 }
 
 /* 2. Quiet scroll progress filament & header scroll state + nav spy */
@@ -1425,7 +1633,17 @@ function initTabs() {
 
       document.querySelectorAll(".tab-panel").forEach((panel) => panel.classList.remove("active"));
       const panel = document.getElementById(`panel-${tab.dataset.tab}`);
-      if (panel) panel.classList.add("active");
+      if (panel) {
+        panel.classList.add("active");
+        // Replay pop-up / slide animations smoothly inside the newly activated tab
+        const animated = panel.querySelectorAll(".pop-stagger, .slide-stagger, .reveal, .reveal-slide-start, .reveal-slide-end");
+        animated.forEach((el) => el.classList.remove("in"));
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            animated.forEach((el) => el.classList.add("in"));
+          });
+        });
+      }
     });
   });
 }
@@ -1471,6 +1689,7 @@ if (document.getElementById("links-list")) {
 
 initImageFallbacks();
 initFontLoader();
+initStarfield();
 initReveal();
 initScrollUI();
 initSurfaceLight();
