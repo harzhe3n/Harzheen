@@ -3,14 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Harzheen Hawzheen | Software Developer &amp; Founder</title>
-  <meta name="description" content="Harzheen Hawzheen — software developer, founder of Shax Store, project leader, problem solver, AI prompt engineer and website developer.">
+  <title>Harzheen Hawzheen | CEO of Vayno &middot; Software &amp; Application Developer</title>
+  <meta name="description" content="Harzheen Hawzheen — CEO &amp; Founder of Vayno Agency, Developer at Aice.tech, Main Developer of Planorwise &amp; SyncroByt, Application Creator, Server Host, Graphic Designer and AI Professional.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- Scroll progress rail -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Minimal opening intro curtain (first visit per session, disabled under reduced motion) -->
+  <div class="intro-curtain" id="intro-curtain" aria-hidden="true">
+    <div class="ic-inner">
+      <div class="ic-name">
+        <span class="ic-mask"><span class="ic-word">HARZHEEN</span></span>
+        <span class="ic-mask"><span class="ic-word ic-muted">HAWZHEEN</span></span>
+      </div>
+      <p class="ic-tag mono">VAYNO &middot; AICE.TECH &middot; SOFTWARE &amp; AI</p>
+      <div class="ic-bar"><span class="ic-fill"></span></div>
+    </div>
+  </div>
 
   <div class="backdrop" aria-hidden="true">
     <div class="orb orb-a"></div>
@@ -22,7 +37,7 @@
   </div>
 
   <!-- language switcher: EN / كوردی -->
-  <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch language">
+  <button class="lang-btn magnetic" id="lang-btn" type="button" aria-label="Switch language">
     <span class="flag" id="lang-flag"></span>
     <span class="mono" id="lang-code">KU</span>
   </button>
@@ -36,42 +51,54 @@
         <img id="avatar" src="Screenshot 2026-08-23 224627.png" alt="Harzheen Hawzheen">
       </div>
 
-      <span class="mono-badge hero-in d2"><span class="dot"></span><span data-i18n="badge">&#10022; Founder &middot; Available for work</span></span>
+      <span class="mono-badge hero-in d2"><span class="dot"></span><span data-i18n="badge">&#10022; CEO of Vayno &middot; Developer at Aice.tech</span></span>
 
       <h1 class="hero-title">
-        <span class="line-one hero-in d3" data-i18n="titleOne">Software</span>
-        <span class="line-two hero-in-left d4" data-i18n="titleTwo">Developer</span>
+        <span class="line-one hero-in d3" data-i18n="titleOne" data-kinetic="hero">Software</span>
+        <span class="line-two hero-in-left d4" data-i18n="titleTwo" data-kinetic="hero">Developer</span>
       </h1>
 
       <p class="type-line hero-in d5"><span id="typed"></span><span class="type-cursor">_</span></p>
 
-      <p class="hero-bio hero-in d6" data-i18n="bio">Software developer and founder. I lead my own projects from idea to launch — solving real problems with fast, secure websites and AI workflows I engineer myself.</p>
+      <p class="hero-bio hero-in d6" data-i18n="bio">CEO &amp; Founder of Vayno Agency and Software Developer at Aice.tech. Main developer behind Planorwise and SyncroByt &mdash; I build desktop &amp; web applications, host &amp; manage servers, craft graphic design, and engineer AI workflows from idea to live launch.</p>
 
-      <!-- TODO: edit these to your own tech pills -->
       <div class="pill-row hero-in d6">
-        <span>JavaScript</span>
-        <span>Java</span>
-        <span>HTML &amp; CSS</span>
-        <span>MySQL</span>
-        <span data-i18n="pillPrompt">Prompt Engineering</span>
-        <span>Git</span>
+        <span data-i18n="pillApps">Application Creator</span>
+        <span data-i18n="pillHosting">Server Hosting</span>
+        <span data-i18n="pillAI">AI Professional</span>
+        <span data-i18n="pillDesign">Graphic Design</span>
+        <span>JavaScript &amp; Node.js</span>
+        <span>Electron</span>
       </div>
 
       <div class="hero-cta hero-in d7">
-        <a class="useful-btn" href="#work">
+        <a class="useful-btn magnetic" href="#work">
           <span data-i18n="ctaWork">View my work</span>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a class="btn-outline" href="#contact">
+        <a class="btn-outline magnetic" href="#contact">
           <span data-i18n="ctaTalk">Let's talk</span>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
         </a>
       </div>
 
       <div class="hero-stats hero-in d7">
-        <div class="stat"><strong>2+</strong><span data-i18n="statYears">Years shipping software</span></div>
-        <div class="stat"><strong data-i18n="statFounderVal">Founder</strong><span>Shax Store</span></div>
-        <div class="stat"><strong>AI</strong><span data-i18n="statAI">Prompt-engineered workflow</span></div>
+        <a class="stat stat-link" href="https://vayno.dev" target="_blank" rel="noopener">
+          <strong data-i18n="statCeoVal">CEO</strong>
+          <span data-i18n="statCeoLbl">Vayno Agency &#8599;</span>
+        </a>
+        <div class="stat">
+          <strong data-i18n="statAiceVal">Dev</strong>
+          <span data-i18n="statAiceLbl">Aice.tech</span>
+        </div>
+        <div class="stat">
+          <strong data-count="5" data-suffix="+">5+</strong>
+          <span data-i18n="statProducts">Live Products</span>
+        </div>
+        <div class="stat">
+          <strong data-count="2" data-suffix="+">2+</strong>
+          <span data-i18n="statYears">Years Shipping</span>
+        </div>
       </div>
     </div>
 
@@ -99,28 +126,32 @@
   <section id="about" class="home-section">
     <div class="section-head-center reveal">
       <span class="eyebrow mono" data-i18n="aboutEyebrow">01 — What I do</span>
-      <h2 data-i18n="aboutTitle">More than just code</h2>
-      <p data-i18n="aboutSub">I combine leadership, engineering and AI to take ideas from a blank page to a working product.</p>
+      <h2 data-i18n="aboutTitle" data-split="chars">More than just code</h2>
+      <p data-i18n="aboutSub" data-split="lines">I combine agency leadership, full-stack &amp; desktop engineering, server infrastructure, graphic design and AI to turn bold ideas into live products.</p>
     </div>
     <div id="role-grid" class="role-grid"><!-- auto-generated by script.js from ROLES --></div>
   </section>
+
+  <div class="section-divider"><span class="draw-rule" aria-hidden="true"></span></div>
 
   <!-- ============ HOW I LEAD ============ -->
   <section id="process" class="home-section">
     <div class="section-head-center reveal">
       <span class="eyebrow mono" data-i18n="processEyebrow">02 — Leadership</span>
-      <h2 data-i18n="processTitle">How I Lead a Project</h2>
-      <p data-i18n="processSub">The process I follow on every product — so ideas turn into results, not just plans.</p>
+      <h2 data-i18n="processTitle" data-split="chars">How I Lead a Project</h2>
+      <p data-i18n="processSub" data-split="lines">The process I follow across Vayno, Aice.tech and my own products — so ideas become real shipped software.</p>
     </div>
     <ol id="steps" class="steps reveal-stagger"><!-- auto-generated by script.js from PROCESS --></ol>
   </section>
+
+  <div class="section-divider"><span class="draw-rule" aria-hidden="true"></span></div>
 
   <!-- ============ PORTFOLIO SHOWCASE ============ -->
   <section id="work" class="home-section reveal-stagger">
     <div class="section-head-center">
       <span class="eyebrow mono" data-i18n="showcaseEyebrow">03 — Selected work</span>
-      <h2 data-i18n="showcaseTitle">Portfolio Showcase</h2>
-      <p data-i18n="showcaseSub">Products I've founded, built and led — plus the stack and credentials behind them.</p>
+      <h2 data-i18n="showcaseTitle" data-split="chars">Portfolio Showcase</h2>
+      <p data-i18n="showcaseSub" data-split="lines">Flagship apps I built as Main Developer — Planorwise &amp; SyncroByt — alongside every product shipped through Vayno Agency.</p>
     </div>
 
     <div class="tabs" role="tablist" aria-label="Showcase sections">
@@ -136,31 +167,40 @@
     <div id="panel-stack" class="tab-panel" role="tabpanel">
       <div class="skills-wrap">
         <div id="skills-bars" class="skill-chips pop-seq reveal">
-          <!-- TODO: your languages & skills — every chip is equal, no levels -->
-          <span class="chip">JavaScript</span>
-          <span class="chip">Java</span>
-          <span class="chip">HTML &amp; CSS</span>
-          <span class="chip">MySQL</span>
-          <span class="chip" data-i18n="chipPrompt">Prompt Engineering</span>
-          <span class="chip" data-i18n="chipAI">AI-Powered Development</span>
-          <span class="chip" data-i18n="chipBots">AI Automation &amp; Bots</span>
+          <!-- Equal glass chips — no levels, no ranking -->
+          <span class="chip" data-i18n="chipAppCreator">Application Creator</span>
+          <span class="chip" data-i18n="chipHosting">Server Hosting &amp; Deployment</span>
+          <span class="chip" data-i18n="chipAIPro">AI Professional</span>
+          <span class="chip" data-i18n="chipGraphicDesign">Graphic Design</span>
           <span class="chip" data-i18n="chipFullstack">Full-Stack Web Development</span>
+          <span class="chip" data-i18n="chipPrompt">Prompt Engineering</span>
+          <span class="chip" data-i18n="chipBots">AI Automation &amp; Bots</span>
+          <span class="chip">JavaScript &amp; Node.js</span>
+          <span class="chip">Electron &amp; Desktop Apps</span>
+          <span class="chip" data-i18n="chipVps">Linux, VPS &amp; Cloud Servers</span>
+          <span class="chip">HTML &amp; CSS</span>
+          <span class="chip">MySQL &amp; SQLite</span>
+          <span class="chip">Java</span>
           <span class="chip">Git &amp; GitHub</span>
           <span class="chip">Mobile Software Development</span>
           <span class="chip">Blender</span>
           <span class="chip" data-i18n="chipKurdish">Kurdish</span>
         </div>
         <aside class="tools-side">
-          <!-- TODO: edit the tools list below -->
-          <h3 class="tools-title" data-i18n="toolsTitle">Tools I use daily</h3>
+          <h3 class="tools-title" data-i18n="toolsTitle">Tools &amp; Platforms</h3>
           <div class="pill-row tools-pills pop-seq reveal">
             <span>VS Code</span>
             <span>GitHub</span>
-            <span data-i18n="toolAI">AI assistants</span>
+            <span data-i18n="toolAI">AI Systems &amp; LLMs</span>
+            <span>Linux / VPS</span>
+            <span>Nginx &amp; Vercel</span>
             <span>Figma</span>
+            <span>Photoshop</span>
+            <span>Illustrator</span>
             <span>Premiere Pro</span>
             <span>After Effects</span>
             <span>Topaz Video AI</span>
+            <span>Blender</span>
           </div>
         </aside>
       </div>
@@ -216,30 +256,43 @@
     </div>
   </section>
 
+  <div class="section-divider"><span class="draw-rule" aria-hidden="true"></span></div>
+
   <!-- ============ EXPERIENCE ============ -->
   <section id="experience" class="home-section">
     <div class="section-head-center reveal">
       <span class="eyebrow mono" data-i18n="expEyebrow">04 — Experience</span>
-      <h2 data-i18n="expTitle">Experience</h2>
-      <p data-i18n="expSub">Founding, leading and building — the path that shaped how I work.</p>
-      <span class="exp-years reveal"><span class="dot"></span><strong>2+</strong><span data-i18n="expYears">Years of Experience</span></span>
+      <h2 data-i18n="expTitle" data-split="chars">Experience</h2>
+      <p data-i18n="expSub" data-split="lines">Leading Vayno Agency, developing at Aice.tech, and shipping flagship desktop &amp; web products.</p>
+      <span class="exp-years reveal"><span class="dot"></span><strong data-count="2" data-suffix="+">2+</strong><span data-i18n="expYears">Years of Experience</span></span>
     </div>
     <div id="timeline" class="timeline"><!-- auto-generated by script.js from EXPERIENCE --></div>
   </section>
+
+  <div class="section-divider"><span class="draw-rule" aria-hidden="true"></span></div>
 
   <!-- ============ CONTACT ============ -->
   <section id="contact" class="home-section reveal-stagger">
     <div class="section-head-center">
       <span class="eyebrow mono" data-i18n="contactEyebrow">05 — Contact</span>
-      <h2 data-i18n="contactTitle">Let's Build Something</h2>
-      <p data-i18n="contactSub">Have a project, a problem to solve or an idea that needs a leader? Let's talk.</p>
+      <h2 data-i18n="contactTitle" data-split="chars">Let's Build Something</h2>
+      <p data-i18n="contactSub" data-split="lines">Have an application, website, server setup or AI product in mind? Let's build it together.</p>
     </div>
 
     <div class="glass-card connect-card contact-solo">
       <h3 data-i18n="connectTitle">Connect With Me</h3>
-      <p class="contact-sub" data-i18n="connectSub">Find me on my platforms — I'm most active on Instagram.</p>
+      <p class="contact-sub" data-i18n="connectSub">Find me on my platforms — or reach my agency Vayno directly.</p>
 
-        <a class="useful-banner reveal" href="useful.html">
+        <a class="useful-banner reveal" href="https://vayno.dev" target="_blank" rel="noopener">
+          <span class="ub-icon" aria-hidden="true">V</span>
+          <span class="ub-text">
+            <strong data-i18n="vaynoBannerTitle">Vayno Agency &mdash; vayno.dev</strong>
+            <small data-i18n="vaynoBannerSub">CEO &amp; Founder &middot; Websites, software, apps &amp; brands</small>
+          </span>
+          <span class="ub-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+        </a>
+
+        <a class="useful-banner useful-banner-sub reveal" href="useful.html">
           <span class="ub-icon" aria-hidden="true">&#10022;</span>
           <span class="ub-text">
             <strong data-i18n="ulTitle">Useful Links &amp; Tools</strong>
@@ -291,8 +344,14 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <a class="footer-brand" href="#home">Harzheen Hawzheen</a>
-      <p class="footer-role mono" data-i18n="footerRole">Founder &middot; Software Developer &middot; AI Prompt Engineer</p>
+      <a class="footer-brand wipe-link" href="#home">Harzheen Hawzheen</a>
+      <p class="footer-role mono" data-i18n="footerRole">CEO of Vayno &middot; Developer at Aice.tech &middot; Application Creator &middot; AI Professional</p>
+      <div class="footer-links mono">
+        <a class="wipe-link" href="https://vayno.dev" target="_blank" rel="noopener">Vayno.dev</a>
+        <a class="wipe-link" href="https://planorwise.vercel.app" target="_blank" rel="noopener">Planorwise</a>
+        <a class="wipe-link" href="https://syncrobyt.com" target="_blank" rel="noopener">SyncroByt</a>
+        <a class="wipe-link" href="#home" data-i18n="backToTop">Back to top &#8593;</a>
+      </div>
       <p class="copyright" data-i18n="copyright">&copy; 2026 Harzheen Hawzheen &mdash; All rights reserved.</p>
     </div>
   </footer>
