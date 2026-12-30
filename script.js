@@ -1,23 +1,23 @@
 /* Projects shown in the showcase + project.html?id=SLUG
    Flagship projects (Planorwise & SyncroByt) sit first with `featured: true`.
-   previewGroups = tabs on the project page, each with its own screenshots.
-   (Admin screenshots have customer names, emails, phones and usernames blurred.) */
+   previewGroups = tabs on the project page, each with its own screenshots. */
 const PROJECTS = {
   "planorwise": {
     title: "Planorwise",
     type: "linked",
     featured: true,
-    badge: "Main Developer · Featured",
+    badge: "Main Developer · Flagship",
     role: "Creator & Main Developer",
     category: "Desktop App · Windows",
-    tagline: "My flagship Windows study & focus desktop app — floating timer widget, connected flashcard maps, planner grids, real-time study rooms, and deep statistics.",
+    domain: "planorwise.vercel.app",
+    tagline: "Flagship Windows study & focus desktop application — floating timer widget, connected flashcard maps, planner grids, real-time study rooms, and deep statistics.",
     languages: ["Electron", "JavaScript", "Node.js", "HTML & CSS", "WebSockets", "Windows Desktop", "Bilingual RTL"],
     image: "planorwise-home.jpg",
     link: "https://planorwise.vercel.app",
     code: "https://github.com/harzhe3n/planorwise",
     body: [
-      "Planorwise is my flagship Windows desktop application built for students who want everything they need to plan, focus, and study in one ad-free place. As the creator and main developer, I designed, engineered, packaged, and shipped the full desktop suite — from its floating transparent focus timer widget (supporting target stopwatch, countdown, and Pomodoro across 13 customizable themes) to its local-first study workspace where your data stays on your PC.",
-      "Inside the app, students organize subjects and upload PDF, Word, and PowerPoint lectures with five-color highlights and inline notes, build spaced-repetition flashcards linked together on an interactive visual card map, track goals cell-by-cell in planner grids that auto-fill from focus time, and join live collaborative study rooms with friends running on a custom-hosted server. Planorwise ships in both English and Kurdish (Sorani) with full right-to-left layout, Excel stats export, a six-month heatmap, and both installer and portable Windows builds."
+      "Planorwise is my flagship Windows desktop application built for students who want everything they need to plan, focus, and study in one ad-free workspace. As the creator and main developer, I designed, engineered, packaged, and shipped the full desktop suite — from its floating transparent focus timer widget (supporting target stopwatch, countdown, and Pomodoro across 13 customizable themes) to its local-first study architecture where your data stays on your PC.",
+      "Inside the app, students organize subjects and upload PDF, Word, and PowerPoint lectures with five-color highlights and inline notes, build spaced-repetition flashcards linked together on an interactive visual card map, track goals cell-by-cell in planner grids that auto-fill from focus time, and join live collaborative study rooms with friends running on a custom-hosted server. Planorwise ships in both English and Kurdish (Sorani) with native right-to-left layout, Excel export, a six-month heatmap, and both installer and portable Windows builds."
     ],
     features: [
       "Flagship Windows 10/11 desktop app (installer & portable builds) built end-to-end as Main Developer",
@@ -57,20 +57,21 @@ const PROJECTS = {
     title: "SyncroByt",
     type: "linked",
     featured: true,
-    badge: "Main Developer · Featured",
+    badge: "Main Developer · Flagship",
     role: "Main Developer",
     category: "Desktop App · Windows & macOS",
+    domain: "syncrobyt.com",
     tagline: "Live, click-through synchronized lyrics overlay for Spotify & Apple Music — 19 kinetic & themed styles running natively at ~2% GPU.",
     languages: ["JavaScript", "React", "Desktop Overlay", "Windows & macOS", "Live Audio Sync", "Licensing API"],
     image: "syncrobyt-cover.jpg",
     link: "https://syncrobyt.com",
     code: "",
     body: [
-      "SyncroByt is a native live-lyrics desktop overlay application engineered between VAYNO and AICE in Erbil, Kurdistan — where I served as Main Developer. It automatically hooks into Spotify (Free & Premium) and Apple Music to render synchronized, real-time lyrics floating directly over your desktop, apps, and games without ever blocking mouse clicks.",
-      "Built for ultra-smooth performance at ~2% GPU usage (auto-pausing when music stops) with a quick Ctrl+Alt+L layer toggle, SyncroByt packs 19 customizable visual styles across Kinetic, Scene, Phone, and Classic categories — complete with native English, Kurdish (کوردی), and Arabic (عربي) typography, full size/font/color/position controls, and a one-time lifetime licensing system with local FIB and Super Qi payment flows."
+      "SyncroByt is a native live-lyrics desktop overlay application built between VAYNO and AICE in Erbil, Kurdistan — where I served as Main Developer. It automatically hooks into Spotify (Free & Premium) and Apple Music to render synchronized, real-time lyrics floating directly over your desktop, apps, and games without ever blocking mouse clicks.",
+      "Engineered for ultra-smooth performance at ~2% GPU usage (auto-pausing when music stops) with a quick Ctrl+Alt+L layer toggle, SyncroByt packs 19 customizable visual styles across Kinetic, Scene, Phone, and Classic categories — complete with native English, Kurdish (کوردی), and Arabic (عربي) typography, full size/font/color/position controls, and a one-time lifetime licensing system with local FIB and Super Qi payment flows."
     ],
     features: [
-      "Main Developer — engineered the desktop overlay, lyric synchronization engine, and web licensing platform",
+      "Main Developer — built the desktop overlay, lyric synchronization engine, and web licensing platform",
       "Real-time auto-sync with Spotify (Free & Premium) and Apple Music",
       "100% click-through overlay that never blocks apps or games, with instant Ctrl+Alt+L layer toggle",
       "Ultra-lightweight native performance (~2% GPU) that automatically pauses when music stops",
@@ -106,15 +107,16 @@ const PROJECTS = {
     type: "linked",
     badge: "Founder · Vayno",
     role: "Founder & Lead Developer",
-    category: "E-commerce · Full-Stack Web",
-    tagline: "A complete gym-wear e-commerce platform I founded and built end-to-end — multilingual storefront, full admin system, and Telegram order automation.",
+    category: "E-commerce · Full-Stack",
+    domain: "shaxstore.fit",
+    tagline: "Complete gym-wear e-commerce platform founded and built end-to-end — multilingual storefront, full admin system, and Telegram order automation.",
     languages: ["MySQL", "HTML", "CSS", "JavaScript", "Server Hosting", "Telegram Bot"],
     image: "Screenshot 2026-09-01 124259.png",
     link: "https://shaxstore.fit",
     code: "",
     body: [
       "Shax Store is my own gym-wear brand and e-commerce platform built for Kurdistan at shaxstore.fit. Shoppers browse categories, pick colors, compare prices and reviews, switch between light and dark themes, and order as guests or registered users in Kurdish, Arabic, or English.",
-      "Behind the storefront runs a complete admin system I engineered and host: products, categories and brand filters, order management with staff assignment, low-stock alerts, a storage module tracking incoming shipments per size with costs and expected profit, per-admin profit analytics, targeted customer notifications, and a Telegram bot that delivers every new order and status update with product photos straight to the team."
+      "Behind the storefront runs a complete admin system I built and host: products, categories and brand filters, order management with staff assignment, low-stock alerts, a storage module tracking incoming shipments per size with costs and expected profit, per-admin profit analytics, targeted customer notifications, and a Telegram bot that delivers every new order and status update with product photos straight to the team."
     ],
     features: [
       "Founded and led the product end-to-end — vision, hosting, full-stack build, and launch",
@@ -157,7 +159,8 @@ const PROJECTS = {
     badge: "Founder · Vayno",
     role: "Founder & Lead Developer",
     category: "Booking System · Web & Desktop",
-    tagline: "Live barbershop booking platform & staff cashier system (live at xoshawi.com) — real-time slots, multi-barber cashier, expenses, and offline Windows app.",
+    domain: "xoshawi.com",
+    tagline: "Live barbershop booking platform & staff cashier system at xoshawi.com — real-time slots, multi-barber cashier, expenses, and offline Windows app.",
     languages: ["JavaScript", "Node.js", "Electron", "SQLite", "HTML & CSS", "Server Hosting"],
     image: "xbarber-home.png",
     link: "https://xoshawi.com",
@@ -204,15 +207,16 @@ const PROJECTS = {
     type: "linked",
     badge: "Vayno Agency",
     role: "Lead Developer · Vayno",
-    category: "Online Store · Interactive Catalogue",
-    tagline: "Bespoke embroidered-hoodie store with interactive 3D front/back flip viewer, needle-and-thread scroll animations, and one-tap Instagram ordering.",
+    category: "Online Store · Catalogue",
+    domain: "maryadesgin.vercel.app",
+    tagline: "Bespoke embroidered-hoodie store with interactive 3D front/back flip viewer, needle-and-thread scroll craft, and one-tap Instagram ordering.",
     languages: ["HTML", "CSS", "JavaScript", "SVG Animation", "Canvas", "Bilingual RTL"],
     image: "marya-og.jpg",
     link: "https://maryadesgin.vercel.app",
     code: "",
     body: [
-      "Marya Design is a custom interactive online store and product catalogue crafted at Vayno Agency for an embroidered hoodie brand. Every visual detail celebrates needlework — opening with an animated embroidery-hoop stitch loader, a scrolling thread-and-needle progress header, and a scroll-driven hoodie showcase that flips smoothly from chest to back embroidery as visitors scroll.",
-      "Shoppers explore every design with an interactive 3D front/back flip stage, drag gestures, color and size selectors, local wishlist saving, and color filters — then tap once to copy a pre-formatted order message and jump straight into @maryadesign6 on Instagram. Built natively in Kurdish (Sorani, RTL) and English with an animated curtain language switcher."
+      "Marya Design is a custom interactive online store and product catalogue crafted at Vayno Agency for an embroidered hoodie brand. Every visual detail celebrates needlework — from a scrolling thread-and-needle progress header to a scroll-driven hoodie showcase that flips smoothly from chest to back embroidery.",
+      "Shoppers explore every design with an interactive 3D front/back flip stage, drag gestures, color and size selectors, local wishlist saving, and color filters — then tap once to copy a pre-formatted order message and jump straight into @maryadesign6 on Instagram. Built natively in Kurdish (Sorani, RTL) and English."
     ],
     features: [
       "Interactive 3D front/back hoodie flip viewer with touch swipe and click-to-turn controls",
@@ -247,7 +251,6 @@ const PROJECTS = {
   }
 };
 
-/* Legacy numeric ID aliases so old ?id=1 / ?id=2 URLs never break */
 const LEGACY_PROJECT_IDS = {
   "1": "planorwise",
   "2": "syncrobyt",
@@ -267,18 +270,97 @@ function initImageFallbacks() {
       } else {
         const parent = img.closest(".thumb, .detail-thumb");
         if (parent) {
-          parent.style.background =
-            "linear-gradient(135deg, #1a1c22 0%, #0d0e12 60%), repeating-linear-gradient(45deg, rgba(199,204,214,.07) 0 12px, transparent 12px 24px)";
+          parent.style.background = "linear-gradient(135deg, #121216 0%, #070709 100%)";
           img.remove();
         }
       }
     };
 
-    if (img.complete && img.naturalWidth === 0) {
-      applyFallback();
-    } else {
-      img.addEventListener("error", applyFallback);
+    if (img.complete && img.naturalWidth === 0) applyFallback();
+    else img.addEventListener("error", applyFallback);
+  });
+}
+
+function renderProjectCards() {
+  const container = document.getElementById("project-cards");
+  if (!container) return;
+
+  const keys = Object.keys(PROJECTS);
+  const total = String(keys.length).padStart(2, "0");
+
+  keys.forEach((id, index) => {
+    const data = PROJECTS[id];
+
+    const card = document.createElement("a");
+    card.className = `project lux-surface${data.featured ? " featured-project" : ""}`;
+    card.href = `project.html?id=${id}`;
+
+    const thumb = document.createElement("div");
+    thumb.className = "thumb";
+    const img = document.createElement("img");
+    img.src = data.image;
+    img.alt = `${data.title} preview`;
+    thumb.appendChild(img);
+
+    if (data.badge) {
+      const badge = document.createElement("span");
+      badge.className = `project-badge${data.featured ? " is-featured" : ""}`;
+      badge.textContent = data.badge;
+      thumb.appendChild(badge);
     }
+
+    const num = document.createElement("span");
+    num.className = "project-num";
+    num.textContent = `${String(index + 1).padStart(2, "0")} / ${total}`;
+    thumb.appendChild(num);
+
+    const body = document.createElement("div");
+    body.className = "project-body";
+
+    const headRow = document.createElement("div");
+    headRow.className = "project-head-row";
+    const h3 = document.createElement("h3");
+    h3.textContent = data.title;
+    headRow.appendChild(h3);
+    if (data.category) {
+      const cat = document.createElement("span");
+      cat.className = "project-cat";
+      cat.textContent = data.category;
+      headRow.appendChild(cat);
+    }
+
+    const p = document.createElement("p");
+    p.textContent = data.tagline || "";
+
+    body.appendChild(headRow);
+    body.appendChild(p);
+
+    if (Array.isArray(data.languages) && data.languages.length) {
+      const chips = document.createElement("div");
+      chips.className = "card-tags";
+      data.languages.slice(0, data.featured ? 4 : 3).forEach((t) => {
+        const span = document.createElement("span");
+        span.textContent = t;
+        chips.appendChild(span);
+      });
+      body.appendChild(chips);
+    }
+
+    const foot = document.createElement("div");
+    foot.className = "project-foot";
+    const dom = document.createElement("span");
+    dom.textContent = data.domain || "View case study";
+    const arrow = document.createElement("span");
+    arrow.className = "foot-arrow";
+    arrow.setAttribute("aria-hidden", "true");
+    arrow.innerHTML = "&#8599;";
+    foot.appendChild(dom);
+    foot.appendChild(arrow);
+    body.appendChild(foot);
+
+    card.appendChild(thumb);
+    card.appendChild(body);
+    container.appendChild(card);
   });
 }
 
@@ -306,10 +388,7 @@ function renderProject() {
   const link = document.getElementById("project-link");
   const code = document.getElementById("project-code");
 
-  if (title) {
-    title.textContent = data.title;
-    delete title.dataset.splitDone;
-  }
+  if (title) title.textContent = data.title;
   if (tagline) tagline.textContent = data.tagline || "";
 
   const meta = document.getElementById("project-meta");
@@ -334,6 +413,7 @@ function renderProject() {
       meta.appendChild(item);
     });
   }
+
   if (image) {
     image.src = data.image;
     image.alt = `${data.title} preview`;
@@ -360,7 +440,7 @@ function renderProject() {
     if ((data.features || []).length > 0) {
       const heading = document.createElement("h2");
       heading.className = "features-title";
-      heading.textContent = "Key Features";
+      heading.textContent = "Key Capabilities";
       features.appendChild(heading);
 
       const list = document.createElement("ul");
@@ -376,7 +456,6 @@ function renderProject() {
     }
   }
 
-  // previews gallery — tabs per preview group.
   const previewsWrap = document.getElementById("project-previews");
   if (previewsWrap) {
     const previewSection = document.getElementById("preview-section");
@@ -439,6 +518,7 @@ function renderProject() {
           caption.textContent = pv.desc || "";
           card.appendChild(img);
           card.appendChild(caption);
+          card.addEventListener("click", () => openLightbox(img.src, caption.textContent));
           grid.appendChild(card);
         });
         grids[key] = grid;
@@ -452,8 +532,7 @@ function renderProject() {
   }
 
   if (link) {
-    const hasLink = data.type === "linked" && !!data.link;
-    if (hasLink) {
+    if (data.type === "linked" && data.link) {
       link.href = data.link;
       link.target = "_blank";
       link.rel = "noopener";
@@ -472,17 +551,16 @@ function renderProject() {
     }
   }
 
-  // Next / Previous project navigation pager
   const pager = document.getElementById("project-pager");
   if (pager && allKeys.length > 1) {
     const prevKey = allKeys[(curIdx - 1 + allKeys.length) % allKeys.length];
     const nextKey = allKeys[(curIdx + 1) % allKeys.length];
     const buildLink = (k, dirLabel, arrow) => {
       const a = document.createElement("a");
-      a.className = "pager-card";
+      a.className = "pager-card lux-surface";
       a.href = `project.html?id=${k}`;
       const small = document.createElement("span");
-      small.className = "mono pager-dir";
+      small.className = "pager-dir";
       small.textContent = dirLabel;
       const strong = document.createElement("strong");
       strong.textContent = `${PROJECTS[k].title} ${arrow}`;
@@ -495,6 +573,33 @@ function renderProject() {
   }
 }
 
+/* Lightbox for inspecting project previews at full size */
+function openLightbox(src, caption) {
+  const lb = document.getElementById("lightbox");
+  const img = document.getElementById("lightbox-img");
+  const cap = document.getElementById("lightbox-cap");
+  if (!lb || !img) return;
+  img.src = src;
+  img.alt = caption || "";
+  if (cap) cap.textContent = caption || "";
+  lb.classList.add("is-open");
+  lb.setAttribute("aria-hidden", "false");
+}
+
+function initLightbox() {
+  const lb = document.getElementById("lightbox");
+  const closeBtn = document.getElementById("lightbox-close");
+  if (!lb) return;
+  const close = () => {
+    lb.classList.remove("is-open");
+    lb.setAttribute("aria-hidden", "true");
+  };
+  if (closeBtn) closeBtn.addEventListener("click", close);
+  lb.addEventListener("click", (e) => { if (e.target === lb) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+}
+
+/* Link store (useful.html / links.html) */
 const LINK_STORE = {
   adobe: {
     name: "Adobe",
@@ -502,7 +607,7 @@ const LINK_STORE = {
     logo: "OIP.webp",
     items: [
       { name: "Photoshop", url: "https://t.me/+UOVYAqBxOCUyMDFi", desc: "Image editing and digital art.", logo: "Screenshot 2026-08-24 032135.png" },
-      { name: "AutoCad", url: "https://t.me/+UOVYAqBxOCUyMDFi", desc: "Image editing and digital art.", logo: "Screenshot 2026-08-24 032634.png" },
+      { name: "AutoCad", url: "https://t.me/+UOVYAqBxOCUyMDFi", desc: "CAD drafting and precision design.", logo: "Screenshot 2026-08-24 032634.png" },
       { name: "Premiere Pro", url: "https://t.me/+UOVYAqBxOCUyMDFi", desc: "Professional video editing.", logo: "Screenshot 2026-08-24 032129.png" },
       { name: "After Effects", url: "https://t.me/+UOVYAqBxOCUyMDFi", desc: "Motion graphics and visual effects.", logo: "Screenshot 2026-08-24 032125.png" }
     ]
@@ -522,7 +627,7 @@ const LINK_STORE = {
     items: [
       { name: "Black Ops 1", url: "https://web.archive.org/web/20220607040514/https://plutonium.pw/t5_dlcs.torrent", desc: "Official game page.", logo: "Screenshot 2026-08-24 032248.png" },
       { name: "Black Ops 2", url: "https://web.archive.org/web/20220607040615/https://plutonium.pw/t6_dlcs.torrent", desc: "Official game page.", logo: "Screenshot 2026-08-24 032309.png" },
-      { name: "Black Ops 3", url: "https://cbservers.xyz", desc: "Official game page", logo: "Screenshot 2026-08-24 035610.png" },
+      { name: "Black Ops 3", url: "https://cbservers.xyz", desc: "Official game page.", logo: "Screenshot 2026-08-24 035610.png" },
       { name: "Plutonium", url: "https://plutonium.pw", desc: "Official game page.", logo: "Screenshot 2026-08-24 032337.png" }
     ]
   },
@@ -580,7 +685,7 @@ function renderStoreButtons() {
     const cat = LINK_STORE[key];
 
     const btn = document.createElement("a");
-    btn.className = "store-btn";
+    btn.className = "store-btn lux-surface";
     btn.href = `links.html?cat=${key}`;
     btn.target = "_blank";
     btn.rel = "noopener";
@@ -627,7 +732,7 @@ function renderLinksPage() {
 
   cat.items.forEach((item) => {
     const card = document.createElement("a");
-    card.className = "link-card";
+    card.className = "link-card lux-surface";
     card.href = item.url;
     card.target = "_blank";
     card.rel = "noopener";
@@ -654,160 +759,14 @@ function renderLinksPage() {
   });
 }
 
-function initPointerEffects() {
-  const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!fine || reduced) return;
-
-  const glow = document.createElement("div");
-  glow.className = "cursor-glow";
-  document.body.appendChild(glow);
-
-  let tx = window.innerWidth / 2;
-  let ty = window.innerHeight / 3;
-  let x = tx;
-  let y = ty;
-  let running = true;
-
-  window.addEventListener("pointermove", (e) => {
-    tx = e.clientX;
-    ty = e.clientY;
-  }, { passive: true });
-
-  document.addEventListener("visibilitychange", () => {
-    running = !document.hidden;
-    if (running) requestAnimationFrame(loop);
-  });
-
-  function loop() {
-    if (!running) return;
-    x += (tx - x) * 0.07;
-    y += (ty - y) * 0.07;
-    glow.style.transform = `translate(${x}px, ${y}px)`;
-    requestAnimationFrame(loop);
-  }
-  requestAnimationFrame(loop);
-
-  window.addEventListener("pointerdown", (e) => {
-    const ripple = document.createElement("span");
-    ripple.className = "click-ripple";
-    ripple.style.left = `${e.clientX}px`;
-    ripple.style.top = `${e.clientY}px`;
-    document.body.appendChild(ripple);
-    ripple.addEventListener("animationend", () => ripple.remove());
-  }, { passive: true });
-
-  // card tilt + spotlight — delegated, so cards re-rendered on language switch keep it
-  const TILT = ".project, .useful-card, .link-card, .store-btn, .role-card, .step-card, .pager-card";
-  let active = null;
-
-  const release = (card) => {
-    card.style.transition = "";
-    card.style.transform = "";
-  };
-
-  document.addEventListener("pointermove", (e) => {
-    const card = e.target.closest(TILT);
-    if (active && active !== card) release(active);
-    active = card;
-    if (!card) return;
-    const rect = card.getBoundingClientRect();
-    const px = (e.clientX - rect.left) / rect.width;
-    const py = (e.clientY - rect.top) / rect.height;
-    card.style.setProperty("--mx", `${px * 100}%`);
-    card.style.setProperty("--my", `${py * 100}%`);
-    const rx = (0.5 - py) * 5;
-    const ry = (px - 0.5) * 7;
-    card.style.transition = "transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease";
-    card.style.transform = `perspective(900px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-3px)`;
-  }, { passive: true });
-
-  document.addEventListener("pointerleave", () => {
-    if (active) release(active);
-    active = null;
-  });
-}
-
-function renderProjectCards() {
-  const container = document.getElementById("project-cards");
-  if (!container) return;
-
-  const keys = Object.keys(PROJECTS);
-  const total = String(keys.length).padStart(2, "0");
-
-  keys.forEach((id, index) => {
-    const data = PROJECTS[id];
-
-    const card = document.createElement("a");
-    card.className = `project${data.featured ? " featured-project" : ""}`;
-    card.href = `project.html?id=${id}`;
-    card.dataset.cursorText = data.featured ? "OPEN FLAGSHIP" : "VIEW PROJECT";
-
-    const thumb = document.createElement("div");
-    thumb.className = "thumb scrub-frame";
-    const img = document.createElement("img");
-    img.src = data.image;
-    img.alt = `${data.title} preview`;
-    thumb.appendChild(img);
-
-    if (data.badge) {
-      const badge = document.createElement("span");
-      badge.className = `project-badge mono${data.featured ? " is-featured" : ""}`;
-      badge.textContent = data.badge;
-      thumb.appendChild(badge);
-    }
-
-    const num = document.createElement("span");
-    num.className = "project-num mono";
-    num.textContent = `${String(index + 1).padStart(2, "0")} / ${total}`;
-    thumb.appendChild(num);
-
-    const text = document.createElement("div");
-    text.className = "meta-copy";
-    const h3 = document.createElement("h3");
-    h3.textContent = data.title;
-    const p = document.createElement("p");
-    p.textContent = data.tagline || "";
-    text.appendChild(h3);
-    text.appendChild(p);
-
-    if (Array.isArray(data.languages) && data.languages.length) {
-      const chips = document.createElement("div");
-      chips.className = "card-tags";
-      data.languages.slice(0, data.featured ? 4 : 3).forEach((t) => {
-        const span = document.createElement("span");
-        span.className = "mono";
-        span.textContent = t;
-        chips.appendChild(span);
-      });
-      text.appendChild(chips);
-    }
-
-    const arrow = document.createElement("span");
-    arrow.className = "arrow";
-    arrow.setAttribute("aria-hidden", "true");
-    arrow.innerHTML = "&#8599;";
-
-    const meta = document.createElement("div");
-    meta.className = "meta";
-    meta.appendChild(text);
-    meta.appendChild(arrow);
-
-    card.appendChild(thumb);
-    card.appendChild(meta);
-    container.appendChild(card);
-  });
-}
-
-/* Experience timeline — newest first. `tag` = small label on the card.
-   `ku` holds the Kurdish version (period stays the same). */
+/* Experience ledger — newest first */
 const EXPERIENCE = [
   {
     period: "2025 — Present",
     tag: "CEO · Agency",
     title: "CEO & Founder",
     place: "Vayno Agency · vayno.dev",
-    desc: "CEO and co-founder of Vayno, an independent creative and digital agency rooted in Kurdistan. I lead technical strategy, client delivery, and product architecture across websites, online stores, desktop applications, and brand systems — including Planorwise, SyncroByt, Shax Store, X Barber, and Marya Design.",
+    desc: "CEO and co-founder of Vayno, an independent creative and digital agency rooted in Kurdistan. Leading technical direction, client delivery, and product architecture across websites, online stores, desktop applications, and brands — including Planorwise, SyncroByt, Shax Store, X Barber, and Marya Design.",
     ku: {
       tag: "بەڕێوەبەری گشتی · ئاژانس",
       title: "بەڕێوەبەری گشتی و دامەزرێنەر",
@@ -820,7 +779,7 @@ const EXPERIENCE = [
     tag: "Company · Dev",
     title: "Software Developer",
     place: "Aice.tech",
-    desc: "Working as a developer for Aice.tech — building production software, interactive web & desktop interfaces, server backends, and AI-powered digital products alongside the Aice team.",
+    desc: "Working as a developer for Aice.tech — building production software, modern desktop and web interfaces, server backends, and AI-integrated digital products alongside the Aice team.",
     ku: {
       tag: "کۆمپانیا · گەشەپێدان",
       title: "گەشەپێدەری سۆفتوێر",
@@ -846,7 +805,7 @@ const EXPERIENCE = [
     tag: "Founder",
     title: "Founder & Lead Developer",
     place: "Shax Store · shaxstore.fit",
-    desc: "Founded and lead Shax Store — owning the brand vision, server hosting, multilingual storefront, complete admin dashboard, shipment/storage tracking, and Telegram order bot end-to-end.",
+    desc: "Founded and lead Shax Store — owning brand vision, server hosting, multilingual storefront, complete admin dashboard, shipment/storage tracking, and Telegram order bot end-to-end.",
     ku: {
       tag: "دامەزرێنەر",
       title: "دامەزرێنەر و گەشەپێدەری سەرەکی",
@@ -859,7 +818,7 @@ const EXPERIENCE = [
     tag: "Infra · AI · Design",
     title: "Server Host, AI Professional & Graphic Designer",
     place: "Independent · Freelance",
-    desc: "Deploy and manage live Linux/VPS & cloud servers, architect AI workflows and automation systems, and craft graphic design, brand visuals, and motion video with Figma, Photoshop, Premiere Pro, and After Effects.",
+    desc: "Deploying and managing live Linux/VPS & cloud servers, building AI workflows and automation systems, and delivering graphic design, brand visuals, and motion video with Figma, Photoshop, Premiere Pro, and After Effects.",
     ku: {
       tag: "سێرڤەر · AI · دیزاین",
       title: "میوانداری سێرڤەر، پسپۆڕی AI و دیزاینەری گرافیک",
@@ -872,7 +831,7 @@ const EXPERIENCE = [
     tag: "Education",
     title: "Software Engineering",
     place: "Salahaddin University · College of Engineering",
-    desc: "Formal engineering training alongside leading Vayno and shipping production software — data structures, databases, and secure system architecture.",
+    desc: "Formal engineering studies alongside leading Vayno and shipping production software — data structures, databases, and secure system architecture.",
     ku: {
       tag: "خوێندن",
       title: "ئەندازیاری سۆفتوێر",
@@ -882,13 +841,13 @@ const EXPERIENCE = [
   }
 ];
 
-/* "What I do" cards — icon = key in ROLE_ICONS */
+/* Capabilities matrix */
 const ROLES = [
   {
     icon: "rocket",
     title: "CEO of Vayno Agency",
-    desc: "Leading Vayno (vayno.dev) from vision to shipped products — guiding strategy, design direction, and engineering for clients and our own ventures.",
-    points: ["CEO & Founder", "Product roadmap", "End-to-end delivery"],
+    desc: "Leading Vayno (vayno.dev) from strategic direction to shipped products — guiding architecture, brand systems, and delivery across client and internal ventures.",
+    points: ["CEO & Founder", "Product Roadmap", "End-to-End Delivery"],
     ku: {
       title: "بەڕێوەبەری گشتی ئاژانسی Vayno",
       desc: "سەرکردایەتی ئاژانسی Vayno (vayno.dev) لە بیرۆکەوە تا بەرهەمی بڵاوکراوە — ڕێنمایی ستراتیژی، دیزاین و گەشەپێدان بۆ کڕیاران و پرۆژەکانی خۆمان.",
@@ -920,18 +879,18 @@ const ROLES = [
   {
     icon: "spark",
     title: "AI Professional",
-    desc: "Designing production AI workflows, prompt architectures, intelligent automation, and custom bots that supercharge software quality and shipping speed.",
+    desc: "Designing production AI workflows, prompt architectures, intelligent automation, and custom bots that elevate software quality and shipping velocity.",
     points: ["AI Systems & Prompts", "Automation & Bots", "AI-Powered Shipping"],
     ku: {
       title: "پسپۆڕی زیرەکی دەستکرد (AI)",
-      desc: "دروستکردنی سیستەم و ڕێکخستنی زیرەکی دەستکرد، پرۆمپتی ورد، ئۆتۆمەیشن و بۆتی تایبەت کە خێرایی و کوالیتی گەشەپێدان چەند هێندە دەکەن.",
+      desc: "دروستکردنی سیستەم و ڕێکخستنی زیرەکی دەستکرد، پرۆمپتی ورد، ئۆتۆمەیشن و بۆتی تایبەت کە خێرایی و کوالیتی گەشەپێدان بەرز دەکەنەوە.",
       points: ["سیستەمی AI و پرۆمپت", "ئۆتۆمەیشن و بۆت", "خێرایی بەرز بە AI"]
     }
   },
   {
     icon: "design",
     title: "Graphic Design & Visual Craft",
-    desc: "Shaping sharp brand visuals, UI layouts, campaign artwork, and motion graphics so every product looks as strong as the code behind it.",
+    desc: "Shaping refined brand identities, UI systems, campaign graphics, and motion visuals so every product carries unmistakable polish.",
     points: ["Graphic & Brand Design", "UI/UX Interfaces", "Motion & Video"],
     ku: {
       title: "دیزاینی گرافیک و هونەری بینراو",
@@ -941,13 +900,13 @@ const ROLES = [
   },
   {
     icon: "puzzle",
-    title: "Problem Solver & Full-Stack Builder",
-    desc: "Turning complex business and engineering challenges into fast, secure, multilingual (English, Kurdish & Arabic) software that runs smoothly in production.",
-    points: ["Root-cause engineering", "Multilingual RTL UX", "Fast execution"],
+    title: "Full-Stack Problem Solving",
+    desc: "Turning complex business and technical requirements into fast, secure, multilingual (English, Kurdish & Arabic) software built to last in production.",
+    points: ["Clean Architecture", "Multilingual RTL UX", "Fast Execution"],
     ku: {
       title: "چارەسەرکەری کێشە و فول-ستاک",
       desc: "گۆڕینی کێشە ئاڵۆزەکانی تەکنەلۆژیا و بزنس بۆ سۆفتوێری خێرا و پارێزراو و فرەزمان (کوردی و ئینگلیزی و عەرەبی) کە بە باشی کار دەکات.",
-      points: ["چارەسەری ڕەگی کێشە", "پشتگیری فرەزمان و RTL", "جێبەجێکردنی خێرا"]
+      points: ["پێکهاتەی پاک", "پشتگیری فرەزمان و RTL", "جێبەجێکردنی خێرا"]
     }
   }
 ];
@@ -961,95 +920,96 @@ const ROLE_ICONS = {
   puzzle: '<path d="M10 3h4v3a2 2 0 1 0 4 0V3h3v7h-3a2 2 0 1 0 0 4h3v7h-7v-3a2 2 0 1 0-4 0v3H3v-7h3a2 2 0 1 0 0-4H3V3h7z"/>'
 };
 
-/* "How I lead a project" steps */
+/* Execution methodology */
 const PROCESS = [
   {
     title: "Understand",
-    desc: "Dig into the real problem, the users, and the business goal before writing a single line of code.",
+    desc: "Clarify the core problem, the audience, and the commercial goal before writing a single line of code.",
     ku: { title: "تێگەیشتن", desc: "پێش نووسینی یەک دێڕ کۆد، لە کێشە ڕاستەقینەکە و بەکارهێنەران و ئامانجەکە تێدەگەم." }
   },
   {
     title: "Design & Architect",
-    desc: "Craft the visual identity, interface system, database schema, and server architecture so every layer fits.",
+    desc: "Define the visual language, interface system, data model, and server topology so every layer aligns.",
     ku: { title: "دیزاین و پێکهاتە", desc: "ناسنامەی بینراو و ڕووکار و داتابەیس و پێکهاتەی سێرڤەر بە شێوەیەکی گونجاو دیزاین دەکەم." }
   },
   {
     title: "Build at AI Speed",
-    desc: "Engineer desktop apps, web platforms, and APIs with AI-powered workflows — fast, clean, and secure.",
+    desc: "Develop desktop apps, web platforms, and APIs with AI-assisted workflows — fast, clean, and secure.",
     ku: { title: "دروستکردن بە خێرایی AI", desc: "بەرنامەی دێسکتۆپ و وێب و API بە ڕێکخستنی پێشکەوتووی AI دروست دەکەم — خێرا، پاک و پارێزراو." }
   },
   {
     title: "Host, Launch & Scale",
-    desc: "Deploy onto live servers, ship releases, listen to users, and keep leading the product forward.",
+    desc: "Deploy to production servers, monitor reliability, refine from real usage, and evolve the product continuously.",
     ku: { title: "میوانداری و بڵاوکردنەوە", desc: "لەسەر سێرڤەری کارا بڵاوی دەکەمەوە، فیدباک کۆدەکەمەوە و بەردەوام بەرهەمەکە پەرە پێ دەدەم." }
   }
 ];
 
 /* ============================================================
-   LANGUAGE TOGGLE (EN / Kurdish-Sorani)
-   - Static texts carry data-i18n="key" in the HTML files
-   - Dynamic data uses `ku` sub-objects (EXPERIENCE / ROLES / PROCESS)
-   - Choice is saved in localStorage ("hh-lang")
-   - Kurdish switches the page to RTL automatically
+   LANGUAGE ENGINE (EN / Kurdish-Sorani RTL)
    ============================================================ */
 const langState = { lang: "en" };
 try {
   const saved = localStorage.getItem("hh-lang");
   if (saved === "ku" || saved === "en") langState.lang = saved;
-} catch (e) { /* private mode etc. */ }
+} catch (e) { /* private mode */ }
 
 const I18N = {
   en: {
-    typedWords: [
-      "CEO & Founder of Vayno Agency",
-      "Main Developer — Planorwise & SyncroByt",
-      "Software Developer at Aice.tech",
-      "Application Creator & Server Host",
-      "AI Professional & Graphic Designer"
-    ],
-    roles: [
-      "CEO of Vayno Agency",
-      "Developer at Aice.tech",
-      "Main Developer · Planorwise",
-      "Main Developer · SyncroByt",
-      "Application Creator",
-      "Server Hosting",
-      "AI Professional",
-      "Graphic Designer"
-    ],
-    badge: "✦ CEO of Vayno · Developer at Aice.tech",
-    titleOne: "Software",
-    titleTwo: "Developer",
-    bio: "CEO & Founder of Vayno Agency and Software Developer at Aice.tech. Main developer behind Planorwise and SyncroByt — I build desktop & web applications, host & manage servers, craft graphic design, and engineer AI workflows from idea to live launch.",
-    pillApps: "Application Creator",
-    pillHosting: "Server Hosting",
-    pillAI: "AI Professional",
-    pillDesign: "Graphic Design",
-    ctaWork: "View my work",
-    ctaTalk: "Let's talk",
+    navWork: "Work",
+    navExpertise: "Expertise",
+    navExperience: "Experience",
+    navContact: "Contact",
+    badge: "CEO of Vayno · Developer at Aice.tech",
+    heroName: "Harzheen Hawzheen",
+    heroRole: "Software Architect & Founder.",
+    bio: "CEO & Founder of Vayno Agency and Software Developer at Aice.tech. Main developer behind Planorwise and SyncroByt — I engineer desktop & web applications, host and manage production servers, shape graphic design, and build AI-driven systems from concept to launch.",
+    ctaWork: "Selected Work",
+    ctaTalk: "Get in Touch",
     statCeoVal: "CEO",
     statCeoLbl: "Vayno Agency ↗",
-    statAiceVal: "Dev",
+    statAiceVal: "Developer",
     statAiceLbl: "Aice.tech",
     statProducts: "Live Products",
     statYears: "Years Shipping",
-    scrollLbl: "Scroll",
-    aboutEyebrow: "01 — What I do",
-    aboutTitle: "More than just code",
-    aboutSub: "I combine agency leadership, full-stack & desktop engineering, server infrastructure, graphic design and AI to turn bold ideas into live products.",
-    processEyebrow: "02 — Leadership",
-    processTitle: "How I Lead a Project",
-    processSub: "The process I follow across Vayno, Aice.tech and my own products — so ideas become real shipped software.",
-    stepLbl: "Step",
-    showcaseEyebrow: "03 — Selected work",
-    showcaseTitle: "Portfolio Showcase",
-    showcaseSub: "Flagship apps I built as Main Developer — Planorwise & SyncroByt — alongside every product shipped through Vayno Agency.",
+    portraitName: "Harzheen Hawzheen",
+    portraitSub: "CEO, Vayno · Erbil",
+    showcaseEyebrow: "01 / Selected Work",
+    showcaseTitleA: "Flagship",
+    showcaseTitleB: "Products & Craft",
+    showcaseSub: "Led as Main Developer on Planorwise and SyncroByt, alongside live digital products built and shipped through Vayno Agency.",
     tabProjects: "Projects",
     tabStack: "Tech Stack",
-    tabCerts: "Certificates",
+    tabCerts: "Credentials",
     previewsTitle: "Project Previews",
     openProject: "Open Project",
     viewCode: "View Code",
+    aboutEyebrow: "02 / Capabilities",
+    aboutTitleA: "Engineering, Infrastructure",
+    aboutTitleB: "& Visual Direction",
+    aboutSub: "From agency leadership at Vayno to software engineering at Aice.tech, every layer is built with precision and intent.",
+    processEyebrow: "03 / Methodology",
+    processTitleA: "How Products",
+    processTitleB: "Come to Life",
+    processSub: "A disciplined approach from architecture to live deployment — turning ideas into reliable production software.",
+    stepLbl: "Phase",
+    expEyebrow: "04 / Experience",
+    expTitleA: "Leadership &",
+    expTitleB: "Career Ledger",
+    expSub: "Leading Vayno Agency, developing at Aice.tech, and architecting flagship desktop and web products.",
+    expYears: "Years of Experience",
+    contactEyebrow: "05 / Inquiries",
+    contactTitleA: "Let's build something",
+    contactTitleB: "worth remembering.",
+    contactSub: "Have a desktop application, web platform, server infrastructure, or AI system to build? Reach out directly or through Vayno Agency.",
+    vaynoBannerTitle: "Vayno Agency — vayno.dev",
+    vaynoBannerSub: "CEO & Founder · Websites, software, apps & brands",
+    ulTitle: "Useful Links & Tools",
+    ulSub: "My tools, resources and link store",
+    tiktokProfile: "TikTok Profile",
+    sayHello: "Say hello",
+    footerRole: "CEO of Vayno · Developer at Aice.tech · Application Creator · AI Professional",
+    backToTop: "Top ↑",
+    copyright: "© 2026 Harzheen Hawzheen — All rights reserved.",
     certTag: "Certificate",
     langTag: "Language",
     certEnglishName: "English Language Certificate",
@@ -1069,7 +1029,7 @@ const I18N = {
     certProgress: "In Progress",
     langKurdishName: "Kurdish — Native Speaker",
     langKurdishDesc: "Mother tongue — fully fluent.",
-    toolsTitle: "Tools & Platforms",
+    toolsTitle: "Tools & Infrastructure",
     toolAI: "AI Systems & LLMs",
     chipAppCreator: "Application Creator",
     chipHosting: "Server Hosting & Deployment",
@@ -1080,24 +1040,6 @@ const I18N = {
     chipBots: "AI Automation & Bots",
     chipVps: "Linux, VPS & Cloud Servers",
     chipKurdish: "Kurdish",
-    expEyebrow: "04 — Experience",
-    expTitle: "Experience",
-    expSub: "Leading Vayno Agency, developing at Aice.tech, and shipping flagship desktop & web products.",
-    expYears: "Years of Experience",
-    contactEyebrow: "05 — Contact",
-    contactTitle: "Let's Build Something",
-    contactSub: "Have an application, website, server setup or AI product in mind? Let's build it together.",
-    connectTitle: "Connect With Me",
-    connectSub: "Find me on my platforms — or reach my agency Vayno directly.",
-    vaynoBannerTitle: "Vayno Agency — vayno.dev",
-    vaynoBannerSub: "CEO & Founder · Websites, software, apps & brands",
-    ulTitle: "Useful Links & Tools",
-    ulSub: "My tools, resources and link store",
-    tiktokProfile: "TikTok Profile",
-    sayHello: "Say hello",
-    footerRole: "CEO of Vayno · Developer at Aice.tech · Application Creator · AI Professional",
-    backToTop: "Back to top ↑",
-    copyright: "© 2026 Harzheen Hawzheen — All rights reserved.",
     backHome: "Home",
     backUseful: "Useful Content",
     usefulTitle: "Useful Content",
@@ -1108,56 +1050,61 @@ const I18N = {
     mcDesc: "Minecraft website — download, play and build."
   },
   ku: {
-    typedWords: [
-      "بەڕێوەبەری گشتی و دامەزرێنەری Vayno",
-      "گەشەپێدەری سەرەکی — Planorwise و SyncroByt",
-      "گەشەپێدەری سۆفتوێر لە Aice.tech",
-      "دروستکەری بەرنامە و میوانداری سێرڤەر",
-      "پسپۆڕی AI و دیزاینەری گرافیک"
-    ],
-    roles: [
-      "بەڕێوەبەری گشتی Vayno",
-      "گەشەپێدەر لە Aice.tech",
-      "گەشەپێدەری سەرەکی · Planorwise",
-      "گەشەپێدەری سەرەکی · SyncroByt",
-      "دروستکەری بەرنامە",
-      "میوانداری سێرڤەر",
-      "پسپۆڕی AI",
-      "دیزاینەری گرافیک"
-    ],
-    badge: "✦ بەڕێوەبەری گشتی Vayno · گەشەپێدەر لە Aice.tech",
-    titleOne: "گەشەپێدەری",
-    titleTwo: "سۆفتوێر",
+    navWork: "کارەکانم",
+    navExpertise: "شارەزایی",
+    navExperience: "ئەزموون",
+    navContact: "پەیوەندی",
+    badge: "بەڕێوەبەری گشتی Vayno · گەشەپێدەر لە Aice.tech",
+    heroName: "هەرژین هاوژین",
+    heroRole: "تەلارسازی سۆفتوێر و دامەزرێنەر.",
     bio: "بەڕێوەبەری گشتی و دامەزرێنەری ئاژانسی Vayno و گەشەپێدەری سۆفتوێر لە کۆمپانیای Aice.tech. گەشەپێدەری سەرەکی Planorwise و SyncroByt — بەرنامەی دێسکتۆپ و وێب دروست دەکەم، سێرڤەر میوانداری و بەڕێوە دەبەم، دیزاینی گرافیک و سیستەمی AI لە بیرۆکەوە تا بڵاوکردنەوە بنیات دەنێم.",
-    pillApps: "دروستکەری بەرنامە",
-    pillHosting: "میوانداری سێرڤەر",
-    pillAI: "پسپۆڕی AI",
-    pillDesign: "دیزاینی گرافیک",
-    ctaWork: "سەیری کارەکانم بکە",
-    ctaTalk: "با قسە بکەین",
+    ctaWork: "کارە هەڵبژێردراوەکان",
+    ctaTalk: "پەیوەندی بکە",
     statCeoVal: "CEO",
     statCeoLbl: "ئاژانسی Vayno ↗",
-    statAiceVal: "Dev",
+    statAiceVal: "گەشەپێدەر",
     statAiceLbl: "Aice.tech",
     statProducts: "بەرهەمی کارا",
     statYears: "ساڵ دروستکردن",
-    scrollLbl: "بۆ خوارەوە",
-    aboutEyebrow: "٠١ — چی دەکەم",
-    aboutTitle: "زیاتر لە تەنها کۆد",
-    aboutSub: "سەرکردایەتی ئاژانس، گەشەپێدانی بەرنامە و وێب، میوانداری سێرڤەر، دیزاینی گرافیک و زیرەکی دەستکرد تێکەڵ دەکەم بۆ گەیاندنی بیرۆکەکان بە بەرهەمی کارا.",
-    processEyebrow: "٠٢ — سەرکردایەتی",
-    processTitle: "چۆن پرۆژەیەک بەڕێوە دەبەم",
-    processSub: "ئەو ڕێگایەی لە Vayno و Aice.tech و بەرهەمەکانی خۆمدا پەیڕەوی دەکەم — بۆ ئەوەی بیرۆکە ببێتە سۆفتوێری ڕاستەقینە.",
-    stepLbl: "هەنگاو",
-    showcaseEyebrow: "٠٣ — کارە هەڵبژێردراوەکان",
-    showcaseTitle: "پیشاندانی کارەکانم",
-    showcaseSub: "بەرنامە سەرەکییەکانم وەک گەشەپێدەری سەرەکی — Planorwise و SyncroByt — لەگەڵ هەموو ئەو بەرهەمانەی لە ڕێگەی ئاژانسی Vayno بڵاومان کردوونەتەوە.",
+    portraitName: "هەرژین هاوژین",
+    portraitSub: "بەڕێوەبەری Vayno · هەولێر",
+    showcaseEyebrow: "٠١ / کارە هەڵبژێردراوەکان",
+    showcaseTitleA: "بەرهەمە سەرەکییەکان",
+    showcaseTitleB: "و کارەکانی ئاژانس",
+    showcaseSub: "وەک گەشەپێدەری سەرەکی لە Planorwise و SyncroByt، لەگەڵ هەموو ئەو بەرهەمە دیجیتاڵییانەی لە ڕێگەی ئاژانسی Vayno بڵاومان کردوونەتەوە.",
     tabProjects: "پرۆژەکان",
     tabStack: "تەکنەلۆژیا",
     tabCerts: "بڕوانامەکان",
     previewsTitle: "تایبەتمەندییەکان",
     openProject: "کردنەوەی پرۆژە",
     viewCode: "سەیری کۆد",
+    aboutEyebrow: "٠٢ / شارەزایی",
+    aboutTitleA: "گەشەپێدان، سێرڤەر",
+    aboutTitleB: "و دیزاینی بینراو",
+    aboutSub: "لە سەرکردایەتی ئاژانسی Vayno تا گەشەپێدانی سۆفتوێر لە Aice.tech، هەموو چینێک بە وردی و کوالیتی بەرز دروست دەکرێت.",
+    processEyebrow: "٠٣ / شێوازی کار",
+    processTitleA: "چۆن بەرهەمەکان",
+    processTitleB: "دێنە بوون",
+    processSub: "ڕێگایەکی ڕێکوپێک لە پێکهاتەوە تا بڵاوکردنەوە لەسەر سێرڤەری کارا — گۆڕینی بیرۆکە بۆ سۆفتوێری متمانەپێکراو.",
+    stepLbl: "قۆناغ",
+    expEyebrow: "٠٤ / ئەزموون",
+    expTitleA: "سەرکردایەتی و",
+    expTitleB: "تۆماری کارکردن",
+    expSub: "سەرکردایەتی ئاژانسی Vayno، کارکردن لە Aice.tech و دروستکردنی بەرنامە سەرەکییەکانی دێسکتۆپ و وێب.",
+    expYears: "ساڵ ئەزموون",
+    contactEyebrow: "٠٥ / پەیوەندی",
+    contactTitleA: "با شتێک دروست بکەین",
+    contactTitleB: "شایانی مانەوە بێت.",
+    contactSub: "بەرنامەیەکی دێسکتۆپ، پلاتفۆرمی وێب، سێرڤەر یان سیستەمێکی AIـت دەوێت؟ ڕاستەوخۆ یان لە ڕێگەی ئاژانسی Vayno پەیوەندیم پێوە بکە.",
+    vaynoBannerTitle: "ئاژانسی Vayno — vayno.dev",
+    vaynoBannerSub: "بەڕێوەبەری گشتی و دامەزرێنەر · وێبسایت، سۆفتوێر، بەرنامە و براند",
+    ulTitle: "لینک و ئامرازە بەسوودەکانم",
+    ulSub: "ئامراز و سەرچاوە و فرۆشگای لینکەکەم",
+    tiktokProfile: "پرۆفایلی تیکتۆک",
+    sayHello: "سڵاوێک بکە",
+    footerRole: "بەڕێوەبەری گشتی Vayno · گەشەپێدەر لە Aice.tech · دروستکەری بەرنامە · پسپۆڕی AI",
+    backToTop: "سەرەوە ↑",
+    copyright: "© ٢٠٢٦ هەرژین هاوژین — هەموو مافەکان پارێزراون.",
     certTag: "بڕوانامە",
     langTag: "زمان",
     certEnglishName: "بڕوانامەی زمانی ئینگلیزی",
@@ -1166,8 +1113,6 @@ const I18N = {
     certHtmlDesc: "شارەزا لە بنەماکانی HTML.",
     certCssName: "بڕوانامەی CSS",
     certCssDesc: "شارەزا لە بنەماکانی CSS.",
-    langKurdishName: "کوردی — زمانی دایک",
-    langKurdishDesc: "زمانی دایکە — تەواو شارەزا.",
     certJavaName: "جاڤا",
     certJavaDesc: "پێشکەوتن لە جاڤا — OOP و پێکهاتە و دروستکردنی بەرنامەی ڕاستەقینە.",
     certJsName: "JavaScript",
@@ -1177,7 +1122,9 @@ const I18N = {
     certAeName: "ئەفتر ئیفێکتس",
     certAeDesc: "مۆشن گرافیک و ئیفێکتی بینراو.",
     certProgress: "لە بەرەوپێشچووندایە",
-    toolsTitle: "ئامراز و پلاتفۆرمەکان",
+    langKurdishName: "کوردی — زمانی دایک",
+    langKurdishDesc: "زمانی دایکە — تەواو شارەزا.",
+    toolsTitle: "ئامراز و ژێرخان",
     toolAI: "سیستەمەکانی AI و LLM",
     chipAppCreator: "دروستکەری بەرنامە",
     chipHosting: "میوانداری و بەڕێوەبردنی سێرڤەر",
@@ -1188,24 +1135,6 @@ const I18N = {
     chipBots: "ئۆتۆمەیشن و بۆتی AI",
     chipVps: "سێرڤەری Linux و VPS و کڵاود",
     chipKurdish: "کوردی",
-    expEyebrow: "٠٤ — ئەزموون",
-    expTitle: "ئەزموون",
-    expSub: "سەرکردایەتی ئاژانسی Vayno، کارکردن لە Aice.tech و دروستکردنی بەرنامە سەرەکییەکانی دێسکتۆپ و وێب.",
-    expYears: "ساڵ ئەزموون",
-    contactEyebrow: "٠٥ — پەیوەندی",
-    contactTitle: "با شتێک پێکەوە دروست بکەین",
-    contactSub: "بەرنامەیەک، وێبسایتێک، سێرڤەرێک یان پرۆژەیەکی AIـت لە مێشکدایە؟ با پێکەوە دروستی بکەین.",
-    connectTitle: "پەیوەندیم پێوە بکە",
-    connectSub: "پلاتفۆرمەکانم — یان ڕاستەوخۆ لە ڕێگەی ئاژانسی Vayno پەیوەندی بکە.",
-    vaynoBannerTitle: "ئاژانسی Vayno — vayno.dev",
-    vaynoBannerSub: "بەڕێوەبەری گشتی و دامەزرێنەر · وێبسایت، سۆفتوێر، بەرنامە و براند",
-    ulTitle: "لینک و ئامرازە بەسوودەکانم",
-    ulSub: "ئامراز و سەرچاوە و فرۆشگای لینکەکەم",
-    tiktokProfile: "پرۆفایلی تیکتۆک",
-    sayHello: "سڵاوێک بکە",
-    footerRole: "بەڕێوەبەری گشتی Vayno · گەشەپێدەر لە Aice.tech · دروستکەری بەرنامە · پسپۆڕی AI",
-    backToTop: "بۆ سەرەوە ↑",
-    copyright: "© ٢٠٢٦ هەرژین هاوژین — هەموو مافەکان پارێزراون.",
     backHome: "سەرەتا",
     backUseful: "ناوەڕۆکی بەسوود",
     usefulTitle: "ناوەڕۆکی بەسوود",
@@ -1232,13 +1161,9 @@ function applyLang(lang) {
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const value = dict[el.dataset.i18n];
-    if (value != null) {
-      el.textContent = value;
-      delete el.dataset.splitDone;
-    }
+    if (value != null) el.textContent = value;
   });
 
-  // button shows the language you would switch TO
   const other = lang === "ku" ? "en" : "ku";
   const flag = document.getElementById("lang-flag");
   const code = document.getElementById("lang-code");
@@ -1246,17 +1171,14 @@ function applyLang(lang) {
   if (code) code.textContent = other.toUpperCase();
 }
 
-// re-render every language-dependent block after a language switch
-function restartExperience() {
-  ["timeline", "role-grid", "steps", "marquee-track"].forEach((id) => {
+function restartDynamic() {
+  ["timeline", "role-grid", "steps"].forEach((id) => {
     const el = document.getElementById(id);
     if (el) el.innerHTML = "";
   });
   renderExperience();
   renderRoles();
   renderProcess();
-  renderMarquee();
-  initSplitHeadings(true);
   initReveal();
 }
 
@@ -1267,7 +1189,7 @@ function renderRoles() {
   ROLES.forEach((entry, i) => {
     const role = langState.lang === "ku" && entry.ku ? entry.ku : entry;
     const card = document.createElement("article");
-    card.className = `role-card reveal${i === 0 ? " featured" : ""}`;
+    card.className = "role-card lux-surface";
 
     const top = document.createElement("div");
     top.className = "role-top";
@@ -1275,7 +1197,7 @@ function renderRoles() {
     icon.className = "role-icon";
     icon.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${ROLE_ICONS[entry.icon] || ""}</svg>`;
     const num = document.createElement("span");
-    num.className = "role-num mono";
+    num.className = "role-num";
     num.textContent = String(i + 1).padStart(2, "0");
     top.appendChild(icon);
     top.appendChild(num);
@@ -1309,10 +1231,10 @@ function renderProcess() {
   PROCESS.forEach((entry, i) => {
     const step = langState.lang === "ku" && entry.ku ? entry.ku : entry;
     const li = document.createElement("li");
-    li.className = "step-card";
+    li.className = "step-card lux-surface";
 
     const num = document.createElement("span");
-    num.className = "step-num mono";
+    num.className = "step-num";
     num.textContent = `${stepLbl} ${String(i + 1).padStart(2, "0")}`;
     const h3 = document.createElement("h3");
     h3.textContent = step.title;
@@ -1326,23 +1248,49 @@ function renderProcess() {
   });
 }
 
-function renderMarquee() {
-  const track = document.getElementById("marquee-track");
-  if (!track) return;
-  const roles = I18N[langState.lang].roles || [];
-  // two copies so the loop is seamless
-  for (let copy = 0; copy < 2; copy++) {
-    roles.forEach((role) => {
-      const word = document.createElement("span");
-      word.className = "m-word";
-      word.textContent = role;
-      const star = document.createElement("span");
-      star.className = "m-star";
-      star.textContent = "✦";
-      track.appendChild(word);
-      track.appendChild(star);
-    });
-  }
+function renderExperience() {
+  const container = document.getElementById("timeline");
+  if (!container) return;
+
+  EXPERIENCE.forEach((entry) => {
+    const job = langState.lang === "ku" && entry.ku ? entry.ku : entry;
+    const item = document.createElement("article");
+    item.className = "t-item";
+
+    const meta = document.createElement("div");
+    meta.className = "t-meta";
+    const period = document.createElement("p");
+    period.className = "t-period";
+    period.textContent = entry.period;
+    meta.appendChild(period);
+    if (job.tag) {
+      const tag = document.createElement("span");
+      tag.className = "t-tag";
+      tag.textContent = job.tag;
+      meta.appendChild(tag);
+    }
+
+    const roleCol = document.createElement("div");
+    roleCol.className = "t-role";
+    const title = document.createElement("h3");
+    title.textContent = job.title;
+    roleCol.appendChild(title);
+    if (job.place) {
+      const place = document.createElement("span");
+      place.className = "t-place";
+      place.textContent = job.place;
+      roleCol.appendChild(place);
+    }
+
+    const desc = document.createElement("p");
+    desc.className = "t-desc";
+    desc.textContent = job.desc || "";
+
+    item.appendChild(meta);
+    item.appendChild(roleCol);
+    item.appendChild(desc);
+    container.appendChild(item);
+  });
 }
 
 function initLangToggle() {
@@ -1351,69 +1299,17 @@ function initLangToggle() {
   if (!btn) return;
   btn.addEventListener("click", () => {
     applyLang(langState.lang === "ku" ? "en" : "ku");
-    restartExperience();
-    if (typeof typeRestart === "function") typeRestart();
+    restartDynamic();
   });
 }
 
-let typeRestart = null;
+/* ============================================================
+   CALM, REFINED INTERACTIONS
+   ============================================================ */
 
-function initTypeEffect() {
-  const el = document.getElementById("typed");
-  if (!el) return;
-
-  const words = () => I18N[langState.lang].typedWords;
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let wordIndex = 0;
-  let charCount = 0;
-  let deleting = false;
-  let timer = null;
-
-  function stop() {
-    if (timer) { clearTimeout(timer); timer = null; }
-  }
-
-  function tick() {
-    const list = words();
-    const word = list[wordIndex % list.length];
-    charCount += deleting ? -1 : 1;
-    el.textContent = word.slice(0, charCount);
-
-    let delay = deleting ? 42 : 78;
-    if (!deleting && charCount === word.length) {
-      delay = 1800;
-      deleting = true;
-    } else if (deleting && charCount === 0) {
-      deleting = false;
-      wordIndex = (wordIndex + 1) % list.length;
-      delay = 340;
-    }
-    timer = setTimeout(tick, delay);
-  }
-
-  if (reduced) {
-    el.textContent = words()[0] || "";
-    typeRestart = () => { el.textContent = words()[0] || ""; };
-    return;
-  }
-
-  stop();
-  wordIndex = 0;
-  charCount = 0;
-  deleting = false;
-  tick();
-
-  typeRestart = () => {
-    stop();
-    wordIndex = 0;
-    charCount = 0;
-    deleting = false;
-    tick();
-  };
-}
-
+/* 1. Gentle reveal on scroll */
 function initReveal() {
-  const els = document.querySelectorAll(".reveal, .reveal-stagger, .timeline, .draw-rule, [data-split]");
+  const els = document.querySelectorAll(".reveal, .reveal-stagger, .draw-rule");
   if (!els.length) return;
 
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
@@ -1427,516 +1323,50 @@ function initReveal() {
       entry.target.classList.add("in");
       observer.unobserve(entry.target);
     });
-  }, { threshold: 0.1 });
+  }, { threshold: 0.08 });
 
   els.forEach((el) => {
     if (!el.classList.contains("in")) observer.observe(el);
   });
 }
 
-function renderExperience() {
-  const container = document.getElementById("timeline");
-  if (!container) return;
-
-  EXPERIENCE.forEach((entry) => {
-    const job = langState.lang === "ku" && entry.ku ? entry.ku : entry;
-    const item = document.createElement("article");
-    item.className = "t-item reveal";
-
-    const head = document.createElement("div");
-    head.className = "t-head";
-    const period = document.createElement("p");
-    period.className = "t-period";
-    period.textContent = entry.period;
-    head.appendChild(period);
-    if (job.tag) {
-      const tag = document.createElement("span");
-      tag.className = "t-tag mono";
-      tag.textContent = job.tag;
-      head.appendChild(tag);
-    }
-
-    const title = document.createElement("h3");
-    title.textContent = job.title;
-
-    const place = document.createElement("span");
-    place.className = "t-place";
-    place.textContent = job.place || "";
-
-    const desc = document.createElement("p");
-    desc.className = "t-desc";
-    desc.textContent = job.desc || "";
-
-    item.appendChild(head);
-    item.appendChild(title);
-    if (job.place) item.appendChild(place);
-    item.appendChild(desc);
-    container.appendChild(item);
-  });
-}
-
-function initParallax() {
-  if (
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
-    !window.matchMedia("(hover: hover) and (pointer: fine)").matches
-  ) return;
-
-  const glows = Array.from(document.querySelectorAll(".backdrop .orb"));
-  if (!glows.length) return;
-
-  const factors = [-0.05, 0.04, -0.035, 0.03];
-  let ticking = false;
-  window.addEventListener("scroll", () => {
-    if (ticking) return;
-    ticking = true;
-    requestAnimationFrame(() => {
-      const y = window.scrollY;
-      glows.forEach((glow, i) => {
-        glow.style.marginTop = `${y * factors[i % factors.length]}px`;
-      });
-      ticking = false;
-    });
-  }, { passive: true });
-}
-
-/* decorative hero code editor — types a snippet on loop */
-function initCodeWindow() {
-  const codeEl = document.getElementById("cw-code");
-  if (!codeEl) return;
-
-  const LINES = [
-    [["// harzheen.js \u2014 CEO of Vayno \u00B7 Dev at Aice.tech", "cm"]],
-    [["const ", "kw"], ["harzheen", "var"], [" = {", "pl"]],
-    [["  ceoOf: ", "pl"], ["'Vayno Agency (vayno.dev)'", "str"], [",", "pl"]],
-    [["  developerAt: ", "pl"], ["'Aice.tech'", "str"], [",", "pl"]],
-    [["  mainDev: [", "pl"], ["'Planorwise'", "str"], [", ", "pl"], ["'SyncroByt'", "str"], ["],", "pl"]],
-    [["  craft: [", "pl"], ["'App Creator'", "str"], [", ", "pl"], ["'Server Hosting'", "str"], [",", "pl"]],
-    [["          ", "pl"], ["'AI Pro'", "str"], [", ", "pl"], ["'Graphic Design'", "str"], ["],", "pl"]],
-    [["  secureByDefault: ", "pl"], ["true", "num"], [",", "pl"]],
-    [["};", "pl"]],
-    [["harzheen.", "pl"], ["ship", "fn"], ["(", "pl"], ["'bold ideas'", "str"], [");", "pl"]]
-  ];
-
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  function renderAll() {
-    codeEl.innerHTML = "";
-    LINES.forEach((tokens, lineIndex) => {
-      tokens.forEach(([text, cls]) => {
-        const span = document.createElement("span");
-        span.className = cls;
-        span.textContent = text;
-        codeEl.appendChild(span);
-      });
-      if (lineIndex < LINES.length - 1) {
-        codeEl.appendChild(document.createTextNode("\n"));
-      }
-    });
-  }
-
-  if (reduced) { renderAll(); return; }
-
-  let li = 0, ti = 0, ch = 0, timer = null;
-
-  function tick() {
-    if (document.hidden) { timer = setTimeout(tick, 300); return; }
-
-    const tokens = LINES[li];
-
-    if (ti >= tokens.length) {
-      if (li >= LINES.length - 1) {
-        timer = setTimeout(() => { codeEl.innerHTML = ""; li = 0; ti = 0; ch = 0; tick(); }, 4200);
-        return;
-      }
-      codeEl.appendChild(document.createTextNode("\n"));
-      li += 1; ti = 0; ch = 0;
-      timer = setTimeout(tick, 80);
-      return;
-    }
-
-    const [text, cls] = tokens[ti];
-    if (ch === 0) {
-      const span = document.createElement("span");
-      span.className = cls;
-      codeEl.appendChild(span);
-    }
-    ch += 1;
-    codeEl.lastChild.textContent = text.slice(0, ch);
-    if (ch >= text.length) { ti += 1; ch = 0; }
-    timer = setTimeout(tick, 16 + Math.random() * 34);
-  }
-
-  timer = setTimeout(tick, 900);
-}
-
-function initFontLoader() {
-  const LOCAL =
-    /^(serif|sans-serif|monospace|cursive|fantasy|system-ui|ui-sans-serif|ui-serif|ui-monospace|arial|helvetica|georgia|times new roman|courier new|verdana|tahoma|trebuchet ms|impact)$/i;
-  const styles = getComputedStyle(document.documentElement);
-  ["--font-body", "--font-heading", "--font-mono", "--font-display", "--font-code"].forEach((variable) => {
-    const name = styles
-      .getPropertyValue(variable)
-      .split(",")[0]
-      .replace(/["']/g, "")
-      .trim();
-    if (!name || LOCAL.test(name)) return;
-    const link = document.createElement("link");
-    link.rel = "stylesheet";
-    link.href =
-      "https://fonts.googleapis.com/css2?family=" +
-      name.replace(/ /g, "+") +
-      ":wght@300;400;500;600;700&display=swap";
-    document.head.appendChild(link);
-  });
-}
-
-function initTabs() {
-  const tabs = document.querySelectorAll(".tab");
-  if (!tabs.length) return;
-
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      tabs.forEach((t) => {
-        t.classList.remove("active");
-        t.setAttribute("aria-selected", "false");
-      });
-      tab.classList.add("active");
-      tab.setAttribute("aria-selected", "true");
-
-      document.querySelectorAll(".tab-panel").forEach((panel) => panel.classList.remove("active"));
-      const panel = document.getElementById(`panel-${tab.dataset.tab}`);
-      if (panel) {
-        panel.classList.add("active");
-        // Ensure staggered chips / cert cards reveal cleanly when switching tabs
-        const revealables = panel.querySelectorAll(".reveal, .pop-seq");
-        revealables.forEach((el) => el.classList.remove("in"));
-        requestAnimationFrame(() => {
-          requestAnimationFrame(() => {
-            revealables.forEach((el) => el.classList.add("in"));
-          });
-        });
-      }
-    });
-  });
-}
-
-function initParticles() {
-  const canvas = document.getElementById("particles");
-  if (!canvas) return;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-  const ctx = canvas.getContext("2d");
-  if (!ctx) return;
-
-  let width = 0;
-  let height = 0;
-  let dots = [];
-  let rafId = null;
-  let running = false;
-  let inView = true;
-  const mouse = { x: -9999, y: -9999 };
-  const LINK_DIST = 110;
-  const MOUSE_DIST = 130;
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-
-  function resize() {
-    const rect = canvas.parentElement.getBoundingClientRect();
-    width = rect.width;
-    height = rect.height;
-    canvas.width = Math.round(width * dpr);
-    canvas.height = Math.round(height * dpr);
-    canvas.style.width = `${width}px`;
-    canvas.style.height = `${height}px`;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-    const count = Math.min(90, Math.max(30, Math.floor((width * height) / 16000)));
-    dots = Array.from({ length: count }, () => ({
-      x: Math.random() * width,
-      y: Math.random() * height,
-      vx: (Math.random() - 0.5) * 0.35,
-      vy: (Math.random() - 0.5) * 0.35,
-      r: Math.random() * 1.5 + 0.6
-    }));
-  }
-
-  function step() {
-    if (!running) return;
-    ctx.clearRect(0, 0, width, height);
-
-    for (let i = 0; i < dots.length; i++) {
-      const d = dots[i];
-      d.x += d.vx;
-      d.y += d.vy;
-
-      const mdx = d.x - mouse.x;
-      const mdy = d.y - mouse.y;
-      const mdist = Math.sqrt(mdx * mdx + mdy * mdy);
-      if (mdist < MOUSE_DIST && mdist > 0.01) {
-        const force = ((MOUSE_DIST - mdist) / MOUSE_DIST) * 0.4;
-        d.x += (mdx / mdist) * force;
-        d.y += (mdy / mdist) * force;
-      }
-
-      if (d.x < -12) d.x = width + 12;
-      else if (d.x > width + 12) d.x = -12;
-      if (d.y < -12) d.y = height + 12;
-      else if (d.y > height + 12) d.y = -12;
-
-      ctx.beginPath();
-      ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(216, 218, 224, 0.55)";
-      ctx.fill();
-
-      for (let j = i + 1; j < dots.length; j++) {
-        const o = dots[j];
-        const dx = d.x - o.x;
-        const dy = d.y - o.y;
-        const dist2 = dx * dx + dy * dy;
-        if (dist2 < LINK_DIST * LINK_DIST) {
-          const alpha = (1 - Math.sqrt(dist2) / LINK_DIST) * 0.16;
-          ctx.strokeStyle = `rgba(212, 216, 224, ${alpha.toFixed(3)})`;
-          ctx.lineWidth = 1;
-          ctx.beginPath();
-          ctx.moveTo(d.x, d.y);
-          ctx.lineTo(o.x, o.y);
-          ctx.stroke();
-        }
-      }
-    }
-    rafId = requestAnimationFrame(step);
-  }
-
-  function start() {
-    if (!running) {
-      running = true;
-      rafId = requestAnimationFrame(step);
-    }
-  }
-
-  function stop() {
-    running = false;
-    if (rafId) cancelAnimationFrame(rafId);
-    rafId = null;
-  }
-
-  window.addEventListener("pointermove", (e) => {
-    const rect = canvas.getBoundingClientRect();
-    mouse.x = e.clientX - rect.left;
-    mouse.y = e.clientY - rect.top;
-  }, { passive: true });
-
-  window.addEventListener("resize", resize);
-
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) stop();
-    else if (inView) start();
-  });
-
-  if ("IntersectionObserver" in window) {
-    new IntersectionObserver((entries) => {
-      inView = entries[0].isIntersecting;
-      if (inView && !document.hidden) start();
-      else stop();
-    }, { threshold: 0 }).observe(canvas);
-  }
-
-  resize();
-  start();
-}
-
-/* ============================================================
-   NEW MOTION CHOREOGRAPHY (inspired by kinetic editorial craft,
-   tuned for Harzheen's dark monochrome living-silver aesthetic)
-   ============================================================ */
-
-/* 1. Snappy monochrome opening curtain — once per session, skipped on reduced motion */
-function initIntroCurtain() {
-  const curtain = document.getElementById("intro-curtain");
-  if (!curtain) return;
-
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let seen = false;
-  try { seen = sessionStorage.getItem("hh-intro-seen") === "1"; } catch (e) { /* ignore */ }
-
-  if (reduced || seen) {
-    curtain.remove();
-    return;
-  }
-
-  try { sessionStorage.setItem("hh-intro-seen", "1"); } catch (e) { /* ignore */ }
-  document.documentElement.classList.add("is-intro");
-
-  requestAnimationFrame(() => curtain.classList.add("is-playing"));
-
-  setTimeout(() => {
-    curtain.classList.add("is-leaving");
-    document.documentElement.classList.remove("is-intro");
-    setTimeout(() => curtain.remove(), 760);
-  }, 1050);
-}
-
-/* 2. Luminous silver scroll progress rail */
-function initScrollProgress() {
+/* 2. Quiet scroll progress filament & header scroll state + nav spy */
+function initScrollUI() {
   const bar = document.getElementById("scroll-progress");
-  if (!bar) return;
+  const header = document.getElementById("site-header");
+  const navLinks = Array.from(document.querySelectorAll(".header-nav a[href^='#']"));
+  const portraitImg = document.querySelector(".portrait-media img");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const sections = navLinks
+    .map((a) => ({ link: a, el: document.querySelector(a.getAttribute("href")) }))
+    .filter((s) => s.el);
 
   let ticking = false;
-  const update = () => {
+  const paint = () => {
+    const y = window.scrollY;
     const doc = document.documentElement;
     const max = Math.max(1, doc.scrollHeight - window.innerHeight);
-    const ratio = Math.min(1, Math.max(0, window.scrollY / max));
-    bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
-    ticking = false;
-  };
 
-  window.addEventListener("scroll", () => {
-    if (!ticking) {
-      ticking = true;
-      requestAnimationFrame(update);
+    if (bar) {
+      const ratio = Math.min(1, Math.max(0, y / max));
+      bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
     }
-  }, { passive: true });
-  window.addEventListener("resize", update, { passive: true });
-  update();
-}
-
-/* 3. Kinetic Split-Character 3D Reveals + Interactive Hover Bounce
-      - English (LTR): splits headings by character with per-letter 3D tilt-up + hover bounce.
-      - Kurdish (RTL): splits by word so connected Arabic-script ligatures never break.
-      - [data-split="lines"]: wraps statement inside a clean clip-mask upward glide. */
-function initSplitHeadings(forceReplay = false) {
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const isRtl = document.documentElement.dir === "rtl";
-
-  // Kinetic hero title hover bounce (desktop LTR)
-  document.querySelectorAll("[data-kinetic='hero']").forEach((el) => {
-    if (reduced || isRtl) return;
-    if (el.dataset.splitDone && !forceReplay) return;
-    const text = el.textContent;
-    if (!text) return;
-    el.dataset.splitDone = "1";
-    el.setAttribute("aria-label", text);
-    el.textContent = "";
-    Array.from(text).forEach((ch) => {
-      const span = document.createElement("span");
-      span.className = "kinetic-char";
-      span.setAttribute("aria-hidden", "true");
-      span.textContent = ch === " " ? "\u00A0" : ch;
-      span.addEventListener("pointerenter", () => {
-        span.classList.remove("is-bouncing");
-        void span.offsetWidth;
-        span.classList.add("is-bouncing");
-      });
-      span.addEventListener("animationend", () => span.classList.remove("is-bouncing"));
-      el.appendChild(span);
-    });
-  });
-
-  document.querySelectorAll("[data-split]").forEach((el) => {
-    const mode = el.dataset.split;
-    if (el.dataset.splitDone && !forceReplay) return;
-    const raw = el.textContent.trim();
-    if (!raw) return;
-
-    el.dataset.splitDone = "1";
-    el.setAttribute("aria-label", raw);
-
-    if (reduced) {
-      el.classList.add("in");
-      return;
+    if (header) {
+      header.classList.toggle("is-scrolled", y > 24);
     }
-
-    if (mode === "lines") {
-      el.textContent = "";
-      const mask = document.createElement("span");
-      mask.className = "split-line-mask";
-      const line = document.createElement("span");
-      line.className = "split-line";
-      line.setAttribute("aria-hidden", "true");
-      line.textContent = raw;
-      mask.appendChild(line);
-      el.appendChild(mask);
-      return;
+    if (portraitImg && !reduced && y < window.innerHeight * 1.2) {
+      const offset = Math.min(14, Math.max(-14, y * 0.025));
+      portraitImg.style.setProperty("--portrait-y", `${offset.toFixed(1)}px`);
     }
-
-    // mode === "chars" — split by words in RTL (Kurdish) to preserve connected script!
-    el.textContent = "";
-    if (isRtl) {
-      const words = raw.split(/\s+/);
-      words.forEach((word, wi) => {
-        const wrap = document.createElement("span");
-        wrap.className = "split-word-wrap";
-        wrap.setAttribute("aria-hidden", "true");
-        const inner = document.createElement("span");
-        inner.className = "split-word";
-        inner.style.setProperty("--si", String(wi));
-        inner.textContent = word;
-        wrap.appendChild(inner);
-        el.appendChild(wrap);
-        if (wi < words.length - 1) el.appendChild(document.createTextNode(" "));
-      });
-    } else {
-      let charIndex = 0;
-      const words = raw.split(/(\s+)/);
-      words.forEach((part) => {
-        if (/^\s+$/.test(part)) {
-          el.appendChild(document.createTextNode(" "));
-          return;
-        }
-        const wordSpan = document.createElement("span");
-        wordSpan.className = "split-word-group";
-        wordSpan.setAttribute("aria-hidden", "true");
-        Array.from(part).forEach((ch) => {
-          const wrap = document.createElement("span");
-          wrap.className = "split-char-wrap";
-          const inner = document.createElement("span");
-          inner.className = "split-char";
-          inner.style.setProperty("--si", String(charIndex));
-          charIndex += 1;
-          inner.textContent = ch;
-          inner.addEventListener("pointerenter", () => {
-            if (!el.classList.contains("in")) return;
-            inner.classList.remove("is-bouncing");
-            void inner.offsetWidth;
-            inner.classList.add("is-bouncing");
-          });
-          inner.addEventListener("animationend", () => inner.classList.remove("is-bouncing"));
-          wrap.appendChild(inner);
-          wordSpan.appendChild(wrap);
-        });
-        el.appendChild(wordSpan);
-      });
-    }
-  });
-}
-
-/* 4. Scroll-scrubbed clip-path curtain + inner thumbnail parallax on project cards */
-function initScrollScrub() {
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const frames = Array.from(document.querySelectorAll(".scrub-frame"));
-  if (!frames.length) return;
-
-  let ticking = false;
-  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-
-  const paint = () => {
-    const vh = window.innerHeight || 900;
-    frames.forEach((frame) => {
-      const rect = frame.getBoundingClientRect();
-      // Reveal clip-path smoothly as top moves from 98% down to 36% of viewport
-      const revealP = clamp((vh * 0.98 - rect.top) / (vh * 0.62), 0, 1);
-      const eased = 1 - Math.pow(1 - revealP, 3);
-      const insetV = ((1 - eased) * 7).toFixed(2);
-      const insetH = ((1 - eased) * 3.5).toFixed(2);
-      frame.style.clipPath = `inset(${insetV}% ${insetH}% round 14px)`;
-
-      // Inner image subtle vertical parallax across full viewport pass
-      const img = frame.querySelector("img");
-      if (img) {
-        const travel = clamp((vh - rect.top) / (vh + rect.height), 0, 1);
-        const shift = ((travel - 0.5) * -22).toFixed(2);
-        img.style.setProperty("--py", `${shift}px`);
+    if (sections.length) {
+      const mark = y + window.innerHeight * 0.35;
+      let current = null;
+      for (const s of sections) {
+        if (s.el.offsetTop <= mark) current = s.link;
       }
-    });
+      navLinks.forEach((l) => l.classList.toggle("is-active", l === current));
+    }
     ticking = false;
   };
 
@@ -1952,137 +1382,77 @@ function initScrollScrub() {
   paint();
 }
 
-/* 5. Floating monochrome marquee pill cursor on project cards */
-function initMarqueeCursor() {
+/* 3. Whisper-subtle brushed obsidian ambient sheen (no wobbling tilt) */
+function initSurfaceLight() {
   const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!fine || reduced) return;
-  if (!document.querySelector(".project")) return;
-
-  const wrap = document.createElement("div");
-  wrap.className = "marquee-cursor";
-  wrap.setAttribute("aria-hidden", "true");
-  wrap.innerHTML =
-    '<div class="marquee-pill"><div class="marquee-pill-track">' +
-    '<span>VIEW PROJECT</span><span>✦</span><span>EXPLORE</span><span>✦</span>' +
-    '<span>VIEW PROJECT</span><span>✦</span><span>EXPLORE</span><span>✦</span>' +
-    '</div></div>';
-  document.body.appendChild(wrap);
-
-  const pill = wrap.querySelector(".marquee-pill");
-  const track = wrap.querySelector(".marquee-pill-track");
-
-  let tx = -200, ty = -200, x = -200, y = -200;
-  let visible = false;
-  let rafId = null;
-  let currentLabel = "";
-
-  const setLabel = (label) => {
-    if (label === currentLabel) return;
-    currentLabel = label;
-    track.innerHTML =
-      `<span>${label}</span><span>✦</span><span>EXPLORE</span><span>✦</span>` +
-      `<span>${label}</span><span>✦</span><span>EXPLORE</span><span>✦</span>`;
-  };
-
-  const loop = () => {
-    x += (tx - x) * 0.16;
-    y += (ty - y) * 0.16;
-    wrap.style.transform = `translate3d(${(x + 18).toFixed(1)}px, ${(y - 18).toFixed(1)}px, 0)`;
-    if (visible || Math.hypot(tx - x, ty - y) > 0.5) {
-      rafId = requestAnimationFrame(loop);
-    } else {
-      rafId = null;
-    }
-  };
 
   document.addEventListener("pointermove", (e) => {
-    tx = e.clientX;
-    ty = e.clientY;
-    const card = e.target instanceof Element ? e.target.closest(".project") : null;
-    if (card) {
-      setLabel(card.dataset.cursorText || "VIEW PROJECT");
-      if (!visible) {
-        visible = true;
-        x = tx;
-        y = ty;
-        pill.classList.add("is-visible");
-      }
-      if (!rafId) rafId = requestAnimationFrame(loop);
-    } else if (visible) {
-      visible = false;
-      pill.classList.remove("is-visible");
-    }
+    const surface = e.target instanceof Element ? e.target.closest(".lux-surface") : null;
+    if (!surface) return;
+    const rect = surface.getBoundingClientRect();
+    const px = ((e.clientX - rect.left) / rect.width) * 100;
+    const py = ((e.clientY - rect.top) / rect.height) * 100;
+    surface.style.setProperty("--mx", `${px.toFixed(1)}%`);
+    surface.style.setProperty("--my", `${py.toFixed(1)}%`);
   }, { passive: true });
-
-  document.addEventListener("pointerleave", () => {
-    visible = false;
-    pill.classList.remove("is-visible");
-  });
 }
 
-/* 6. Magnetic pull on primary buttons */
-function initMagnetic() {
-  const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!fine || reduced) return;
+/* 4. Showcase tabs */
+function initTabs() {
+  const tabs = document.querySelectorAll(".tab");
+  if (!tabs.length) return;
 
-  document.querySelectorAll(".magnetic").forEach((el) => {
-    el.addEventListener("pointermove", (e) => {
-      const r = el.getBoundingClientRect();
-      const dx = (e.clientX - (r.left + r.width / 2)) / (r.width / 2);
-      const dy = (e.clientY - (r.top + r.height / 2)) / (r.height / 2);
-      el.style.transform = `translate3d(${(dx * 5.5).toFixed(2)}px, ${(dy * 4.5).toFixed(2)}px, 0)`;
-    });
-    el.addEventListener("pointerleave", () => {
-      el.style.transform = "";
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      tabs.forEach((t) => {
+        t.classList.remove("active");
+        t.setAttribute("aria-selected", "false");
+      });
+      tab.classList.add("active");
+      tab.setAttribute("aria-selected", "true");
+
+      document.querySelectorAll(".tab-panel").forEach((panel) => panel.classList.remove("active"));
+      const panel = document.getElementById(`panel-${tab.dataset.tab}`);
+      if (panel) panel.classList.add("active");
     });
   });
 }
 
-/* 7. Smooth stat counter animation */
-function initStatCounters() {
-  const els = document.querySelectorAll("[data-count]");
-  if (!els.length) return;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
-
-  const animate = (el) => {
-    const target = Number(el.dataset.count) || 0;
-    const suffix = el.dataset.suffix || "";
-    const duration = 900;
-    const start = performance.now();
-    const step = (now) => {
-      const p = Math.min(1, (now - start) / duration);
-      const eased = 1 - Math.pow(1 - p, 3);
-      const val = Math.max(1, Math.round(eased * target));
-      el.textContent = `${val}${suffix}`;
-      if (p < 1) requestAnimationFrame(step);
-      else el.textContent = `${target}${suffix}`;
-    };
-    requestAnimationFrame(step);
-  };
-
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      animate(entry.target);
-      io.unobserve(entry.target);
-    });
-  }, { threshold: 0.4 });
-
-  els.forEach((el) => io.observe(el));
+/* 5. Auto-load any Google Font named in :root --font-* vars */
+function initFontLoader() {
+  const LOCAL =
+    /^(serif|sans-serif|monospace|cursive|fantasy|system-ui|ui-sans-serif|ui-serif|ui-monospace|arial|helvetica|georgia|times new roman|courier new|verdana|tahoma|trebuchet ms|impact)$/i;
+  const styles = getComputedStyle(document.documentElement);
+  const loaded = new Set();
+  ["--font-body", "--font-heading", "--font-mono", "--font-display", "--font-code"].forEach((variable) => {
+    const name = styles
+      .getPropertyValue(variable)
+      .split(",")[0]
+      .replace(/["']/g, "")
+      .trim();
+    if (!name || LOCAL.test(name) || loaded.has(name)) return;
+    loaded.add(name);
+    const link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href =
+      "https://fonts.googleapis.com/css2?family=" +
+      name.replace(/ /g, "+") +
+      ":wght@300;400;500;600;700&display=swap";
+    document.head.appendChild(link);
+  });
 }
 
-// --- boot (kept at the very bottom so every const above is initialized first) ---
-initIntroCurtain();
+// --- boot (kept at the bottom so all data consts above are initialized first) ---
 initLangToggle();
 renderProjectCards();
 renderExperience();
 renderRoles();
 renderProcess();
-renderMarquee();
 if (document.getElementById("project-title")) {
   renderProject();
+  initLightbox();
 }
 renderStoreButtons();
 if (document.getElementById("links-list")) {
@@ -2090,17 +1460,8 @@ if (document.getElementById("links-list")) {
 }
 
 initImageFallbacks();
-initPointerEffects();
 initFontLoader();
-initTypeEffect();
-initSplitHeadings();
 initReveal();
-initScrollProgress();
-initScrollScrub();
-initMarqueeCursor();
-initMagnetic();
-initStatCounters();
-initParallax();
+initScrollUI();
+initSurfaceLight();
 initTabs();
-initParticles();
-initCodeWindow();

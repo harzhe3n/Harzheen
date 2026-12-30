@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Useful Content | Harzheen Hawzheen</title>
-  <meta name="description" content="Useful resources and content I recommend.">
+  <meta name="description" content="Useful resources and tools curated by Harzheen Hawzheen.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,19 +15,25 @@
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
   <div class="backdrop" aria-hidden="true">
-    <div class="orb orb-a"></div>
-    <div class="orb orb-b"></div>
-    <div class="orb orb-c"></div>
-    <div class="orb orb-d"></div>
-    <div class="grid-lines"></div>
+    <div class="ambient-light"></div>
     <div class="grain"></div>
   </div>
 
-  <!-- language switcher: EN / كوردی -->
-  <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch language">
-    <span class="flag" id="lang-flag"></span>
-    <span class="mono" id="lang-code">KU</span>
-  </button>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>HARZHEEN</span>
+      </a>
+      <div class="header-actions">
+        <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch language">
+          <span class="flag" id="lang-flag"></span>
+          <span class="mono" id="lang-code">KU</span>
+        </button>
+        <a class="header-cta" href="index.html" data-i18n="backHome">Home</a>
+      </div>
+    </div>
+  </header>
 
   <main class="page">
 
@@ -57,7 +63,7 @@
         <span class="rule"></span>
       </div>
 
-      <a class="useful-card reveal" href="https://developer.mozilla.org" target="_blank" rel="noopener">
+      <a class="useful-card lux-surface reveal" href="https://developer.mozilla.org" target="_blank" rel="noopener">
         <div>
           <h3>MDN Web Docs</h3>
           <p data-i18n="mdnDesc">The best reference for HTML, CSS and JavaScript.</p>
@@ -65,8 +71,7 @@
         <span class="arrow" aria-hidden="true">&#8599;</span>
       </a>
 
-      <!-- TODO: add more resource cards here if you want (copy the MDN card above) -->
-      <a class="useful-card reveal" href="https://tlauncher.org/" target="_blank" rel="noopener">
+      <a class="useful-card lux-surface reveal" href="https://tlauncher.org/" target="_blank" rel="noopener">
         <div>
           <h3>Minecraft</h3>
           <p data-i18n="mcDesc">Minecraft website — download, play and build.</p>
@@ -75,7 +80,7 @@
       </a>
     </section>
 
-    <footer class="site-footer reveal">
+    <footer class="site-footer">
       <p class="copyright" data-i18n="copyright">&copy; 2026 Harzheen Hawzheen &mdash; All rights reserved.</p>
     </footer>
 
