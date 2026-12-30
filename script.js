@@ -771,7 +771,7 @@ const EXPERIENCE = [
       tag: "بەڕێوەبەری گشتی · ئاژانس",
       title: "بەڕێوەبەری گشتی و دامەزرێنەر",
       place: "ئاژانسی Vayno · vayno.dev",
-      desc: "بەڕێوەبەری گشتی و دامەزرێنەری Vayno، ئاژانسێکی داهێنان و دیجیتاڵی سەربەخۆ لە کوردستان. سەرپەرشتی ستراتیژیی تەکنیکی و گەشەپێدانی ماڵپەڕ و فرۆشگای ئۆنلاین و بەرنامەی دێسکتۆپ و براند دەکەم — لەوانە Planorwise، SyncroByt، Shax Store، X Barber و Marya Design."
+      desc: "بەڕێوەبەری گشتی و هاودامەزرێنەری Vayno، ئاژانسێکی داهێنان و دیجیتاڵی سەربەخۆ لە کوردستان. سەرپەرشتی لایەنی تەکنیکی و دروستکردنی ماڵپەڕ، فرۆشگای ئۆنلاین، بەرنامەی دێسکتۆپ و براند دەکەم — لەوانە Planorwise، SyncroByt، Shax Store، X Barber و Marya Design."
     }
   },
   {
@@ -784,7 +784,7 @@ const EXPERIENCE = [
       tag: "کۆمپانیا · گەشەپێدان",
       title: "گەشەپێدەری سۆفتوێر",
       place: "کۆمپانیای Aice.tech",
-      desc: "کارکردن وەک گەشەپێدەر لە کۆمپانیای Aice.tech — دروستکردنی سۆفتوێری کردەیی، ڕووکاری وێب و دێسکتۆپ، سیستەمی سێرڤەر و بەرهەمی دیجیتاڵی پاڵپشتکراو بە AI لەگەڵ تیمی Aice."
+      desc: "کارکردن وەک گەشەپێدەر لە کۆمپانیای Aice.tech — دروستکردنی سۆفتوێر، ڕووکاری مۆدێرنی وێب و دێسکتۆپ، سیستەمی باکئێند و بەرهەمی دیجیتاڵی بە یارمەتی AI لەگەڵ تیمی Aice."
     }
   },
   {
@@ -797,7 +797,7 @@ const EXPERIENCE = [
       tag: "گەشەپێدەری سەرەکی",
       title: "دروستکەر و گەشەپێدەری سەرەکی",
       place: "Planorwise و SyncroByt",
-      desc: "گەشەپێدەری سەرەکی Planorwise (بەرنامەی دێسکتۆپی خوێندن و سەرنج بۆ ویندۆز بە ژووری خوێندنی زیندوو، نەخشەی کارت و ١٣ ڕووکار) و SyncroByt (پیشاندانی زیندووی تێکستی گۆرانی بۆ Spotify و Apple Music بە ١٩ شێواز)."
+      desc: "گەشەپێدەری سەرەکیی Planorwise (بەرنامەی خوێندن و سەرنج بۆ ویندۆز بە ژووری خوێندنی زیندوو، نەخشەی کارت و ١٣ ڕووکار) و SyncroByt (پیشاندانی زیندووی تێکستی گۆرانی بۆ Spotify و Apple Music بە ١٩ شێواز)."
     }
   },
   {
@@ -810,7 +810,7 @@ const EXPERIENCE = [
       tag: "دامەزرێنەر",
       title: "دامەزرێنەر و گەشەپێدەری سەرەکی",
       place: "Shax Store · shaxstore.fit",
-      desc: "دامەزرێنەر و بەڕێوەبەری Shax Store — بەرپرسی ئامانج، میوانداری سێرڤەر، فرۆشگای سێ زمانە، پانێڵی ئەدمینی تەواو، بەشی کۆگا و بۆتی تێلێگرامی داواکاری لە سەرەتاوە تا بڵاوکردنەوە."
+      desc: "دامەزرێنەر و گەشەپێدەری سەرەکیی Shax Store — لە بیرۆکە و هۆستینگی سێرڤەرەوە تا فرۆشگای سێ زمانە، پانێڵی ئەدمینی تەواو، بەشی کۆگا و بۆتی تێلێگرامی داواکاری."
     }
   },
   {
@@ -821,9 +821,9 @@ const EXPERIENCE = [
     desc: "Deploying and managing live Linux/VPS & cloud servers, building AI workflows and automation systems, and delivering graphic design, brand visuals, and motion video with Figma, Photoshop, Premiere Pro, and After Effects.",
     ku: {
       tag: "سێرڤەر · AI · دیزاین",
-      title: "میوانداری سێرڤەر، پسپۆڕی AI و دیزاینەری گرافیک",
+      title: "سێرڤەر و هۆستینگ، پسپۆڕی AI و دیزاینەری گرافیک",
       place: "سەربەخۆ · ئازاد",
-      desc: "بڵاوکردنەوە و بەڕێوەبردنی سێرڤەری Linux/VPS و کڵاود، بنیاتنانی سیستەمی AI و ئۆتۆمەیشن، و دروستکردنی دیزاینی گرافیک و ناسنامەی بینراو و مۆنتاژی ڤیدیۆ بە Figma و Photoshop و Premiere Pro و After Effects."
+      desc: "بەڕێوەبردنی سێرڤەری Linux/VPS و کڵاود، دروستکردنی سیستەم و بۆتی AI، هەروەها دیزاینی گرافیک و ناسنامەی بینراو و مۆنتاژی ڤیدیۆ بە Figma و Photoshop و Premiere Pro و After Effects."
     }
   },
   {
@@ -836,7 +836,7 @@ const EXPERIENCE = [
       tag: "خوێندن",
       title: "ئەندازیاری سۆفتوێر",
       place: "زانکۆی صلاحالدین · کۆلێژی ئەندازیاری",
-      desc: "خوێندنی فەرمیی ئەندازیاری لە پاڵ بەڕێوەبردنی Vayno و دروستکردنی سۆفتوێری کردەیی — داتا ستراکچەر، داتابەیس و پێکهاتەی سیستەمی پارێزراو."
+      desc: "خوێندنی ئەندازیاری سۆفتوێر لە پاڵ بەڕێوەبردنی Vayno و دروستکردنی پرۆژە کاراکان — داتا ستراکچەر، داتابەیس و پێکهاتەی سۆفتوێری پارێزراو."
     }
   }
 ];
@@ -850,8 +850,8 @@ const ROLES = [
     points: ["CEO & Founder", "Product Roadmap", "End-to-End Delivery"],
     ku: {
       title: "بەڕێوەبەری گشتی ئاژانسی Vayno",
-      desc: "سەرکردایەتی ئاژانسی Vayno (vayno.dev) لە بیرۆکەوە تا بەرهەمی بڵاوکراوە — ڕێنمایی ستراتیژی، دیزاین و گەشەپێدان بۆ کڕیاران و پرۆژەکانی خۆمان.",
-      points: ["بەڕێوەبەری گشتی و دامەزرێنەر", "نەخشەڕێگای بەرهەم", "تەواوکردن لە سەرەتاوە تا کۆتایی"]
+      desc: "سەرپەرشتی ئاژانسی Vayno (vayno.dev) دەکەم لە پلاندانان و ستراتیژییەوە تا تەواوکردن و بڵاوکردنەوەی پرۆژەکانی کڕیاران و بەرهەمەکانی خۆمان.",
+      points: ["بەڕێوەبەری گشتی و دامەزرێنەر", "پلانی بەرهەم", "بەڕێوەبردنی تەواو"]
     }
   },
   {
@@ -860,8 +860,8 @@ const ROLES = [
     desc: "Main developer behind Planorwise and SyncroByt, and software developer at Aice.tech — building fast native desktop, mobile, and full-stack web applications.",
     points: ["Desktop & Web Apps", "Developer at Aice.tech", "Planorwise & SyncroByt"],
     ku: {
-      title: "دروستکەری بەرنامە و گەشەپێدەر",
-      desc: "گەشەپێدەری سەرەکی Planorwise و SyncroByt، و گەشەپێدەر لە Aice.tech — دروستکردنی بەرنامەی خێرای دێسکتۆپ و مۆبایل و وێبی فول-ستاک.",
+      title: "دروستکردنی بەرنامە و سۆفتوێر",
+      desc: "گەشەپێدەری سەرەکیی Planorwise و SyncroByt، هەروەها گەشەپێدەر لە Aice.tech — بەرنامەی دێسکتۆپ و مۆبایل و ماڵپەڕی فول-ستاک بە خێرایی و کوالیتی بەرز دروست دەکەم.",
       points: ["بەرنامەی دێسکتۆپ و وێب", "گەشەپێدەر لە Aice.tech", "Planorwise و SyncroByt"]
     }
   },
@@ -871,8 +871,8 @@ const ROLES = [
     desc: "Configuring, securing, and running production servers — VPS deployments, custom WebSocket backends, databases, domains, SSL, and reliable uptime.",
     points: ["Linux, VPS & Cloud", "Databases & Backends", "Security & Uptime"],
     ku: {
-      title: "میوانداری سێرڤەر و ژێرخان",
-      desc: "ڕێکخستن و پاراستن و بەڕێوەبردنی سێرڤەری کارا — VPS و کڵاود، سێرڤەری WebSocket، داتابەیس، دۆمەین و SSL بە سەقامگیری بەرز.",
+      title: "سێرڤەر و هۆستینگ",
+      desc: "دامەزراندن و پاراستن و بەڕێوەبردنی سێرڤەرە کاراکان — VPS و کڵاود، باکئێندی WebSocket، داتابەیس، دۆمەین و SSL بە سەقامگیری بەرز.",
       points: ["Linux و VPS و کڵاود", "داتابەیس و باکئێند", "پاراستن و سەقامگیری"]
     }
   },
@@ -883,8 +883,8 @@ const ROLES = [
     points: ["AI Systems & Prompts", "Automation & Bots", "AI-Powered Shipping"],
     ku: {
       title: "پسپۆڕی زیرەکی دەستکرد (AI)",
-      desc: "دروستکردنی سیستەم و ڕێکخستنی زیرەکی دەستکرد، پرۆمپتی ورد، ئۆتۆمەیشن و بۆتی تایبەت کە خێرایی و کوالیتی گەشەپێدان بەرز دەکەنەوە.",
-      points: ["سیستەمی AI و پرۆمپت", "ئۆتۆمەیشن و بۆت", "خێرایی بەرز بە AI"]
+      desc: "بەکارهێنان و داڕشتنی سیستەمەکانی AI، پرۆمپتی ورد، ئۆتۆمەیشن و بۆتی تایبەت بۆ خێراترکردنی کارەکان و بەدەستهێنانی ئەنجامی باشتر.",
+      points: ["سیستەم و پرۆمپتی AI", "ئۆتۆمەیشن و بۆت", "گەشەپێدان بە AI"]
     }
   },
   {
@@ -893,8 +893,8 @@ const ROLES = [
     desc: "Shaping refined brand identities, UI systems, campaign graphics, and motion visuals so every product carries unmistakable polish.",
     points: ["Graphic & Brand Design", "UI/UX Interfaces", "Motion & Video"],
     ku: {
-      title: "دیزاینی گرافیک و هونەری بینراو",
-      desc: "دروستکردنی ناسنامەی بینراوی بەهێز، ڕووکاری UI، پۆستەری ڕیکلام و مۆشن گرافیک بۆ ئەوەی هەر بەرهەمێک هێندەی کۆدەکەی جوان بێت.",
+      title: "دیزاینی گرافیک و کاری بینراو",
+      desc: "دروستکردنی ناسنامەی براند، ڕووکاری UI/UX، دیزاینی گرافیک و مۆشن ڤیدیۆ بۆ ئەوەی هەموو پرۆژەیەک دیمەنێکی ڕێکوپێک و سەرنجڕاکێشی هەبێت.",
       points: ["دیزاینی گرافیک و براند", "ڕووکاری UI/UX", "مۆشن و ڤیدیۆ"]
     }
   },
@@ -904,8 +904,8 @@ const ROLES = [
     desc: "Turning complex business and technical requirements into fast, secure, multilingual (English, Kurdish & Arabic) software built to last in production.",
     points: ["Clean Architecture", "Multilingual RTL UX", "Fast Execution"],
     ku: {
-      title: "چارەسەرکەری کێشە و فول-ستاک",
-      desc: "گۆڕینی کێشە ئاڵۆزەکانی تەکنەلۆژیا و بزنس بۆ سۆفتوێری خێرا و پارێزراو و فرەزمان (کوردی و ئینگلیزی و عەرەبی) کە بە باشی کار دەکات.",
+      title: "چارەسەری کێشە و وێبی فول-ستاک",
+      desc: "کێشە تەکنیکی و بازرگانییەکان دەگۆڕم بۆ سۆفتوێرێکی خێرا، پارێزراو و فرەزمان (کوردی، ئینگلیزی و عەرەبی) کە بە سادەیی کار بکات.",
       points: ["پێکهاتەی پاک", "پشتگیری فرەزمان و RTL", "جێبەجێکردنی خێرا"]
     }
   }
@@ -925,22 +925,22 @@ const PROCESS = [
   {
     title: "Understand",
     desc: "Clarify the core problem, the audience, and the commercial goal before writing a single line of code.",
-    ku: { title: "تێگەیشتن", desc: "پێش نووسینی یەک دێڕ کۆد، لە کێشە ڕاستەقینەکە و بەکارهێنەران و ئامانجەکە تێدەگەم." }
+    ku: { title: "تێگەیشتن", desc: "پێش نووسینی کۆد، بە تەواوی لە کێشەکە و پێداویستیی بەکارهێنەر و ئامانجی پرۆژەکە تێدەگەم." }
   },
   {
     title: "Design & Architect",
     desc: "Define the visual language, interface system, data model, and server topology so every layer aligns.",
-    ku: { title: "دیزاین و پێکهاتە", desc: "ناسنامەی بینراو و ڕووکار و داتابەیس و پێکهاتەی سێرڤەر بە شێوەیەکی گونجاو دیزاین دەکەم." }
+    ku: { title: "دیزاین و نەخشەسازی", desc: "ڕووکار و شێوەی بینراو و داتابەیس و پێکهاتەی سێرڤەر ڕێک دەخەم تا هەموو بەشەکان بە جوانی پێکەوە ببەسترێنەوە." }
   },
   {
     title: "Build at AI Speed",
     desc: "Develop desktop apps, web platforms, and APIs with AI-assisted workflows — fast, clean, and secure.",
-    ku: { title: "دروستکردن بە خێرایی AI", desc: "بەرنامەی دێسکتۆپ و وێب و API بە ڕێکخستنی پێشکەوتووی AI دروست دەکەم — خێرا، پاک و پارێزراو." }
+    ku: { title: "دروستکردن بە خێرایی AI", desc: "بەرنامەی دێسکتۆپ و ماڵپەڕ و API بە یارمەتی سیستەمەکانی AI دروست دەکەم — خێرا، پاک و پارێزراو." }
   },
   {
     title: "Host, Launch & Scale",
     desc: "Deploy to production servers, monitor reliability, refine from real usage, and evolve the product continuously.",
-    ku: { title: "میوانداری و بڵاوکردنەوە", desc: "لەسەر سێرڤەری کارا بڵاوی دەکەمەوە، فیدباک کۆدەکەمەوە و بەردەوام بەرهەمەکە پەرە پێ دەدەم." }
+    ku: { title: "هۆستینگ و بڵاوکردنەوە", desc: "پرۆژەکە لەسەر سێرڤەری کارا بڵاو دەکەمەوە، چاودێریی دەکەم و بەپێی پێویستی بەردەوام باشتر و فراوانتری دەکەم." }
   }
 ];
 
@@ -959,18 +959,23 @@ const I18N = {
     navExpertise: "Expertise",
     navExperience: "Experience",
     navContact: "Contact",
-    badge: "CEO of Vayno · Developer at Aice.tech",
+    badge: "CEO & Founder of Vayno · Available for Select Work",
     heroName: "Harzheen Hawzheen",
-    heroRole: "Software Architect & Founder.",
-    bio: "CEO & Founder of Vayno Agency and Software Developer at Aice.tech. Main developer behind Planorwise and SyncroByt — I engineer desktop & web applications, host and manage production servers, shape graphic design, and build AI-driven systems from concept to launch.",
+    heroRole: "Software Developer, Creator & Founder.",
+    bio: "CEO & Founder of Vayno Agency and Main Developer behind Planorwise and SyncroByt. I build complete desktop, web, and mobile applications, configure and host live servers, create graphic design and visual identities, and develop practical AI workflows and automation — leading every project from the first idea to a finished, running product.",
+    discApps: "Application Creator",
+    discHosting: "Server Hosting",
+    discAI: "AI Professional",
+    discDesign: "Graphic Design",
+    discWeb: "Full-Stack Web",
     ctaWork: "Selected Work",
     ctaTalk: "Get in Touch",
     statCeoVal: "CEO",
     statCeoLbl: "Vayno Agency ↗",
-    statAiceVal: "Developer",
-    statAiceLbl: "Aice.tech",
+    statMainDevVal: "Main Dev",
+    statMainDevLbl: "Planorwise & SyncroByt",
     statProducts: "Live Products",
-    statYears: "Years Shipping",
+    statYears: "Years Experience",
     portraitName: "Harzheen Hawzheen",
     portraitSub: "CEO, Vayno · Erbil",
     showcaseEyebrow: "01 / Selected Work",
@@ -1007,7 +1012,7 @@ const I18N = {
     ulSub: "My tools, resources and link store",
     tiktokProfile: "TikTok Profile",
     sayHello: "Say hello",
-    footerRole: "CEO of Vayno · Developer at Aice.tech · Application Creator · AI Professional",
+    footerRole: "CEO of Vayno · Software Developer · Application Creator · AI Professional",
     backToTop: "Top ↑",
     copyright: "© 2026 Harzheen Hawzheen — All rights reserved.",
     certTag: "Certificate",
@@ -1050,59 +1055,64 @@ const I18N = {
     mcDesc: "Minecraft website — download, play and build."
   },
   ku: {
-    navWork: "کارەکانم",
-    navExpertise: "شارەزایی",
+    navWork: "پرۆژەکان",
+    navExpertise: "تواناکان",
     navExperience: "ئەزموون",
     navContact: "پەیوەندی",
-    badge: "بەڕێوەبەری گشتی Vayno · گەشەپێدەر لە Aice.tech",
+    badge: "بەڕێوەبەری گشتی و دامەزرێنەری Vayno · ئامادەم بۆ پرۆژە",
     heroName: "هەرژین هاوژین",
-    heroRole: "تەلارسازی سۆفتوێر و دامەزرێنەر.",
-    bio: "بەڕێوەبەری گشتی و دامەزرێنەری ئاژانسی Vayno و گەشەپێدەری سۆفتوێر لە کۆمپانیای Aice.tech. گەشەپێدەری سەرەکی Planorwise و SyncroByt — بەرنامەی دێسکتۆپ و وێب دروست دەکەم، سێرڤەر میوانداری و بەڕێوە دەبەم، دیزاینی گرافیک و سیستەمی AI لە بیرۆکەوە تا بڵاوکردنەوە بنیات دەنێم.",
-    ctaWork: "کارە هەڵبژێردراوەکان",
+    heroRole: "گەشەپێدەری سۆفتوێر و دامەزرێنەر.",
+    bio: "بەڕێوەبەری گشتی و دامەزرێنەری ئاژانسی Vayno و گەشەپێدەری سەرەکیی Planorwise و SyncroByt. بەرنامەی دێسکتۆپ و وێب و مۆبایل دروست دەکەم، سێرڤەر و هۆستینگ بەڕێوە دەبەم، کاری دیزاینی گرافیک و ناسنامەی بینراو دەکەم و سیستەم و ئۆتۆمەیشنی AI دادەڕێژم — هەموو پرۆژەیەک لە سەرەتاوە تا کاتی بڵاوکردنەوە و کارپێکردن بەڕێوە دەبەم.",
+    discApps: "دروستکردنی بەرنامە",
+    discHosting: "سێرڤەر و هۆستینگ",
+    discAI: "پسپۆڕی AI",
+    discDesign: "دیزاینی گرافیک",
+    discWeb: "وێبی فول-ستاک",
+    ctaWork: "پرۆژە هەڵبژێردراوەکان",
     ctaTalk: "پەیوەندی بکە",
     statCeoVal: "CEO",
     statCeoLbl: "ئاژانسی Vayno ↗",
-    statAiceVal: "گەشەپێدەر",
-    statAiceLbl: "Aice.tech",
-    statProducts: "بەرهەمی کارا",
-    statYears: "ساڵ دروستکردن",
+    statMainDevVal: "گەشەپێدەری سەرەکی",
+    statMainDevLbl: "Planorwise و SyncroByt",
+    statProducts: "پرۆژەی کارا",
+    statYears: "ساڵ ئەزموون",
     portraitName: "هەرژین هاوژین",
     portraitSub: "بەڕێوەبەری Vayno · هەولێر",
-    showcaseEyebrow: "٠١ / کارە هەڵبژێردراوەکان",
-    showcaseTitleA: "بەرهەمە سەرەکییەکان",
-    showcaseTitleB: "و کارەکانی ئاژانس",
-    showcaseSub: "وەک گەشەپێدەری سەرەکی لە Planorwise و SyncroByt، لەگەڵ هەموو ئەو بەرهەمە دیجیتاڵییانەی لە ڕێگەی ئاژانسی Vayno بڵاومان کردوونەتەوە.",
+    showcaseEyebrow: "٠١ / پرۆژە هەڵبژێردراوەکان",
+    showcaseTitleA: "پرۆژە سەرەکییەکان",
+    showcaseTitleB: "و کارەکانی Vayno",
+    showcaseSub: "گەشەپێدەری سەرەکی لە Planorwise و SyncroByt، لەگەڵ ئەو ماڵپەڕ و بەرنامانەی لە ڕێگەی ئاژانسی Vayno دروستمان کردوون و ئێستا کار دەکەن.",
     tabProjects: "پرۆژەکان",
     tabStack: "تەکنەلۆژیا",
     tabCerts: "بڕوانامەکان",
-    previewsTitle: "تایبەتمەندییەکان",
-    openProject: "کردنەوەی پرۆژە",
-    viewCode: "سەیری کۆد",
-    aboutEyebrow: "٠٢ / شارەزایی",
+    previewsTitle: "وێنە و تایبەتمەندییەکان",
+    openProject: "سەردانی پرۆژە",
+    viewCode: "بینینی کۆد",
+    aboutEyebrow: "٠٢ / بوارەکانی کارکردن",
     aboutTitleA: "گەشەپێدان، سێرڤەر",
     aboutTitleB: "و دیزاینی بینراو",
-    aboutSub: "لە سەرکردایەتی ئاژانسی Vayno تا گەشەپێدانی سۆفتوێر لە Aice.tech، هەموو چینێک بە وردی و کوالیتی بەرز دروست دەکرێت.",
-    processEyebrow: "٠٣ / شێوازی کار",
-    processTitleA: "چۆن بەرهەمەکان",
-    processTitleB: "دێنە بوون",
-    processSub: "ڕێگایەکی ڕێکوپێک لە پێکهاتەوە تا بڵاوکردنەوە لەسەر سێرڤەری کارا — گۆڕینی بیرۆکە بۆ سۆفتوێری متمانەپێکراو.",
-    stepLbl: "قۆناغ",
+    aboutSub: "لە بەڕێوەبردنی ئاژانسی Vayno تا دروستکردنی بەرنامە و هۆستینگ و دیزاین، هەموو وردەکارییەکان بە کوالیتی بەرز جێبەجێ دەکەم.",
+    processEyebrow: "٠٣ / شێوازی کارکردن",
+    processTitleA: "چۆن پرۆژەیەک",
+    processTitleB: "تەواو دەکەم",
+    processSub: "ڕێبازێکی ڕێکوپێک لە تێگەیشتن و دیزاینەوە تا بڵاوکردنەوە لەسەر سێرڤەر — بۆ ئەوەی بیرۆکە ببێتە پرۆژەیەکی کارا.",
+    stepLbl: "هەنگاو",
     expEyebrow: "٠٤ / ئەزموون",
-    expTitleA: "سەرکردایەتی و",
-    expTitleB: "تۆماری کارکردن",
-    expSub: "سەرکردایەتی ئاژانسی Vayno، کارکردن لە Aice.tech و دروستکردنی بەرنامە سەرەکییەکانی دێسکتۆپ و وێب.",
+    expTitleA: "ئەزموون و",
+    expTitleB: "ڕێڕەوی کارکردن",
+    expSub: "بەڕێوەبردنی ئاژانسی Vayno، کارکردن لە Aice.tech و گەشەپێدانی بەرنامە سەرەکییەکانی دێسکتۆپ و وێب.",
     expYears: "ساڵ ئەزموون",
     contactEyebrow: "٠٥ / پەیوەندی",
-    contactTitleA: "با شتێک دروست بکەین",
-    contactTitleB: "شایانی مانەوە بێت.",
-    contactSub: "بەرنامەیەکی دێسکتۆپ، پلاتفۆرمی وێب، سێرڤەر یان سیستەمێکی AIـت دەوێت؟ ڕاستەوخۆ یان لە ڕێگەی ئاژانسی Vayno پەیوەندیم پێوە بکە.",
+    contactTitleA: "با پرۆژەیەکی تایبەت",
+    contactTitleB: "پێکەوە دروست بکەین.",
+    contactSub: "پێویستت بە بەرنامەی دێسکتۆپ، ماڵپەڕ، سێرڤەر و هۆستینگ یان سیستەمێکی AI هەیە؟ ڕاستەوخۆ یان لە ڕێگەی ئاژانسی Vayno پەیوەندیم پێوە بکە.",
     vaynoBannerTitle: "ئاژانسی Vayno — vayno.dev",
-    vaynoBannerSub: "بەڕێوەبەری گشتی و دامەزرێنەر · وێبسایت، سۆفتوێر، بەرنامە و براند",
+    vaynoBannerSub: "بەڕێوەبەری گشتی و دامەزرێنەر · ماڵپەڕ، بەرنامە، سۆفتوێر و براند",
     ulTitle: "لینک و ئامرازە بەسوودەکانم",
     ulSub: "ئامراز و سەرچاوە و فرۆشگای لینکەکەم",
     tiktokProfile: "پرۆفایلی تیکتۆک",
     sayHello: "سڵاوێک بکە",
-    footerRole: "بەڕێوەبەری گشتی Vayno · گەشەپێدەر لە Aice.tech · دروستکەری بەرنامە · پسپۆڕی AI",
+    footerRole: "بەڕێوەبەری گشتی Vayno · گەشەپێدەری سۆفتوێر · دروستکردنی بەرنامە · پسپۆڕی AI",
     backToTop: "سەرەوە ↑",
     copyright: "© ٢٠٢٦ هەرژین هاوژین — هەموو مافەکان پارێزراون.",
     certTag: "بڕوانامە",
@@ -1124,11 +1134,11 @@ const I18N = {
     certProgress: "لە بەرەوپێشچووندایە",
     langKurdishName: "کوردی — زمانی دایک",
     langKurdishDesc: "زمانی دایکە — تەواو شارەزا.",
-    toolsTitle: "ئامراز و ژێرخان",
+    toolsTitle: "ئامراز و سێرڤەرەکان",
     toolAI: "سیستەمەکانی AI و LLM",
-    chipAppCreator: "دروستکەری بەرنامە",
-    chipHosting: "میوانداری و بەڕێوەبردنی سێرڤەر",
-    chipAIPro: "پسپۆڕی زیرەکی دەستکرد (AI)",
+    chipAppCreator: "دروستکردنی بەرنامە",
+    chipHosting: "سێرڤەر و هۆستینگ",
+    chipAIPro: "پسپۆڕی AI",
     chipGraphicDesign: "دیزاینی گرافیک",
     chipFullstack: "گەشەپێدانی وێبی فول-ستاک",
     chipPrompt: "ئەندازیاری پرۆمپت",
